@@ -1,0 +1,26 @@
+# Mr Tan and Ms Lim review the BIM execution plan. Listen, then answer 3 questions.
+Mr Tan: Ms Lim, I reviewed the BIM execution plan. The level of detail for the structure is still LOD 200, but tender needs LOD 300. | Ms Lim, tôi đã xem kế hoạch thực hiện BIM. Mức chi tiết kết cấu vẫn là LOD 200 nhưng đấu thầu cần LOD 300.
+Ms Lim: I agree. The responsibility matrix also needs updating, because the façade consultant joined last month. | Tôi đồng ý. Ma trận trách nhiệm cũng cần cập nhật vì tư vấn mặt dựng mới tham gia tháng trước.
+Mr Tan: Please revise both sections and circulate the new version for approval by Friday. | Hãy sửa cả hai phần và gửi bản mới để duyệt trước thứ Sáu.
+Ms Lim: Will do. I will also note the change in the document history, so there is a clear record. | Tôi sẽ làm. Tôi cũng ghi thay đổi vào lịch sử tài liệu để có bằng chứng rõ ràng.
+
+Q: What LOD is needed for tender?
+* LOD 300
+- LOD 200
+- LOD 100
+- LOD 500
+N: Đấu thầu cần LOD 300.
+
+Q: Why does the responsibility matrix need updating?
+* A façade consultant joined
+- The client left
+- The model is lost
+- The office moved
+N: Tư vấn mặt dựng mới tham gia.
+
+Q: By when should the new version be circulated?
+* Friday
+- Monday
+- Next month
+- Yesterday
+N: Trước thứ Sáu.

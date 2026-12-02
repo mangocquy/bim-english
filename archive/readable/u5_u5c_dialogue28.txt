@@ -1,0 +1,26 @@
+# Mr Tan and Hung discuss the impact of a client change. Listen, then answer 3 questions.
+Mr Tan: Hung, the client wants to move the main lobby to the other side. Before we agree, we need the impact on cost and time. | Hung, chủ đầu tư muốn dời sảnh chính sang phía bên kia. Trước khi đồng ý, ta cần tác động đến chi phí và thời gian.
+Hung: It affects the structure, the façade and the MEP. I estimate about three weeks of extra design work. | Việc đó ảnh hưởng kết cấu, mặt dựng và MEP. Tôi ước tính thêm khoảng ba tuần thiết kế.
+Mr Tan: Then we should record it as a variation and tell the client in writing. | Vậy ta nên ghi nhận là phát sinh và thông báo cho chủ đầu tư bằng văn bản.
+Hung: I will prepare a short comparison and an estimate of the extra hours for you. | Tôi sẽ chuẩn bị bản so sánh ngắn và ước tính số giờ phát sinh cho anh.
+
+Q: What does the client want?
+* To move the main lobby
+- To remove the roof
+- To change the logo
+- To close the project
+N: Dời sảnh chính.
+
+Q: How much extra design time does Hung estimate?
+* About three weeks
+- About three hours
+- About three months
+- None
+N: Khoảng ba tuần.
+
+Q: How should the change be recorded?
+* As a variation, in writing
+- Not at all
+- In a dream
+- Verbally only
+N: Ghi nhận phát sinh bằng văn bản.

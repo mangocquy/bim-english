@@ -1,0 +1,26 @@
+# Priya and Hung set priorities for clash resolution. Listen, then answer 3 questions.
+Priya: Hung, the clash report has three hundred and forty clashes. We cannot fix them all this week. | Hung, báo cáo va chạm có ba trăm bốn mươi va chạm. Ta không thể sửa hết trong tuần này.
+Hung: Let's start with the critical ones, the structural and fire-rated elements, and leave the minor ones for later. | Hãy bắt đầu với các va chạm nghiêm trọng, cấu kiện kết cấu và chịu lửa, và để các lỗi nhỏ sau.
+Priya: Agreed. Please tag each clash as critical, major or minor, and assign an owner. | Đồng ý. Hãy gắn mỗi va chạm là critical, major hoặc minor và giao người phụ trách.
+Hung: I will do it today. The critical ones should be closed within three working days. | Tôi sẽ làm hôm nay. Các va chạm critical nên đóng trong ba ngày làm việc.
+
+Q: How many clashes are in the report?
+* 340
+- 34
+- 3,400
+- 130
+N: 340 va chạm.
+
+Q: Which clashes come first?
+* Structural and fire-rated ones
+- Furniture ones
+- Colour ones
+- The smallest ones
+N: Kết cấu và chịu lửa.
+
+Q: How long for the critical ones?
+* Three working days
+- Three months
+- Three hours
+- Three years
+N: Ba ngày làm việc.

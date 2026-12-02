@@ -1,0 +1,80 @@
+The duct is clashing with the beam. | Ống gió đang va chạm với dầm.
+We could reroute the duct. | Chúng ta có thể đổi tuyến ống gió.
+I suggest lowering the ceiling by fifty millimetres. | Tôi đề xuất hạ trần xuống năm mươi milimét.
+The main advantage is that it saves time. | Ưu điểm chính là tiết kiệm thời gian.
+I will send you a section by Thursday noon. | Tôi sẽ gửi bạn mặt cắt trước trưa thứ Năm.
+It depends on the structural engineer's answer. | Còn tùy vào câu trả lời của kỹ sư kết cấu.
+The main issue is the clearance under the beam. | Vấn đề chính là khoảng hở dưới dầm.
+One option is to move the pipe to the left. | Một phương án là dời ống sang bên trái.
+Another option is to reduce the duct size. | Một phương án khác là giảm kích thước ống gió.
+The reason is that the shaft is too small. | Lý do là hộp kỹ thuật quá nhỏ.
+If we do this, the clash will disappear. | Nếu làm vậy, va chạm sẽ biến mất.
+It would be better to coordinate before we issue. | Tốt hơn là phối hợp trước khi phát hành.
+This change affects the ceiling height. | Thay đổi này ảnh hưởng đến chiều cao trần.
+I recommend that we update the model first. | Tôi khuyên chúng ta cập nhật mô hình trước.
+The drawing shows the old layout. | Bản vẽ đang thể hiện bố cục cũ.
+Let me show you on the screen. | Để tôi chỉ cho bạn trên màn hình.
+We have two possible solutions. | Chúng tôi có hai giải pháp khả thi.
+It will take about two days to update. | Việc cập nhật sẽ mất khoảng hai ngày.
+The problem is that the beam is too deep. | Vấn đề là dầm quá sâu.
+There is a conflict between the duct and the pipe. | Có xung đột giữa ống gió và ống nước.
+The ceiling height is not enough for the duct. | Chiều cao trần không đủ cho ống gió.
+We found an error in the door schedule. | Chúng tôi phát hiện một lỗi trong bảng thống kê cửa.
+This dimension is different from the structural drawing. | Kích thước này khác với bản vẽ kết cấu.
+The two drawings do not match. | Hai bản vẽ không khớp nhau.
+That is caused by the late change from the client. | Nguyên nhân là do thay đổi muộn từ chủ đầu tư.
+This is because the shaft was moved last week. | Điều này là do hộp kỹ thuật đã bị dời tuần trước.
+As a result, we have to redraw the plan. | Kết quả là chúng tôi phải vẽ lại mặt bằng.
+This will affect the schedule by two days. | Việc này sẽ ảnh hưởng tiến độ hai ngày.
+There are three possible options. | Có ba phương án khả thi.
+Option A is faster, but option B is cheaper. | Phương án A nhanh hơn, nhưng phương án B rẻ hơn.
+The advantage of this option is that it saves space. | Ưu điểm của phương án này là tiết kiệm không gian.
+The disadvantage is that it costs more. | Nhược điểm là tốn kém hơn.
+I suggest we lower the pipe by one hundred millimetres. | Tôi đề xuất hạ ống xuống một trăm milimét.
+We could move the column to the left. | Chúng ta có thể dời cột sang trái.
+Alternatively, we can change the beam size. | Hoặc chúng ta có thể đổi kích thước dầm.
+In my opinion, the first option is better. | Theo tôi, phương án đầu tốt hơn.
+I would recommend option B for this reason. | Tôi khuyên chọn phương án B vì lý do này.
+Let me explain how it works. | Để tôi giải thích nó hoạt động thế nào.
+First, we update the model. Then, we issue the drawings. | Trước tiên, ta cập nhật mô hình. Sau đó, ta phát hành bản vẽ.
+After that, the structural team will check it. | Sau đó, nhóm kết cấu sẽ kiểm tra.
+Finally, we send the set to the client. | Cuối cùng, ta gửi bộ hồ sơ cho chủ đầu tư.
+Here is the section through the corridor. | Đây là mặt cắt qua hành lang.
+As you can see, the beam is below the duct. | Như bạn thấy, dầm nằm dưới ống gió.
+The red area shows the clash. | Vùng màu đỏ thể hiện chỗ va chạm.
+The yellow line marks the new wall. | Đường màu vàng đánh dấu bức tường mới.
+The dimension is measured from the face of the column. | Kích thước được đo từ mép cột.
+The wall is two hundred millimetres thick. | Tường dày hai trăm milimét.
+The opening is one metre wide and two metres high. | Lỗ mở rộng một mét và cao hai mét.
+This room is on the third floor, next to the lift. | Phòng này ở tầng ba, cạnh thang máy.
+We have updated the plan according to your comment. | Chúng tôi đã cập nhật mặt bằng theo góp ý của bạn.
+This change is already in the latest model. | Thay đổi này đã có trong mô hình mới nhất.
+We are still waiting for information from MEP. | Chúng tôi vẫn đang chờ thông tin từ nhóm cơ điện.
+The drawing is about eighty percent complete. | Bản vẽ đã hoàn thành khoảng tám mươi phần trăm.
+We expect to finish by the end of the week. | Chúng tôi dự kiến hoàn thành trước cuối tuần.
+We are a little behind schedule. | Chúng tôi đang chậm tiến độ một chút.
+We need more time to coordinate with the consultants. | Chúng tôi cần thêm thời gian để phối hợp với tư vấn.
+There is a risk that the issue will be late. | Có nguy cơ đợt phát hành sẽ bị trễ.
+To avoid this, we should decide today. | Để tránh việc này, ta nên quyết định ngay hôm nay.
+I will update you as soon as I have news. | Tôi sẽ báo bạn ngay khi có tin.
+That is all from my side. Any questions? | Phần của tôi đến đây. Có câu hỏi nào không?
+Let me explain the problem. | Để tôi giải thích vấn đề.
+The issue is the following. | Vấn đề như sau.
+This is the current situation. | Đây là tình hình hiện tại.
+Here is the background. | Đây là bối cảnh.
+There are two reasons for this. | Có hai lý do cho việc này.
+The first reason is the structure. | Lý do thứ nhất là kết cấu.
+The second reason is the budget. | Lý do thứ hai là ngân sách.
+As you can see on the screen, the beam is too low. | Như bạn thấy trên màn hình, dầm quá thấp.
+If we move the wall, the room gets bigger. | Nếu dời tường, phòng sẽ rộng hơn.
+That would solve the problem. | Cách đó sẽ giải quyết vấn đề.
+What if we use a smaller duct? | Nếu ta dùng ống gió nhỏ hơn thì sao?
+Why don't we raise the ceiling? | Sao ta không nâng trần lên?
+How about changing the pipe route? | Đổi tuyến ống thì sao?
+My suggestion is to move the pump room. | Đề xuất của tôi là dời phòng bơm.
+The advantage of this option is the lower cost. | Ưu điểm của phương án này là chi phí thấp hơn.
+The disadvantage is the longer time. | Nhược điểm là mất nhiều thời gian hơn.
+This option is faster but more expensive. | Phương án này nhanh hơn nhưng đắt hơn.
+Both options are possible. | Cả hai phương án đều khả thi.
+Which option do you prefer? | Bạn thích phương án nào hơn?
+We will prepare a sketch for you. | Chúng tôi sẽ chuẩn bị bản phác cho bạn.

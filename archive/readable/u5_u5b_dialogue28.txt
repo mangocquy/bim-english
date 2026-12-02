@@ -1,0 +1,26 @@
+# Ms Lim and Wei Ming review a material submission. Listen, then answer 3 questions.
+Ms Lim: Wei Ming, the contractor submitted a sample of the floor tile. What do you think? | Wei Ming, nhà thầu đã nộp mẫu gạch lát sàn. Anh thấy sao?
+Wei Ming: The colour is correct, but the size is six hundred by six hundred. The drawings say eight hundred by eight hundred. | Màu đúng nhưng kích thước sáu trăm nhân sáu trăm. Bản vẽ ghi tám trăm nhân tám trăm.
+Ms Lim: Then we cannot approve it. Let's reject it and write the reason clearly. | Vậy ta không thể duyệt. Hãy từ chối và ghi lý do rõ ràng.
+Wei Ming: I will reply with the comment 'Rejected, size not as specified' and ask for a new sample. | Tôi sẽ trả lời 'Rejected, size not as specified' và yêu cầu mẫu mới.
+
+Q: What was submitted?
+* A floor tile sample
+- A door
+- A lift
+- A drawing
+N: Mẫu gạch lát sàn.
+
+Q: What is wrong with the sample?
+* The size
+- The colour
+- The price
+- The country
+N: Sai kích thước.
+
+Q: What will Wei Ming do?
+* Reject it and ask for a new sample
+- Approve it
+- Ignore it
+- Buy it himself
+N: Từ chối và yêu cầu mẫu mới.

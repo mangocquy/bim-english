@@ -1,0 +1,26 @@
+# Hung and Wei Ming agree on wall type naming. Listen, then answer 3 questions.
+Hung: Wei Ming, our wall types have many different names. Some start with the material, some with the thickness. | Wei Ming, các loại tường của ta có nhiều tên khác nhau. Có tên bắt đầu bằng vật liệu, có tên bằng độ dày.
+Wei Ming: Let's agree on one rule: fire rating, then material, then thickness. For example, FR60 brick 200. | Hãy thống nhất một quy tắc: chịu lửa, rồi vật liệu, rồi độ dày. Ví dụ FR60 brick 200.
+Hung: What about walls without a fire rating? | Còn tường không có chịu lửa?
+Wei Ming: Use NFR instead. I will write the rule in the standards document. | Dùng NFR. Tôi sẽ ghi quy tắc vào tài liệu tiêu chuẩn.
+
+Q: What is the problem with wall type names?
+* They follow different rules
+- They are too short
+- They are in French
+- They are secret
+N: Mỗi tên theo một kiểu khác.
+
+Q: What comes first in the new rule?
+* Fire rating
+- Thickness
+- Colour
+- Price
+N: Chịu lửa trước.
+
+Q: What is used for walls without fire rating?
+* NFR
+- FR60
+- Zero
+- None
+N: Dùng NFR.

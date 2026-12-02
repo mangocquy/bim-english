@@ -1,0 +1,26 @@
+# Hung prepares the handover checklist with Ms Lim. Listen, then answer 3 questions.
+Hung: Ms Lim, the handover is in two weeks. What documents must we prepare? | Ms Lim, hai tuần nữa là bàn giao. Ta phải chuẩn bị những tài liệu gì?
+Ms Lim: The as-built drawings, the final model, and the list of all families used in the project. | Bản vẽ hoàn công, mô hình cuối và danh sách tất cả family dùng trong dự án.
+Hung: Should the model be purged and saved without the links? | Mô hình có cần dọn sạch và lưu không kèm liên kết không?
+Ms Lim: Yes. Purge it, remove the extra worksets, and send me the file size before we upload. | Có. Dọn sạch, bỏ các workset thừa và cho tôi biết dung lượng file trước khi tải lên.
+
+Q: When is the handover?
+* In two weeks
+- Tomorrow
+- In two years
+- Yesterday
+N: Hai tuần nữa.
+
+Q: Which document is on the list?
+* The as-built drawings
+- A holiday plan
+- A menu
+- A map of the city
+N: Bản vẽ hoàn công.
+
+Q: What should Hung send before uploading?
+* The file size
+- The weather
+- A song
+- A key
+N: Cho biết dung lượng file.

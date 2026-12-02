@@ -1,0 +1,33 @@
+# Meeting with Singapore: Mr Tan and Wei Ming discuss the risk of a late structural drawing. Listen, then answer 4 questions.
+Mr Tan: Wei Ming, the structural engineer says the revised drawings will be late by one week. If that happens, we cannot issue the tender set on the fifteenth. | Wei Ming, kỹ sư kết cấu nói bản vẽ sửa đổi sẽ trễ một tuần. Nếu vậy, ta không thể phát hành bộ đấu thầu vào ngày mười lăm.
+Wei Ming: We could issue the set on time with a note saying that the structural information is preliminary, although the contractors might price it with a high risk allowance. | Ta có thể phát hành đúng hạn kèm ghi chú nói rằng thông tin kết cấu là sơ bộ, dù nhà thầu có thể tính giá với khoản dự phòng rủi ro cao.
+Mr Tan: I prefer to ask the client for a short extension rather than send incomplete information. Please check what the impact on the programme would be. | Tôi muốn xin chủ đầu tư gia hạn ngắn hơn là gửi thông tin chưa đầy đủ. Hãy kiểm tra tác động lên tiến độ sẽ ra sao.
+Wei Ming: I will calculate it today. If we move the issue to the twenty-second, the contractor will still have enough time to prepare the tender. | Tôi sẽ tính ngay hôm nay. Nếu dời phát hành sang ngày hai mươi hai, nhà thầu vẫn có đủ thời gian chuẩn bị hồ sơ dự thầu.
+
+Q: How late will the structural drawings be?
+- One day
+* One week
+- One month
+- One year
+N: Trễ một tuần.
+
+Q: What is the risk of issuing preliminary information?
+- Nothing
+* Contractors may add a high risk allowance
+- The printer breaks
+- The client leaves
+N: Nhà thầu có thể tính dự phòng cao.
+
+Q: What does Mr Tan prefer?
+- Issue incomplete drawings
+* Ask the client for an extension
+- Cancel the tender
+- Ignore the delay
+N: Xin gia hạn.
+
+Q: What new date does Wei Ming suggest?
+- The fifteenth
+* The twenty-second
+- The first
+- The thirtieth
+N: Ngày hai mươi hai.

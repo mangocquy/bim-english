@@ -1,0 +1,26 @@
+# Priya checks the stair dimensions with Hung. Listen, then answer 3 questions.
+Priya: Hung, the stair on Level 3 has a riser of one hundred and eighty-five millimetres. Is that okay? | Hung, cầu thang Level 3 có chiều cao bậc một trăm tám mươi lăm milimét. Có ổn không?
+Hung: The code says the maximum riser is one hundred and eighty. So it is five millimetres too high. | Quy chuẩn nói chiều cao bậc tối đa là một trăm tám mươi. Vậy nó cao hơn năm milimét.
+Priya: Then I should add one more riser. What about the going? | Vậy em nên thêm một bậc. Còn chiều rộng mặt bậc?
+Hung: Keep the going at two hundred and eighty. Please check the headroom again after you change it. | Giữ mặt bậc hai trăm tám mươi. Hãy kiểm tra lại chiều cao thông thủy sau khi sửa.
+
+Q: What is the current riser height?
+- 175 mm
+- 180 mm
+* 185 mm
+- 190 mm
+N: Hiện là 185 mm.
+
+Q: What should Priya do to fix it?
+* Add one more riser
+- Remove the stair
+- Make the going smaller
+- Paint the stair
+N: Thêm một bậc nữa.
+
+Q: What should she check after changing it?
+* The headroom
+- The colour
+- The price
+- The weather
+N: Kiểm tra chiều cao thông thủy.

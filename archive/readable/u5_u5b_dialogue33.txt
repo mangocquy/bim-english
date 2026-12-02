@@ -1,0 +1,26 @@
+# Ms Lim reviews façade mock-up feedback with Mr Tan. Listen, then answer 3 questions.
+Ms Lim: Mr Tan, the client visited the façade mock-up and liked the glass, but not the aluminium colour. | Mr Tan, chủ đầu tư đã xem mô hình mặt dựng mẫu, họ thích kính nhưng không thích màu nhôm.
+Mr Tan: What colour do they prefer? | Họ thích màu nào?
+Ms Lim: A darker bronze. The supplier says it takes three weeks to prepare a new sample. | Màu đồng sẫm hơn. Nhà cung cấp nói cần ba tuần để làm mẫu mới.
+Mr Tan: Please ask for two colour options, so the client can decide in one meeting. | Hãy xin hai phương án màu để chủ đầu tư quyết trong một cuộc họp.
+
+Q: What did the client like?
+* The glass
+- The aluminium colour
+- The price
+- The door
+N: Họ thích kính.
+
+Q: How long to prepare a new sample?
+* Three weeks
+- Three days
+- Three hours
+- Three months
+N: Ba tuần.
+
+Q: What does Mr Tan ask for?
+* Two colour options
+- One option only
+- No sample
+- A cheaper glass
+N: Hai phương án màu.

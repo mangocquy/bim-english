@@ -1,0 +1,26 @@
+# Ms Lim asks Priya about overtime this week. Listen, then answer 3 questions.
+Ms Lim: Priya, we must issue the set on Friday. Can you work two hours extra on Wednesday and Thursday? | Priya, ta phải phát hành bộ bản vẽ vào thứ Sáu. Em làm thêm hai giờ vào thứ Tư và thứ Năm được không?
+Priya: Yes, I can. But I must leave by seven on Thursday because of a family event. | Được ạ. Nhưng thứ Năm em phải về trước bảy giờ vì có việc gia đình.
+Ms Lim: That is fine. Please write your hours in the timesheet and send it to me on Monday. | Không sao. Hãy ghi giờ vào bảng chấm công và gửi tôi vào thứ Hai.
+Priya: Okay, thank you for understanding. | Vâng, cảm ơn chị đã thông cảm.
+
+Q: When must the set be issued?
+* On Friday
+- On Monday
+- Next month
+- On Sunday
+N: Phát hành thứ Sáu.
+
+Q: When must Priya leave by seven?
+* On Thursday
+- On Wednesday
+- On Friday
+- On Saturday
+N: Thứ Năm phải về trước bảy giờ.
+
+Q: What should Priya send on Monday?
+* Her timesheet
+- Her drawings
+- Her resignation
+- A gift
+N: Gửi bảng chấm công.

@@ -1,0 +1,26 @@
+# Hung escalates a delay to Mr Tan. Listen, then answer 3 questions.
+Hung: Mr Tan, I need to inform you about a risk. The structural model is two weeks late, so we cannot finish the coordination on time. | Mr Tan, tôi cần báo một rủi ro. Mô hình kết cấu trễ hai tuần nên ta không thể hoàn thành phối hợp đúng hạn.
+Mr Tan: Have you spoken to the structural team? | Bạn đã nói với nhóm kết cấu chưa?
+Hung: Yes, twice. They say they are short of staff and cannot promise a new date. | Rồi, hai lần. Họ nói thiếu người và không hứa được ngày mới.
+Mr Tan: Thanks for telling me early. I will raise it with their manager today and ask for a recovery plan. | Cảm ơn đã báo sớm. Hôm nay tôi sẽ nêu với quản lý của họ và yêu cầu kế hoạch khắc phục.
+
+Q: What is late?
+* The structural model
+- The lunch
+- The bus
+- The invoice
+N: Mô hình kết cấu.
+
+Q: Why is it late?
+* The team is short of staff
+- They are on holiday
+- They lost the file
+- The client refused
+N: Thiếu nhân sự.
+
+Q: What will Mr Tan ask for?
+* A recovery plan
+- A holiday
+- A new client
+- A new logo
+N: Kế hoạch khắc phục.

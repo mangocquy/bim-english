@@ -1,0 +1,26 @@
+# Hung reads a comment from the structural consultant. Listen, then answer 3 questions.
+Hung: Ms Lim, the structural consultant commented that the column on gridline D-three is too close to the car ramp. | Ms Lim, tư vấn kết cấu nhận xét cột ở trục D3 quá gần dốc xe.
+Ms Lim: How close is it? | Gần đến mức nào?
+Hung: Only seven hundred millimetres from the wheel path. The minimum is one metre. | Chỉ bảy trăm milimét từ vệt bánh xe. Tối thiểu là một mét.
+Ms Lim: Then we should shift the ramp by three hundred millimetres. Please reply to the consultant with a sketch. | Vậy ta nên dịch dốc ba trăm milimét. Hãy trả lời tư vấn kèm một bản phác.
+
+Q: Which column is the comment about?
+* D3
+- A1
+- F6
+- B2
+N: Cột ở trục D3.
+
+Q: How far is the column from the wheel path?
+* 700 mm
+- 1 metre
+- 300 mm
+- 2 metres
+N: Chỉ 700 mm.
+
+Q: What should Hung send with the reply?
+* A sketch
+- A bill
+- A video
+- A key
+N: Gửi kèm bản phác.

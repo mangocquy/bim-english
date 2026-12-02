@@ -1,0 +1,39 @@
+# Priya (Singapore) and Hung (Vietnam) talk after checking the model. Listen, then answer 5 questions.
+Priya: So, about the model audit. First, the view templates are a mess. Some sheets still use the old template, so the line weights look different. Second, we found three families loaded in-place instead of as loadable families, which is why file size is growing. And third, the linked architectural model isn't using shared coordinates, so the survey point is off. | Vậy về đợt audit mô hình. Thứ nhất, các view template đang lộn xộn. Vài bản vẽ vẫn dùng template cũ nên độ dày nét nhìn khác nhau. Thứ hai, chúng tôi thấy ba family được tạo tại chỗ (in-place) thay vì family nạp được, nên dung lượng file đang tăng. Thứ ba, mô hình kiến trúc được link không dùng tọa độ chung nên điểm khảo sát bị lệch.
+Hung: Understood. For the families, I can rebuild them and purge unused ones. For the coordinates, should I acquire coordinates from the structure link, or publish from ours? | Tôi hiểu. Với các family, tôi có thể dựng lại và xóa những cái không dùng. Với tọa độ, tôi nên lấy tọa độ từ link kết cấu hay phát hành từ file của mình?
+Priya: Acquire from the structure model, please. And after that, run the model health check again and send me the warning count. Our target is under two hundred warnings. We'll review everything in Wednesday's call. If it still fails, we'll hold the next issue. | Hãy lấy từ mô hình kết cấu. Sau đó chạy lại model health check và gửi tôi số cảnh báo. Mục tiêu của chúng tôi là dưới hai trăm cảnh báo. Ta sẽ xem lại mọi thứ trong cuộc họp thứ Tư. Nếu vẫn chưa đạt, ta sẽ tạm dừng đợt phát hành tiếp theo.
+
+Q: Why do the line weights look different on some sheets?
+- A wrong printer was used
+* Some sheets use the old view template
+- Some fonts are missing
+- The scale is wrong
+N: Vài bản vẽ vẫn dùng view template cũ.
+
+Q: What is making the file size grow?
+- Too many sheets
+- Linked CAD files
+* In-place families
+- Large images
+N: Ba family tạo tại chỗ (in-place) làm file nặng thêm.
+
+Q: Where should the coordinates be acquired from?
+* The structure model
+- The architectural model
+- The survey file
+- The MEP model
+N: Acquire coordinates từ mô hình kết cấu.
+
+Q: What is the target for the warning count?
+- Under 20
+* Under 200
+- Under 2,000
+- Zero
+N: Mục tiêu: dưới hai trăm cảnh báo.
+
+Q: What happens if the model still fails the check?
+- They cancel the project
+* They hold the next issue
+- They restart the model
+- Nothing
+N: Họ sẽ tạm dừng đợt phát hành tiếp theo.

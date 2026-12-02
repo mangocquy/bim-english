@@ -1,0 +1,26 @@
+# Mr Tan asks Ms Lim about the facade panel sizes. Listen, then answer 3 questions.
+Mr Tan: Ms Lim, the facade supplier says the maximum panel width is one point two metres. Our drawings show one point five. | Ms Lim, nhà cung cấp mặt dựng nói bề rộng tấm tối đa là một mét hai. Bản vẽ của ta là một mét rưỡi.
+Ms Lim: Then we need to change the module. One point two does not divide well into the grid spacing. | Vậy ta cần đổi module. Một mét hai chia không đẹp theo khoảng lưới.
+Mr Tan: Try one point one five. Eight panels would fit into nine point two metres. | Thử một mét mười lăm. Tám tấm sẽ vừa chín mét hai.
+Ms Lim: Good idea. I will update the elevation and tell you the result tomorrow. | Ý hay. Tôi sẽ cập nhật mặt đứng và báo kết quả cho anh ngày mai.
+
+Q: What is the maximum panel width?
+- 1.0 metre
+* 1.2 metres
+- 1.5 metres
+- 2.0 metres
+N: Tối đa 1,2 mét.
+
+Q: Which panel width does Mr Tan suggest?
+* 1.15 metres
+- 1.5 metres
+- 0.9 metres
+- 2.4 metres
+N: Anh ấy gợi ý 1,15 mét.
+
+Q: What will Ms Lim update?
+* The elevation
+- The contract
+- The budget
+- The roof
+N: Cô ấy cập nhật mặt đứng.

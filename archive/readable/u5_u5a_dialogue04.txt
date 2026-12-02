@@ -1,0 +1,32 @@
+# Coordination meeting: Priya and Hung discuss the building coordinates and the survey point. Listen, then answer 4 questions.
+Priya: Hung, the survey shows the building is two hundred millimetres east of the position on our drawings. The surveyor sent a new coordinate file this morning. | Hung, bản khảo sát cho thấy tòa nhà lệch 200 mm về phía đông so với bản vẽ của ta. Người khảo sát gửi file tọa độ mới sáng nay.
+Hung: Should I move the building in the model, or change the survey point? | Tôi nên dời tòa nhà trong mô hình hay đổi điểm khảo sát?
+Priya: Please do not move the building. Update the survey point and publish the coordinates to all the linked models, then tell me when it is done. | Đừng dời tòa nhà. Hãy cập nhật điểm khảo sát và phát hành tọa độ cho tất cả mô hình liên kết, rồi báo tôi khi xong.
+
+Q: How far is the building from the drawings?
+- 20 millimetres west
+* 200 millimetres east
+- 2 metres north
+- 200 millimetres south
+N: Lệch 200 mm về phía đông.
+
+Q: Who sent the new coordinate file?
+- The client
+* The surveyor
+- The contractor
+- The architect
+N: Người khảo sát gửi.
+
+Q: What should Hung NOT do?
+- Update the survey point
+- Publish the coordinates
+* Move the building
+- Tell Priya
+N: Không dời tòa nhà.
+
+Q: What should Hung do when it is done?
+- Delete the old model
+* Tell Priya
+- Print the plans
+- Go home
+N: Báo cho Priya.

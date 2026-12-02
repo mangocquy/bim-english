@@ -1,0 +1,26 @@
+# Wei Ming and Priya discuss site levels. Listen, then answer 3 questions.
+Wei Ming: Priya, the survey says the site is half a metre lower than our model at the north corner. | Priya, bản khảo sát nói công trường thấp hơn mô hình của ta nửa mét ở góc bắc.
+Priya: That is a big difference. It will affect the ground floor level and the drainage. | Chênh lệch lớn. Nó sẽ ảnh hưởng cao độ tầng trệt và hệ thoát nước.
+Wei Ming: Please compare the survey file with our topography and tell me which one is correct. | Hãy so file khảo sát với địa hình của ta và cho tôi biết cái nào đúng.
+Priya: I will check the survey date. If it is newer, we should update our model. | Tôi sẽ xem ngày khảo sát. Nếu mới hơn, ta nên cập nhật mô hình.
+
+Q: How different is the site level?
+* Half a metre lower
+- Half a metre higher
+- Five metres lower
+- The same
+N: Thấp hơn nửa mét.
+
+Q: What will be affected?
+* Ground floor level and drainage
+- The lift only
+- The paint colour
+- The logo
+N: Cao độ tầng trệt và thoát nước.
+
+Q: What will Priya check?
+* The survey date
+- The price
+- The wall colour
+- The lift speed
+N: Ngày khảo sát.

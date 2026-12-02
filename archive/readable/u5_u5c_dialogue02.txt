@@ -1,0 +1,32 @@
+# Model audit: Priya and Hung talk about the warnings in the model. Listen, then answer 4 questions.
+Priya: Hung, the health check shows three hundred and twenty warnings. The biggest group is overlapping walls, then duplicate marks, then room separations that are not enclosed. | Hùng, kiểm tra cho thấy 320 cảnh báo. Nhóm lớn nhất là tường chồng nhau, rồi đến mark trùng, rồi các đường phân phòng chưa kín.
+Hung: I can fix the overlapping walls quickly. The duplicate marks may take longer because they are in the door schedule. | Tôi sửa tường chồng nhau nhanh được. Mark trùng có thể lâu hơn vì nằm trong bảng thống kê cửa.
+Priya: Fine. Fix the walls first, then the marks. Send me the count on Thursday. The target is below two hundred. | Được. Sửa tường trước rồi đến mark. Thứ Năm gửi tôi số lượng. Mục tiêu dưới 200.
+
+Q: How many warnings are there?
+- 32
+- 230
+* 320
+- 2,000
+N: 320 cảnh báo.
+
+Q: What is the biggest group?
+- Duplicate marks
+* Overlapping walls
+- Open rooms
+- Missing tags
+N: Tường chồng nhau.
+
+Q: Why may the duplicate marks take longer?
+* They are in the door schedule
+- They are hidden
+- They are in the CAD file
+- Nobody knows
+N: Chúng nằm trong bảng thống kê cửa.
+
+Q: What is the target?
+* Below 200 warnings
+- Zero warnings
+- Below 500 warnings
+- Exactly 320
+N: Dưới 200 cảnh báo.

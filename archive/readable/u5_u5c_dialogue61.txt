@@ -1,0 +1,33 @@
+# Negotiation: Hung and Mr Tan discuss an alternative proposal from the contractor for the facade. Listen, then answer 4 questions.
+Hung: Mr Tan, the contractor proposes to replace the aluminium panels with a cheaper material. They say it will save two weeks, but the sample has not been approved. | Mr Tan, nhà thầu đề xuất thay tấm nhôm bằng vật liệu rẻ hơn. Họ nói sẽ tiết kiệm hai tuần, nhưng mẫu chưa được duyệt.
+Mr Tan: We cannot decide on the basis of the price alone. Ask them for the fire test certificate and the warranty period, and tell them we need the information within three days. | Ta không thể quyết định chỉ dựa trên giá. Hãy yêu cầu họ cung cấp chứng chỉ thử lửa và thời gian bảo hành, và nói ta cần thông tin trong ba ngày.
+Hung: Should I also mention that the architect has to approve the appearance? They might be surprised if the colour looks different on site. | Tôi có nên nói thêm rằng kiến trúc sư phải duyệt về hình thức không? Họ có thể ngạc nhiên nếu màu trên công trường trông khác.
+Mr Tan: Yes, that is important. If they cannot provide the documents, we will reject the proposal and keep the original specification. | Có, điều đó quan trọng. Nếu họ không cung cấp được tài liệu, ta sẽ từ chối đề xuất và giữ nguyên chỉ dẫn kỹ thuật ban đầu.
+
+Q: What does the contractor want to replace?
+* The aluminium panels
+- The doors
+- The slab
+- The stair
+N: Tấm nhôm.
+
+Q: What documents are requested?
+* A fire test certificate and the warranty period
+- A holiday plan
+- A photo
+- A menu
+N: Chứng chỉ thử lửa và thời gian bảo hành.
+
+Q: Who must approve the appearance?
+- The contractor
+* The architect
+- The driver
+- The guard
+N: Kiến trúc sư.
+
+Q: What will happen if the documents are not provided?
+- The proposal is accepted
+* The proposal is rejected
+- The project is cancelled
+- Nothing
+N: Đề xuất bị từ chối.

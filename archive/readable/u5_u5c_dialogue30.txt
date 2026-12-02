@@ -1,0 +1,26 @@
+# Priya and Hung coordinate sleeves through the structure. Listen, then answer 3 questions.
+Priya: Hung, the MEP team needs forty sleeves through the Level 2 slab. Have you checked them in the structure model? | Hung, nhóm MEP cần bốn mươi ống lồng xuyên sàn Level 2. Bạn đã kiểm tra trong mô hình kết cấu chưa?
+Hung: Six of them are too close to the beams. The engineer wants at least two hundred millimetres of clearance. | Sáu cái quá gần dầm. Kỹ sư muốn khoảng hở ít nhất hai trăm milimét.
+Priya: Then MEP should move those six sleeves. Please send them a marked-up plan. | Vậy MEP nên dời sáu ống lồng đó. Hãy gửi họ mặt bằng đã đánh dấu.
+Hung: I will, and I will ask them to confirm the new positions in a coordination meeting. | Tôi sẽ gửi và nhờ họ xác nhận vị trí mới trong buổi họp phối hợp.
+
+Q: How many sleeves are needed?
+* Forty
+- Four
+- Four hundred
+- Fourteen
+N: Bốn mươi.
+
+Q: How many are too close to beams?
+* Six
+- Sixteen
+- Sixty
+- None
+N: Sáu cái.
+
+Q: What clearance does the engineer want?
+* 200 millimetres
+- 20 millimetres
+- 2 metres
+- 2 millimetres
+N: Ít nhất 200 mm.

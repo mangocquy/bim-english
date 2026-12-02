@@ -1,0 +1,30 @@
+# Voice message from Hung with a progress update. Listen, then answer 4 questions.
+Hung: Hello Mr Tan, Hung here. A short update on the Block C model. The floor plans are about ninety percent done and the sections are done. I am still waiting for the structural model for Level 8 and above, so the stair cores are not final. I expect to finish by Friday if I get the file tomorrow. | Chào ông Tan, Hùng đây. Cập nhật ngắn về mô hình Block C. Mặt bằng đã xong khoảng 90% và mặt cắt đã xong. Tôi vẫn chờ mô hình kết cấu từ Level 8 trở lên nên lõi cầu thang chưa chốt. Tôi dự kiến xong trước thứ Sáu nếu ngày mai nhận được file.
+
+Q: How complete are the floor plans?
+* About 90 percent
+- About 19 percent
+- 100 percent
+- About 50 percent
+N: Khoảng 90%.
+
+Q: What is Hung waiting for?
+* The structural model
+- The client
+- The invoice
+- A new computer
+N: Chờ mô hình kết cấu.
+
+Q: Which part is not final?
+- The sections
+* The stair cores
+- The façade
+- The site plan
+N: Lõi cầu thang.
+
+Q: When does Hung expect to finish?
+* Friday
+- Monday
+- Next month
+- Today
+N: Trước thứ Sáu.

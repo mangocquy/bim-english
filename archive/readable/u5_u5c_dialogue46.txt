@@ -1,0 +1,26 @@
+# Wei Ming reviews BIM training for new staff. Listen, then answer 3 questions.
+Wei Ming: Hung, two new colleagues join next week. What training should they have in the first month? | Hung, tuần sau có hai đồng nghiệp mới. Tháng đầu họ nên được đào tạo gì?
+Hung: First, our standards and file naming. Then worksharing, so they do not break the central model. | Đầu tiên là tiêu chuẩn và cách đặt tên file. Sau đó là worksharing để họ không làm hỏng mô hình trung tâm.
+Wei Ming: I suggest pairing each one with a senior colleague for two weeks. | Tôi đề xuất ghép mỗi người với một đồng nghiệp senior trong hai tuần.
+Hung: Good idea. I will make a short test to check what they learned. | Ý hay. Tôi sẽ làm bài kiểm tra ngắn để xem họ học được gì.
+
+Q: When do the new colleagues join?
+* Next week
+- Last year
+- Yesterday
+- Next decade
+N: Tuần sau.
+
+Q: Why teach worksharing?
+* So they do not break the central model
+- To pass the time
+- For the client
+- For lunch
+N: Để không làm hỏng mô hình trung tâm.
+
+Q: What will Hung make?
+* A short test
+- A new building
+- A menu
+- A movie
+N: Bài kiểm tra ngắn.

@@ -1,0 +1,26 @@
+# Priya exports a quantity schedule to Excel. Listen, then answer 3 questions.
+Priya: Mr Tan, I exported the wall area schedule to Excel, but the numbers have many decimals. | Mr Tan, em đã xuất bảng diện tích tường sang Excel nhưng số có rất nhiều chữ số thập phân.
+Mr Tan: In Revit, set the format to two decimal places before exporting. It is easier than fixing it in Excel. | Trong Revit, hãy đặt định dạng hai chữ số thập phân trước khi xuất. Dễ hơn là sửa trong Excel.
+Priya: Also, the total at the bottom is missing. | Ngoài ra, tổng ở cuối bị thiếu.
+Mr Tan: Turn on grand totals in the schedule properties and export again. | Bật tổng cộng trong thuộc tính bảng rồi xuất lại.
+
+Q: What did Priya export?
+* A wall area schedule
+- A photo
+- A video
+- A sketch
+N: Bảng diện tích tường.
+
+Q: How many decimal places should be set?
+* Two
+- Ten
+- None
+- Five
+N: Hai chữ số thập phân.
+
+Q: What should be turned on to see the total?
+* Grand totals
+- The lights
+- The printer
+- The sound
+N: Bật Grand totals.

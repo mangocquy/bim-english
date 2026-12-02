@@ -1,0 +1,33 @@
+# Coordination meeting: Priya and Ms Lim discuss the way the survey coordinates are used in the models. Listen, then answer 4 questions.
+Priya: Ms Lim, when I link the structural model, it appears three hundred metres from our building. I think it is using a different survey point. | Ms Lim, khi em liên kết mô hình kết cấu, nó nằm cách tòa nhà của ta ba trăm mét. Em nghĩ nó dùng điểm khảo sát khác.
+Ms Lim: Do not move anything yet. First ask the structural team which coordinate system they used, and then check it against the surveyor's file. | Đừng dời gì cả. Trước hết hãy hỏi nhóm kết cấu họ dùng hệ tọa độ nào, rồi đối chiếu với file của người khảo sát.
+Priya: If their model is wrong, they will have to republish it, which could take a day. Should I tell Singapore about the possible delay? | Nếu mô hình của họ sai, họ sẽ phải phát hành lại, việc đó có thể mất một ngày. Em có nên báo Singapore về khả năng chậm không?
+Ms Lim: Wait until we know the cause. If it is only a setting, it will be solved quickly, and there is no need to worry them. | Hãy đợi đến khi biết nguyên nhân. Nếu chỉ là một thiết lập thì sẽ giải quyết nhanh và không cần làm họ lo.
+
+Q: What is wrong with the linked model?
+* It appears far from the building
+- It is missing
+- It has no colour
+- It is too small
+N: Nằm cách tòa nhà 300 m.
+
+Q: What does Ms Lim tell Priya to do first?
+* Ask which coordinate system was used
+- Move the model
+- Delete the link
+- Call the client
+N: Hỏi hệ tọa độ.
+
+Q: What might the structural team have to do?
+* Republish their model
+- Buy software
+- Move house
+- Cancel the project
+N: Phát hành lại mô hình.
+
+Q: Why not tell Singapore yet?
+* The cause is not known
+- It is a secret
+- They are on holiday
+- They do not care
+N: Chưa biết nguyên nhân.

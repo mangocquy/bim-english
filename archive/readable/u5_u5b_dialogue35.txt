@@ -1,0 +1,26 @@
+# Mr Tan prepares for a design review. Listen, then answer 3 questions.
+Mr Tan: Ms Lim, the design review with the client is on Wednesday. Is the presentation ready? | Ms Lim, buổi duyệt thiết kế với chủ đầu tư là thứ Tư. Bài thuyết trình xong chưa?
+Ms Lim: Nearly. I still need three renders and a summary of the changes since the last review. | Gần xong. Tôi còn cần ba ảnh phối cảnh và tóm tắt các thay đổi từ lần duyệt trước.
+Mr Tan: Keep it to ten slides. The client has only forty-five minutes. | Giữ trong mười slide. Chủ đầu tư chỉ có bốn mươi lăm phút.
+Ms Lim: Understood. I will send you the draft tomorrow at noon. | Rõ. Tôi sẽ gửi bản nháp trưa mai.
+
+Q: When is the design review?
+* On Wednesday
+- On Sunday
+- Today
+- Next year
+N: Thứ Tư.
+
+Q: What does Ms Lim still need?
+* Three renders and a summary
+- A new lift
+- A new client
+- Nothing
+N: Ba ảnh phối cảnh và tóm tắt.
+
+Q: How many slides should there be?
+* Ten
+- Fifty
+- One
+- A hundred
+N: Mười slide.

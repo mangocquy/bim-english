@@ -1,0 +1,26 @@
+# Priya and Wei Ming discuss a door swing conflict. Listen, then answer 3 questions.
+Priya: Wei Ming, the door swing of the storeroom hits the lift door on Level 3. | Wei Ming, cánh cửa kho mở va vào cửa thang máy ở Level 3.
+Wei Ming: We can change it to an outward-opening door, but the corridor is only one point two metres wide. | Ta có thể đổi sang cửa mở ra ngoài nhưng hành lang chỉ rộng một mét hai.
+Priya: Then a sliding door might be better. It does not need any swing space. | Vậy cửa trượt có thể tốt hơn. Nó không cần khoảng quay.
+Wei Ming: Agreed. Please check the cost with the contractor and show the option on the plan. | Đồng ý. Hãy hỏi chi phí với nhà thầu và thể hiện phương án trên mặt bằng.
+
+Q: What is the problem with the storeroom door?
+* It hits the lift door
+- It is too small
+- It is red
+- It has no handle
+N: Va vào cửa thang máy.
+
+Q: How wide is the corridor?
+* 1.2 metres
+- 2.2 metres
+- 0.8 metres
+- 3 metres
+N: Rộng 1,2 m.
+
+Q: What does Priya suggest?
+* A sliding door
+- A bigger lift
+- A new corridor
+- No door
+N: Cửa trượt.

@@ -1,0 +1,26 @@
+# Priya asks Wei Ming about window sill height. Listen, then answer 3 questions.
+Priya: Wei Ming, the windows in the Level 6 bedrooms start at four hundred millimetres above the floor. Is that safe? | Wei Ming, cửa sổ phòng ngủ Level 6 bắt đầu cao bốn trăm milimét so với sàn. Vậy có an toàn không?
+Wei Ming: No. Above the second floor, the sill must be at least nine hundred millimetres, or we need a guard. | Không. Từ tầng hai trở lên, bệ cửa phải cao ít nhất chín trăm milimét hoặc cần có lan can.
+Priya: Raising the sill will change the elevation. Should I use a fixed glass guard instead? | Nâng bệ cửa sẽ đổi mặt đứng. Em dùng lan can kính cố định thay thế được không?
+Wei Ming: Yes, that is simpler. Please show it in the plan and the elevation. | Được, đơn giản hơn. Hãy thể hiện trong mặt bằng và mặt đứng.
+
+Q: How high are the windows now?
+* 400 mm
+- 900 mm
+- 1,100 mm
+- 1,500 mm
+N: Hiện cao 400 mm.
+
+Q: What is the minimum sill height without a guard?
+- 600 mm
+* 900 mm
+- 1,200 mm
+- 2,000 mm
+N: Ít nhất 900 mm.
+
+Q: What does Priya suggest instead?
+* A fixed glass guard
+- A bigger window
+- A wall
+- A new floor
+N: Dùng lan can kính cố định.

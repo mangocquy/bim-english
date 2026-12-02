@@ -1,0 +1,26 @@
+# Priya and Mr Tan discuss a lessons learned review. Listen, then answer 3 questions.
+Priya: Mr Tan, the project is finished. Should we hold a lessons learned meeting? | Mr Tan, dự án đã xong. Ta có nên họp rút kinh nghiệm không?
+Mr Tan: Yes. Please ask everyone to write down three things that went well and three that did not. | Có. Hãy nhờ mọi người ghi ba điều tốt và ba điều chưa tốt.
+Priya: One problem was late consultant data. Another was too many revisions in the final month. | Một vấn đề là dữ liệu tư vấn trễ. Vấn đề khác là quá nhiều lần sửa trong tháng cuối.
+Mr Tan: Good. We will turn them into actions for the next project, and keep them in the BIM standards. | Tốt. Ta sẽ biến chúng thành hành động cho dự án sau và lưu vào tiêu chuẩn BIM.
+
+Q: What kind of meeting is proposed?
+* Lessons learned
+- Birthday
+- Interview
+- Sales
+N: Họp rút kinh nghiệm.
+
+Q: What was one problem?
+* Late consultant data
+- Too many holidays
+- Free coffee
+- A short project
+N: Dữ liệu tư vấn trễ.
+
+Q: Where will the actions be kept?
+* In the BIM standards
+- In a drawer
+- On a poster
+- Nowhere
+N: Trong tiêu chuẩn BIM.

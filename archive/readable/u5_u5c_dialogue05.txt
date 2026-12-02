@@ -1,0 +1,32 @@
+# Model audit: Priya checks worksets and ownership. Listen, then answer 4 questions.
+Priya: I opened the central file and saw that eighty elements are still owned by Hung. Worksets are also not named properly. Some are called workset one and workset two. | Tôi mở file trung tâm và thấy 80 đối tượng vẫn do Hùng sở hữu. Các workset cũng đặt tên chưa đúng. Có cái tên là workset one và workset two.
+Hung: I forgot to relinquish when I left last night. I will sync with central and relinquish everything now. | Tôi quên trả quyền khi về tối qua. Tôi sẽ đồng bộ rồi trả hết quyền ngay.
+Priya: Thanks. And please rename the worksets by discipline, like shell, core, interior and furniture, so everyone knows where to work. | Cảm ơn. Và hãy đổi tên workset theo bộ môn, như vỏ, lõi, nội thất và đồ nội thất để ai cũng biết làm ở đâu.
+
+Q: How many elements are owned by Hung?
+- 8
+- 18
+* 80
+- 800
+N: 80 đối tượng.
+
+Q: Why does Hung still own them?
+* He forgot to relinquish
+- The model is broken
+- Priya took them
+- They are locked by the client
+N: Anh quên trả quyền.
+
+Q: What is wrong with the workset names?
+* They are not meaningful
+- They are too long
+- They are in capitals
+- They are empty
+N: Tên chưa có ý nghĩa.
+
+Q: Which is NOT given as a new workset name?
+- Shell
+- Core
+- Interior
+* Basement
+N: Basement không được nhắc.

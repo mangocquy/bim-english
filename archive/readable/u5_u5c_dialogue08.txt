@@ -1,0 +1,26 @@
+# Wei Ming asks Hung to clean up a linked CAD file. Listen, then answer 3 questions.
+Wei Ming: Hung, the structural CAD file you linked has hundreds of layers. It makes the view very messy. | Hung, file CAD kết cấu bạn liên kết có hàng trăm layer. Nó làm view rất rối.
+Hung: Sorry. I did not have time to clean it. Which layers should I keep? | Xin lỗi. Tôi chưa có thời gian dọn. Tôi nên giữ những layer nào?
+Wei Ming: Keep only the columns, beams and walls. Delete all the dimensions and the text. | Chỉ giữ cột, dầm và tường. Xóa hết kích thước và chữ.
+Hung: Got it. I will clean it today and link it again before the afternoon meeting. | Rõ. Tôi sẽ dọn trong hôm nay và liên kết lại trước cuộc họp chiều.
+
+Q: What is wrong with the CAD file?
+* It has too many layers
+- It is the wrong scale
+- It has no walls
+- It is a PDF
+N: File có hàng trăm layer.
+
+Q: Which layers should Hung keep?
+* Columns, beams and walls
+- Dimensions and text
+- Only the grids
+- All of them
+N: Giữ cột, dầm, tường.
+
+Q: When will Hung link it again?
+* Before the afternoon meeting
+- Next month
+- After the handover
+- Tomorrow night
+N: Trước cuộc họp chiều.

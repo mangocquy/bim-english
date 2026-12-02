@@ -1,0 +1,26 @@
+# Mr Tan asks Priya to train a new colleague. Listen, then answer 3 questions.
+Mr Tan: Priya, a new staff member, Hung, joins on Monday. Can you show him the Revit basics? | Priya, nhân viên mới tên Hung vào thứ Hai. Em chỉ anh ấy những điều cơ bản về Revit được không?
+Priya: Of course. Should I start with the project template or with modelling walls? | Dĩ nhiên. Em bắt đầu bằng template dự án hay dựng tường?
+Mr Tan: Start with the template and the file naming rule. Then give him a small task, like a toilet layout. | Bắt đầu bằng template và quy tắc đặt tên file. Sau đó giao việc nhỏ, như mặt bằng nhà vệ sinh.
+Priya: Good. I will prepare a short checklist for him. | Được. Em sẽ chuẩn bị một danh sách kiểm tra ngắn cho anh ấy.
+
+Q: When does Hung join?
+* On Monday
+- On Friday
+- Next year
+- Yesterday
+N: Hung vào thứ Hai.
+
+Q: What should Priya teach first?
+* The template and file naming
+- Rendering
+- Cost estimating
+- Site safety only
+N: Bắt đầu bằng template và quy tắc tên file.
+
+Q: What will Priya prepare?
+* A short checklist
+- A new building
+- A holiday plan
+- A contract
+N: Một danh sách kiểm tra ngắn.

@@ -1,0 +1,26 @@
+# Hung corrects a wrong file name. Listen, then answer 3 questions.
+Mr Tan: Hung, the file you sent is called final-final-two. That is not a good name. | Hung, file bạn gửi tên là final-final-two. Tên đó không tốt.
+Hung: I am sorry. I was in a hurry. | Tôi xin lỗi. Tôi đang vội.
+Mr Tan: Please use the company rule: project, discipline, level, and date. | Hãy dùng quy tắc công ty: dự án, bộ môn, tầng và ngày.
+Hung: Understood. I will rename it and send it again. | Rõ. Tôi sẽ đổi tên và gửi lại.
+
+Q: What is wrong with the file?
+* The name is not good
+- It is empty
+- It is too small
+- It is a photo
+N: Tên file không tốt.
+
+Q: What does the company rule include?
+* Project, discipline, level and date
+- Only the date
+- Only the colour
+- Nothing
+N: Dự án, bộ môn, tầng, ngày.
+
+Q: What will Hung do?
+* Rename it and send it again
+- Delete it
+- Ignore it
+- Print it
+N: Đổi tên và gửi lại.

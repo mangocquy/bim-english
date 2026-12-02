@@ -1,0 +1,26 @@
+# Ms Lim asks Priya about a deadline. Listen, then answer 3 questions.
+Ms Lim: Priya, when is the deadline for the Level 5 plans? | Priya, hạn nộp mặt bằng Level 5 là khi nào?
+Priya: It is next Wednesday, at five o'clock. | Là thứ Tư tuần sau, lúc năm giờ.
+Ms Lim: Do you think you can finish on time? | Bạn nghĩ mình xong đúng hạn không?
+Priya: Yes, I think so. If there is a problem, I will tell you early. | Vâng, tôi nghĩ vậy. Nếu có vấn đề, tôi sẽ báo sớm.
+
+Q: Which plans are due?
+* Level 5
+- Level 1
+- The roof
+- The site plan
+N: Mặt bằng Level 5.
+
+Q: When is the deadline?
+* Next Wednesday at five
+- Tomorrow at nine
+- Friday at noon
+- Next month
+N: Thứ Tư tuần sau lúc năm giờ.
+
+Q: What will Priya do if there is a problem?
+* Tell Ms Lim early
+- Wait silently
+- Cancel the work
+- Go home
+N: Báo sớm.

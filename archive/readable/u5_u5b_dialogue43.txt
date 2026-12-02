@@ -1,0 +1,26 @@
+# Hung sets up views for a new phase. Listen, then answer 3 questions.
+Hung: Ms Lim, we are starting the construction documents phase. Do I need new view templates? | Ms Lim, ta bắt đầu giai đoạn hồ sơ thi công. Tôi có cần view template mới không?
+Ms Lim: Yes. Make a copy of the design templates and change the detail level to fine. | Có. Sao chép các template thiết kế và đổi mức chi tiết sang fine.
+Hung: Should the room tags show the area too? | Tag phòng có hiện cả diện tích không?
+Ms Lim: Yes, name and area, but only on the floor plans. Please test it on one level first. | Có, tên và diện tích nhưng chỉ trên mặt bằng. Hãy thử trên một tầng trước.
+
+Q: Which phase is starting?
+* Construction documents
+- Handover
+- Demolition
+- Marketing
+N: Hồ sơ thi công.
+
+Q: What should the detail level be?
+* Fine
+- Coarse
+- Hidden
+- None
+N: Mức chi tiết fine.
+
+Q: Where should Hung test first?
+* On one level
+- On all levels
+- In the lobby only
+- On the roof only
+N: Thử trên một tầng.

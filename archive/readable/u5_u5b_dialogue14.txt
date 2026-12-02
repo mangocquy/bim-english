@@ -1,0 +1,26 @@
+# Mr Tan and Priya check the area schedule. Listen, then answer 3 questions.
+Mr Tan: Priya, the gross floor area in the schedule is twelve thousand square metres. The approval says eleven thousand five hundred. | Priya, tổng diện tích sàn trong bảng là mười hai nghìn mét vuông. Bản duyệt ghi mười một nghìn năm trăm.
+Priya: I think the area boundary lines include the open balconies. They should not count. | Em nghĩ đường biên diện tích gồm cả ban công hở. Chúng không nên tính.
+Mr Tan: Right. Fix the boundaries and send me the new total before noon. | Đúng. Hãy sửa đường biên và gửi tôi tổng mới trước buổi trưa.
+Priya: Yes, I will also export the schedule to Excel for the team. | Vâng, em cũng sẽ xuất bảng ra Excel cho cả nhóm.
+
+Q: What area does the approval allow?
+* 11,500 square metres
+- 12,000 square metres
+- 10,000 square metres
+- 15,000 square metres
+N: Bản duyệt ghi 11.500 m².
+
+Q: Why is the total too high?
+* Balconies are counted
+- The roof is counted
+- A tree is counted
+- The lifts are missing
+N: Ban công hở bị tính vào.
+
+Q: When must Priya send the new total?
+* Before noon
+- Next week
+- After the meeting tomorrow
+- Tonight at midnight
+N: Trước buổi trưa.

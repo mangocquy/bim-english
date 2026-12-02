@@ -1,0 +1,26 @@
+# Wei Ming welcomes Priya to a kick-off meeting. Listen, then answer 3 questions.
+Wei Ming: Good morning, everyone. Welcome to the kick-off meeting for the new hotel project. | Chào buổi sáng mọi người. Chào mừng đến buổi khởi động dự án khách sạn mới.
+Wei Ming: The project has two hundred rooms, and the design stage is six months. | Dự án có hai trăm phòng và giai đoạn thiết kế kéo dài sáu tháng.
+Priya: Who is the client? | Chủ đầu tư là ai?
+Wei Ming: The client is a hotel company from Singapore. We will meet them next week. | Chủ đầu tư là một công ty khách sạn ở Singapore. Tuần sau ta sẽ gặp họ.
+
+Q: What kind of project is it?
+* A hotel
+- A school
+- A bridge
+- A house
+N: Khách sạn.
+
+Q: How many rooms does it have?
+* 200
+- 20
+- 2,000
+- 12
+N: Hai trăm phòng.
+
+Q: How long is the design stage?
+* Six months
+- Six days
+- Six years
+- Two weeks
+N: Sáu tháng.

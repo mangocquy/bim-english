@@ -1,0 +1,33 @@
+# Weekly review: Priya and Ms Lim talk about delivering an urgent drawing set while some information is still missing. Listen, then answer 4 questions.
+Priya: Ms Lim, the contractor needs the foundation drawings tomorrow, but the soil report is still missing. If we issue them now, they may have to be corrected later. | Ms Lim, nhà thầu cần bản vẽ móng vào ngày mai, nhưng báo cáo địa chất vẫn thiếu. Nếu phát hành bây giờ, có thể phải sửa sau.
+Ms Lim: We could issue them marked as for information only, and clearly say that construction must not start until the final revision is released. | Ta có thể phát hành với dấu chỉ để tham khảo, và nói rõ rằng không được thi công cho đến khi revision cuối được ban hành.
+Priya: Will that protect us if the contractor starts early anyway? I would like the instruction to be clear in the email. | Cách đó có bảo vệ ta nếu nhà thầu vẫn bắt đầu sớm không? Em muốn chỉ dẫn được ghi rõ trong email.
+Ms Lim: It will help, but only if the message is sent to the project manager as well. I will check the wording before you send it. | Nó có giúp, nhưng chỉ khi thông điệp cũng được gửi cho quản lý dự án. Tôi sẽ kiểm tra cách viết trước khi em gửi.
+
+Q: What information is missing?
+* The soil report
+- The door schedule
+- The site photo
+- The logo
+N: Báo cáo địa chất.
+
+Q: How should the drawings be marked?
+* For information only
+- Final
+- Cancelled
+- Secret
+N: Chỉ để tham khảo.
+
+Q: What must not happen until the final revision?
+* Construction must not start
+- The meeting
+- The lunch
+- The upload
+N: Không được thi công.
+
+Q: Who else should receive the email?
+* The project manager
+- The driver
+- The cleaner
+- The neighbour
+N: Quản lý dự án.

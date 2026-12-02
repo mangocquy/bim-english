@@ -1,0 +1,26 @@
+# Ms Lim and Mr Tan prepare a tender clarification list. Listen, then answer 3 questions.
+Ms Lim: Mr Tan, the tenderers sent forty questions. Many of them ask about the same drawing. | Mr Tan, các nhà thầu gửi bốn mươi câu hỏi. Nhiều câu hỏi về cùng một bản vẽ.
+Mr Tan: Then group them by drawing, and answer once. Send the same answer to everyone to keep it fair. | Vậy gộp theo bản vẽ và trả lời một lần. Gửi cùng câu trả lời cho mọi người để công bằng.
+Ms Lim: Some questions show real errors in our drawings. Should we issue an addendum? | Một số câu hỏi cho thấy lỗi thật trong bản vẽ. Ta có nên phát hành phụ lục không?
+Mr Tan: Yes. Correct the drawings, issue an addendum, and give the tenderers extra time to adjust. | Có. Sửa bản vẽ, phát hành phụ lục và cho nhà thầu thêm thời gian điều chỉnh.
+
+Q: How many questions were sent?
+* Forty
+- Four
+- Fourteen
+- Four hundred
+N: Bốn mươi.
+
+Q: Why send the same answer to everyone?
+* To keep it fair
+- To save time only
+- To hide errors
+- To confuse them
+N: Để công bằng.
+
+Q: What should be issued for real errors?
+* An addendum
+- A bill
+- A holiday notice
+- Nothing
+N: Phụ lục.

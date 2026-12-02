@@ -1,0 +1,26 @@
+# Wei Ming asks Hung about the weather and the site visit. Listen, then answer 3 questions.
+Wei Ming: Hung, it is going to rain tomorrow. Should we still go to the site? | Hung, ngày mai sẽ mưa. Ta vẫn đi công trường chứ?
+Hung: The slab is wet and slippery when it rains. It is not safe. | Khi mưa sàn ướt và trơn. Không an toàn.
+Wei Ming: Then let's go on Thursday instead. Can you tell the contractor? | Vậy đi vào thứ Năm. Bạn báo nhà thầu được không?
+Hung: Yes, I will call him this afternoon. | Được, chiều nay tôi sẽ gọi anh ấy.
+
+Q: What will the weather be tomorrow?
+* Rainy
+- Sunny
+- Windy only
+- Snowy
+N: Trời mưa.
+
+Q: Why is it not safe?
+* The slab is wet and slippery
+- The site is closed
+- There is no electricity
+- It is a holiday
+N: Sàn ướt và trơn.
+
+Q: When will they go instead?
+* On Thursday
+- Tomorrow
+- Next year
+- Tonight
+N: Thứ Năm.

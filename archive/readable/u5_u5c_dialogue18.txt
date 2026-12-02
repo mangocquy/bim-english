@@ -1,0 +1,26 @@
+# Hung asks Wei Ming about project coordinates. Listen, then answer 3 questions.
+Hung: Wei Ming, the structure model is two hundred metres away from our model. Why? | Wei Ming, mô hình kết cấu cách mô hình của ta hai trăm mét. Vì sao?
+Wei Ming: Probably someone linked it by origin to origin. It should be linked by shared coordinates. | Có lẽ ai đó liên kết theo gốc tọa độ. Nó phải được liên kết theo tọa độ chung.
+Hung: Should I reload the link? | Tôi nạp lại liên kết nhé?
+Wei Ming: No. Acquire coordinates from the structure model, save, and then reload the link. | Không. Hãy acquire tọa độ từ mô hình kết cấu, lưu, rồi mới nạp lại liên kết.
+
+Q: How far apart are the two models?
+* 200 metres
+- 20 metres
+- 2 metres
+- 2 kilometres
+N: Cách nhau 200 mét.
+
+Q: What was probably done wrong?
+* Linked origin to origin
+- Linked by email
+- Printed the model
+- Deleted a level
+N: Liên kết gốc với gốc.
+
+Q: What should Hung do first?
+* Acquire coordinates from the structure model
+- Delete the link
+- Restart the building
+- Ask the client
+N: Acquire tọa độ từ mô hình kết cấu.

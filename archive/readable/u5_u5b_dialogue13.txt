@@ -1,0 +1,26 @@
+# Hung and Mr Tan discuss basement waterproofing. Listen, then answer 3 questions.
+Hung: Mr Tan, the waterproofing detail for the basement wall is missing from the set. | Mr Tan, chi tiết chống thấm tường tầng hầm bị thiếu trong bộ bản vẽ.
+Mr Tan: Use the standard detail from our library. The membrane goes on the outside, and a protection board covers it. | Dùng chi tiết chuẩn trong thư viện của ta. Màng chống thấm nằm bên ngoài và có tấm bảo vệ phủ lên.
+Hung: Should I show it at the slab joint as well? | Tôi có thể hiện cả ở mối nối sàn không?
+Mr Tan: Yes. That is where most leaks happen, so draw it clearly. | Có. Đó là nơi hay rò rỉ nhất nên hãy vẽ rõ.
+
+Q: What is missing from the drawing set?
+* A waterproofing detail
+- A door
+- A roof plan
+- A lift
+N: Thiếu chi tiết chống thấm.
+
+Q: Where does the membrane go?
+* On the outside
+- On the inside
+- Under the carpet
+- On the roof
+N: Màng nằm bên ngoài.
+
+Q: Why should the slab joint be shown?
+* Most leaks happen there
+- It is pretty
+- It is cheap
+- It is the client's wish
+N: Rò rỉ thường xảy ra ở đó.

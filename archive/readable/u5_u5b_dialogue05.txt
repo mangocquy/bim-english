@@ -1,0 +1,30 @@
+# Voice message from Ms Lim about the documents for the contractor. Listen, then answer 4 questions.
+Ms Lim: Hi Hung, it is Ms Lim. The contractor has asked for the façade drawings in DWG format, together with the PDF set. Please export the elevations and details, but do not include the interior plans. Put everything in the shared folder and name the files with the revision. Let me know when it is ready. | Chào Hùng, cô Lim đây. Nhà thầu yêu cầu bản vẽ mặt đứng dạng DWG cùng bộ PDF. Hãy xuất mặt đứng và chi tiết nhưng đừng kèm mặt bằng nội thất. Để tất cả vào thư mục dùng chung và đặt tên file theo revision. Báo cô khi xong.
+
+Q: Which format does the contractor want?
+* DWG and PDF
+- Excel only
+- Photos
+- Word
+N: DWG cùng bộ PDF.
+
+Q: What should NOT be included?
+- The elevations
+- The details
+* The interior plans
+- The PDF set
+N: Không kèm mặt bằng nội thất.
+
+Q: Where should the files be put?
+* The shared folder
+- An email
+- A USB
+- The desktop
+N: Thư mục dùng chung.
+
+Q: How should the files be named?
+* With the revision
+- With the date only
+- With a number
+- Any name
+N: Đặt tên theo revision.

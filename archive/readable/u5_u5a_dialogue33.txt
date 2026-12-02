@@ -1,0 +1,26 @@
+# Priya sends site photos to Mr Tan. Listen, then answer 3 questions.
+Priya: Mr Tan, I took photos at the site this morning. Where should I send them? | Mr Tan, sáng nay tôi chụp ảnh ở công trường. Tôi gửi đâu?
+Mr Tan: Please put them in the shared folder, in a new folder with today's date. | Hãy đưa vào thư mục chung, trong thư mục mới đặt tên theo ngày hôm nay.
+Priya: Should I write a note about each photo? | Tôi có cần ghi chú cho từng ảnh không?
+Mr Tan: Yes, a short note is enough. Write the level and the location. | Có, ghi chú ngắn là đủ. Ghi tầng và vị trí.
+
+Q: What did Priya take this morning?
+* Photos at the site
+- A new drawing
+- A day off
+- A train
+N: Ảnh ở công trường.
+
+Q: Where should she put the photos?
+* In a new dated folder in the shared folder
+- On a USB only
+- In the bin
+- In her pocket
+N: Thư mục mới theo ngày.
+
+Q: What should the note include?
+* The level and the location
+- The price
+- The weather
+- The name of the driver
+N: Tầng và vị trí.

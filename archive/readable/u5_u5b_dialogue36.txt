@@ -1,0 +1,26 @@
+# Priya and Hung check the fire strategy drawing. Listen, then answer 3 questions.
+Priya: Hung, the fire strategy drawing shows two exits from the basement, but the model shows only one. | Hung, bản vẽ chiến lược PCCC thể hiện hai lối thoát từ tầng hầm nhưng mô hình chỉ có một.
+Hung: The second exit is at the ramp, but we did not model the door. | Lối thoát thứ hai ở dốc nhưng ta chưa dựng cửa.
+Priya: Please add the door and the signage, and mark the travel distance on the plan. | Hãy thêm cửa và biển báo, và ghi khoảng cách thoát nạn lên mặt bằng.
+Hung: Okay. The maximum is forty-five metres, so I will measure from the farthest point. | Được. Tối đa là bốn mươi lăm mét nên tôi sẽ đo từ điểm xa nhất.
+
+Q: How many exits does the drawing show?
+* Two
+- One
+- Ten
+- None
+N: Hai lối thoát.
+
+Q: What is missing in the model?
+* The door at the ramp
+- The roof
+- The slab
+- The wall colour
+N: Cửa ở dốc.
+
+Q: What is the maximum travel distance?
+* 45 metres
+- 15 metres
+- 90 metres
+- 4 metres
+N: Tối đa 45 m.

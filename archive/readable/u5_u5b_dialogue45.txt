@@ -1,0 +1,26 @@
+# Wei Ming asks Hung for sections for the contractor. Listen, then answer 3 questions.
+Wei Ming: Hung, the contractor asked for two sections through the main staircase. | Hung, nhà thầu yêu cầu hai mặt cắt qua cầu thang chính.
+Hung: One across and one along the stair? I can do that. | Một ngang và một dọc cầu thang? Tôi làm được.
+Wei Ming: Yes, and please show the levels, the riser height and the handrail height. | Đúng, và hãy thể hiện cao độ, chiều cao bậc và chiều cao tay vịn.
+Hung: I will put them on one sheet at one to fifty and send you a PDF by five. | Tôi sẽ đặt chúng trên một tờ tỷ lệ một trên năm mươi và gửi PDF cho anh trước năm giờ.
+
+Q: How many sections does the contractor want?
+* Two
+- Ten
+- One
+- Four
+N: Hai mặt cắt.
+
+Q: What should be shown?
+* Levels, riser height and handrail height
+- Only colours
+- Only furniture
+- Only trees
+N: Cao độ, chiều cao bậc, tay vịn.
+
+Q: At what scale will Hung draw them?
+* One to fifty
+- One to five
+- One to five hundred
+- Full size
+N: Tỷ lệ 1:50.

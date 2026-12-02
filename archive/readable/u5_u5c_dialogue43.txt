@@ -1,0 +1,26 @@
+# Priya reports progress to the Singapore office. Listen, then answer 3 questions.
+Priya: Ms Lim, for the weekly report to Singapore, we are eighty percent complete on the drawings. | Ms Lim, cho báo cáo tuần gửi Singapore, bản vẽ đã hoàn thành tám mươi phần trăm.
+Ms Lim: What is behind schedule? | Phần nào chậm tiến độ?
+Priya: The façade sections are two days late, because we are waiting for the supplier's details. | Mặt cắt mặt dựng chậm hai ngày vì đang chờ chi tiết từ nhà cung cấp.
+Ms Lim: Please state the delay and the reason clearly, and say when we expect to catch up. | Hãy nêu rõ độ trễ và lý do, và nói khi nào ta dự kiến bắt kịp.
+
+Q: How complete are the drawings?
+* 80 percent
+- 8 percent
+- 18 percent
+- 100 percent
+N: Tám mươi phần trăm.
+
+Q: What is two days late?
+* The façade sections
+- The coffee
+- The lunch
+- The lift
+N: Mặt cắt mặt dựng.
+
+Q: What should the report say?
+* The delay, the reason and the catch-up date
+- Only good news
+- Nothing
+- A joke
+N: Độ trễ, lý do, ngày bắt kịp.

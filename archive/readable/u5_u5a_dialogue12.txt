@@ -1,0 +1,26 @@
+# Priya and Ms Lim update the title block template. Listen, then answer 3 questions.
+Priya: Ms Lim, the title block still shows the old company logo. Should I replace it in all sheets? | Ms Lim, khung tên vẫn hiện logo công ty cũ. Em có nên thay ở tất cả các tờ không?
+Ms Lim: Do not change it sheet by sheet. Edit the title block family once and reload it into the project. | Đừng đổi từng tờ. Hãy sửa family khung tên một lần rồi nạp lại vào dự án.
+Priya: I see. And the project number? | Em hiểu rồi. Còn số dự án?
+Ms Lim: That comes from the project information. Check that it says P-two-zero-four-five. | Cái đó lấy từ thông tin dự án. Kiểm tra xem nó ghi P-2045 chưa.
+
+Q: What is wrong with the title block?
+* It has the old logo
+- It is missing
+- It is too large
+- It is upside down
+N: Khung tên còn logo cũ.
+
+Q: How should the logo be changed?
+* Edit the family once and reload it
+- Change every sheet by hand
+- Delete all sheets
+- Ask the client
+N: Sửa family một lần rồi nạp lại.
+
+Q: Where does the project number come from?
+* Project information
+- The door schedule
+- The site plan
+- An email
+N: Số dự án lấy từ thông tin dự án.

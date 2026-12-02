@@ -1,0 +1,26 @@
+# Priya checks the handrail height with Mr Tan. Listen, then answer 3 questions.
+Priya: Mr Tan, the handrail on the main stair is nine hundred millimetres high. Is that enough? | Mr Tan, tay vịn cầu thang chính cao chín trăm milimét. Vậy đủ chưa?
+Mr Tan: For public stairs, it should be at least one thousand millimetres, measured from the nosing. | Với cầu thang công cộng, tối thiểu phải một nghìn milimét, đo từ mép bậc.
+Priya: I will change it to one thousand. Should I make the gap between the balusters smaller too? | Em sẽ đổi thành một nghìn. Em có nên làm khe giữa các thanh đứng nhỏ hơn không?
+Mr Tan: Yes. The gap must be less than one hundred millimetres, so a child cannot pass through. | Có. Khe phải nhỏ hơn một trăm milimét để trẻ em không chui qua được.
+
+Q: How high is the handrail now?
+* 900 mm
+- 1,000 mm
+- 1,200 mm
+- 700 mm
+N: Hiện cao 900 mm.
+
+Q: What is the minimum height for public stairs?
+* 1,000 mm
+- 800 mm
+- 600 mm
+- 1,500 mm
+N: Tối thiểu 1.000 mm.
+
+Q: Why must the gap be small?
+* So a child cannot pass through
+- To save money
+- To look better
+- To reduce weight
+N: Để trẻ em không chui qua được.

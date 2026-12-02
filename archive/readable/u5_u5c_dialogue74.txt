@@ -1,0 +1,33 @@
+# Review: Mr Tan and Priya discuss how to report a model quality problem to the client without causing alarm. Listen, then answer 4 questions.
+Mr Tan: Priya, the latest audit shows that about five percent of the doors are missing their fire rating. I would like to tell the client before they find it themselves. | Priya, đợt kiểm tra mới nhất cho thấy khoảng 5% cửa thiếu chỉ số chịu lửa. Tôi muốn báo chủ đầu tư trước khi họ tự phát hiện.
+Priya: Should we wait until the data is corrected? I am afraid the client may lose confidence in the model if we report it now. | Ta có nên đợi đến khi dữ liệu được sửa không? Em e rằng chủ đầu tư có thể mất lòng tin vào mô hình nếu ta báo ngay.
+Mr Tan: No. Being honest early is better than being surprised later. We should explain the problem, the cause and the date when it will be fixed. | Không. Trung thực sớm tốt hơn là bị bất ngờ sau. Ta nên giải thích vấn đề, nguyên nhân và ngày sẽ sửa xong.
+Priya: Then I will prepare a short note with a list of the doors and a correction plan, and I will send it to you for approval before it goes out. | Vậy em sẽ chuẩn bị ghi chú ngắn kèm danh sách các cửa và kế hoạch sửa, và gửi anh duyệt trước khi gửi đi.
+
+Q: What percentage of doors lack a fire rating?
+* About five percent
+- About fifty percent
+- About half a percent
+- All of them
+N: Khoảng 5%.
+
+Q: What does Priya worry about?
+* The client losing confidence
+- The weather
+- The colour
+- The price
+N: Chủ đầu tư mất lòng tin.
+
+Q: What does Mr Tan think is better?
+* Being honest early
+- Hiding the problem
+- Waiting a year
+- Blaming someone
+N: Trung thực sớm.
+
+Q: What will Priya prepare?
+* A note with a list and a correction plan
+- A party
+- A new contract
+- A holiday
+N: Ghi chú kèm danh sách và kế hoạch sửa.

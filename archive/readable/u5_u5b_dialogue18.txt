@@ -1,0 +1,26 @@
+# Priya and Hung plan the phasing of a renovation. Listen, then answer 3 questions.
+Priya: Hung, the renovation project has three phases. Which walls belong to phase one? | Hung, dự án cải tạo có ba giai đoạn. Những tường nào thuộc giai đoạn một?
+Hung: Phase one is the demolition of the old partitions on Level 3. Phase two is the new walls. | Giai đoạn một là phá dỡ các vách cũ ở Level 3. Giai đoạn hai là các tường mới.
+Priya: And phase three? | Còn giai đoạn ba?
+Hung: Phase three is the finishes. Please set the phase filter in each view so the plan shows only what is new. | Giai đoạn ba là hoàn thiện. Hãy đặt bộ lọc giai đoạn trong mỗi view để mặt bằng chỉ hiện phần mới.
+
+Q: How many phases are there?
+* Three
+- Two
+- Five
+- Ten
+N: Có ba giai đoạn.
+
+Q: What happens in phase one?
+* Demolition of old partitions
+- New walls
+- Finishes
+- Landscaping
+N: Phá dỡ vách cũ.
+
+Q: What should Priya set in each view?
+* The phase filter
+- The colour
+- The page size
+- The password
+N: Đặt bộ lọc giai đoạn.

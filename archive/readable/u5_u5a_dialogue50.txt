@@ -1,0 +1,26 @@
+# Priya checks a list of room names. Listen, then answer 3 questions.
+Hung: Priya, can you check the room names on Level 4? Some look different from the list. | Priya, bạn kiểm tra tên phòng ở Level 4 được không? Một số khác với danh sách.
+Priya: Yes. The list says Pantry, but the plan says Kitchen. | Được. Danh sách ghi Pantry nhưng mặt bằng ghi Kitchen.
+Hung: Use the name on the list, because the client approved it. | Dùng tên theo danh sách vì chủ đầu tư đã duyệt.
+Priya: Understood. I will change it to Pantry. | Rõ. Tôi sẽ đổi thành Pantry.
+
+Q: Which level has the problem?
+* Level 4
+- Level 40
+- Level 14
+- The basement
+N: Level 4.
+
+Q: What does the plan say?
+* Kitchen
+- Pantry
+- Store
+- Office
+N: Mặt bằng ghi Kitchen.
+
+Q: Why should Priya use the name on the list?
+* The client approved it
+- It is shorter
+- It is funnier
+- The printer needs it
+N: Chủ đầu tư đã duyệt.

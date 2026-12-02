@@ -1,0 +1,26 @@
+# Hung asks for leave. Listen, then answer 3 questions.
+Hung: Ms Lim, may I take a day off next Friday? I have a family event. | Ms Lim, tôi xin nghỉ một ngày thứ Sáu tuần sau được không? Tôi có việc gia đình.
+Ms Lim: Let me check the schedule. We have the issue on Thursday, so Friday should be fine. | Để tôi xem lịch. Ta phát hành vào thứ Năm nên thứ Sáu ổn.
+Hung: Thank you. I will finish my drawings before I go. | Cảm ơn chị. Tôi sẽ xong bản vẽ trước khi nghỉ.
+Ms Lim: Please also send a leave request by email. | Hãy gửi thêm đơn xin nghỉ qua email.
+
+Q: What does Hung ask for?
+* A day off
+- A new computer
+- A bigger room
+- More work
+N: Xin nghỉ một ngày.
+
+Q: Why is Friday fine?
+* The issue is on Thursday
+- The office is closed
+- There is no work
+- Ms Lim is away
+N: Phát hành vào thứ Năm.
+
+Q: What must Hung send?
+* A leave request by email
+- A photo
+- A drawing
+- A bill
+N: Đơn xin nghỉ qua email.

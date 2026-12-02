@@ -1,0 +1,26 @@
+# Priya teaches Hung how to write an RFI. Listen, then answer 3 questions.
+Hung: Priya, I need to write my first RFI. Where should I start? | Priya, tôi cần viết RFI đầu tiên. Bắt đầu từ đâu?
+Priya: State the problem in one sentence, give the drawing numbers, and ask a clear question. | Nêu vấn đề trong một câu, ghi số bản vẽ và đặt một câu hỏi rõ ràng.
+Hung: Should I suggest a solution? | Tôi có nên đề xuất giải pháp không?
+Priya: Yes, and write the date you need the reply, so the team can plan. | Có, và ghi ngày bạn cần trả lời để nhóm sắp xếp.
+
+Q: What kind of document is Hung writing?
+* An RFI
+- A contract
+- A poem
+- A menu
+N: Một RFI.
+
+Q: What should be in the RFI?
+* The problem, drawing numbers and a clear question
+- Only a joke
+- A long story
+- A photo of lunch
+N: Vấn đề, số bản vẽ và câu hỏi rõ.
+
+Q: Why write the date for the reply?
+* So the team can plan
+- To be rude
+- To save paper
+- To close the file
+N: Để nhóm sắp xếp.

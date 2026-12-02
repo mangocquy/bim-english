@@ -1,0 +1,26 @@
+# Priya updates the model with as-built information. Listen, then answer 3 questions.
+Priya: Mr Tan, the site team sent photos. The beam on Level 4 is lower than in the model. | Mr Tan, nhóm công trường gửi ảnh. Dầm ở Level 4 thấp hơn trong mô hình.
+Mr Tan: How much lower? | Thấp hơn bao nhiêu?
+Priya: About eighty millimetres. The ceiling in that room now has only two point three metres. | Khoảng tám mươi milimét. Trần phòng đó giờ chỉ còn hai mét ba.
+Mr Tan: Please update the model to the as-built level, and tell the architect before the ceiling is installed. | Hãy cập nhật mô hình theo cao độ hoàn công và báo kiến trúc sư trước khi lắp trần.
+
+Q: What did the site team send?
+* Photos
+- A letter
+- A cake
+- A new model
+N: Họ gửi ảnh.
+
+Q: How much lower is the beam?
+* About 80 mm
+- About 8 mm
+- About 800 mm
+- About 2 metres
+N: Khoảng 80 mm.
+
+Q: What should Priya do?
+* Update the model to the as-built level
+- Remove the beam
+- Ignore it
+- Paint the beam
+N: Cập nhật theo cao độ hoàn công.

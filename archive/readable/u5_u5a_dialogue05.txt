@@ -1,0 +1,32 @@
+# Coordination meeting: Mr Tan reminds the team about issuing drawings for tender. Listen, then answer 4 questions.
+Mr Tan: Team, the tender issue is on the fifteenth. That is only nine days from now. I need the final floor plans, sections and the door schedule by the twelfth. | Cả nhóm, đợt phát hành đấu thầu vào ngày 15, chỉ còn chín ngày. Tôi cần mặt bằng, mặt cắt và bảng cửa hoàn chỉnh trước ngày 12.
+Ms Lim: We can do the plans and sections. The door schedule depends on the fire rating, which is still not confirmed. | Chúng tôi làm được mặt bằng và mặt cắt. Bảng cửa còn phụ thuộc giới hạn chịu lửa, chưa được xác nhận.
+Mr Tan: Then please chase the fire consultant today. If we have no answer by the tenth, I will raise it with the client. | Vậy hãy hối tư vấn PCCC ngay hôm nay. Nếu đến ngày 10 chưa có trả lời, tôi sẽ báo chủ đầu tư.
+
+Q: When is the tender issue?
+- The twelfth
+- The tenth
+* The fifteenth
+- The ninth
+N: Phát hành ngày 15.
+
+Q: What is not confirmed yet?
+- The floor plans
+* The fire rating
+- The sections
+- The date
+N: Giới hạn chịu lửa chưa xác nhận.
+
+Q: Which document depends on that?
+* The door schedule
+- The site plan
+- The sections
+- The elevations
+N: Bảng cửa phụ thuộc vào đó.
+
+Q: What will Mr Tan do if there is no answer by the tenth?
+- Cancel the issue
+* Raise it with the client
+- Change the date
+- Do nothing
+N: Báo chủ đầu tư.

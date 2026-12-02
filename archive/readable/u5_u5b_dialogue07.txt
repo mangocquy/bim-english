@@ -1,0 +1,26 @@
+# Priya reports that the Revit model is running slowly. Listen, then answer 3 questions.
+Priya: Hung, the central model takes almost ten minutes to open for me. Is this normal? | Hung, mô hình trung tâm mất gần mười phút để mở với tôi. Có bình thường không?
+Hung: No, it is not. I think the model has too many imported CAD files. Some of them are still in the project. | Không, không bình thường. Tôi nghĩ mô hình có quá nhiều file CAD nhập vào. Một số vẫn còn trong dự án.
+Priya: Should I delete them? | Tôi có nên xóa chúng không?
+Hung: Please link the CAD files instead of importing them, and purge the unused families. Then open with the worksets closed. | Hãy liên kết file CAD thay vì nhập vào và dọn các family không dùng. Sau đó mở mô hình với các workset đóng.
+
+Q: What is the problem with the model?
+- It cannot be saved
+* It is very slow to open
+- It has no levels
+- It is too small
+N: Mô hình mở rất chậm.
+
+Q: What does Hung suspect is the cause?
+* Too many imported CAD files
+- A broken screen
+- A weak internet at home
+- Missing grids
+N: Có quá nhiều file CAD nhập vào.
+
+Q: How should Priya open the model?
+- With all worksets open
+* With the worksets closed
+- In a new file
+- Without the links
+N: Mở với các workset đóng.

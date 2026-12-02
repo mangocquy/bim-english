@@ -1,0 +1,33 @@
+# Team discussion: Mr Tan and Hung plan a training session after repeated modelling mistakes. Listen, then answer 4 questions.
+Mr Tan: Hung, I noticed that the same modelling mistakes appear in the audit every month, such as walls not joined and rooms without numbers. We need to address the cause. | Hung, tôi thấy cùng những lỗi dựng mô hình xuất hiện trong kiểm tra mỗi tháng, như tường không join và phòng không có số. Ta cần xử lý nguyên nhân.
+Hung: I think the new staff were never trained on the company standard. They learn from each other, so the mistakes are copied from one model to another. | Tôi nghĩ nhân viên mới chưa từng được đào tạo theo tiêu chuẩn công ty. Họ học lẫn nhau nên lỗi bị chép từ mô hình này sang mô hình khác.
+Mr Tan: Then let us organise a half-day session next week with real examples from our own projects, and include a short test at the end. | Vậy hãy tổ chức buổi nửa ngày vào tuần sau với ví dụ thật từ dự án của ta, và có bài kiểm tra ngắn ở cuối.
+Hung: I will prepare the material and the checklist, and I will invite the Singapore coordinator so that both offices follow the same rules. | Tôi sẽ chuẩn bị tài liệu và danh mục kiểm tra, và mời điều phối viên Singapore để hai văn phòng cùng theo một quy tắc.
+
+Q: What problem appears every month?
+* The same modelling mistakes
+- Late salary
+- Broken chairs
+- Missing lunch
+N: Cùng các lỗi dựng mô hình.
+
+Q: Why do the mistakes spread?
+* Staff learn from each other
+- The software is old
+- The office is cold
+- The client asks for it
+N: Nhân viên học lẫn nhau.
+
+Q: What will be included at the end of the session?
+* A short test
+- A party
+- A holiday
+- A film
+N: Bài kiểm tra ngắn.
+
+Q: Who will Hung invite?
+* The Singapore coordinator
+- The client
+- The contractor
+- The supplier
+N: Điều phối viên Singapore.

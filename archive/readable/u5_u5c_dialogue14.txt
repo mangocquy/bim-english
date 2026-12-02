@@ -1,0 +1,26 @@
+# Hung and Ms Lim discuss the plant room space. Listen, then answer 3 questions.
+Hung: Ms Lim, the MEP team says the chiller plant room is too small by three square metres. | Ms Lim, nhóm MEP nói phòng máy chiller nhỏ hơn cần thiết ba mét vuông.
+Ms Lim: Can we use the storage room next to it? We could take half of it. | Ta dùng phòng kho bên cạnh được không? Có thể lấy một nửa.
+Hung: The storage room has the fire hose cabinet. We must keep access to it. | Phòng kho có tủ vòi chữa cháy. Ta phải giữ lối tiếp cận.
+Ms Lim: Then let's move the wall by one metre and keep a clear path. Please draw it and share it with MEP. | Vậy dời tường một mét và giữ lối đi. Hãy vẽ và chia sẻ với MEP.
+
+Q: What is wrong with the plant room?
+* It is too small
+- It is too hot
+- It has no door
+- It has no roof
+N: Phòng máy quá nhỏ.
+
+Q: Why can't they take the whole storage room?
+* It has the fire hose cabinet
+- It is locked
+- It is too far
+- It is dirty
+N: Có tủ vòi chữa cháy.
+
+Q: How far will the wall move?
+* One metre
+- Ten metres
+- Half a metre
+- Three metres
+N: Dời tường một mét.

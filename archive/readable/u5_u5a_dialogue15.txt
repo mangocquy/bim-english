@@ -1,0 +1,26 @@
+# Wei Ming asks Priya about a cable tray clash with a duct. Listen, then answer 3 questions.
+Wei Ming: Priya, the cable tray on Level 2 hits the supply duct near gridline F. | Priya, máng cáp ở Level 2 va vào ống gió cấp gần trục F.
+Priya: The duct is already tight, so I think the cable tray should move. It can go under the duct. | Ống gió đã chật nên em nghĩ máng cáp nên dời. Nó có thể đi dưới ống gió.
+Wei Ming: Then the headroom will be only two point one metres. That is too low for the corridor. | Vậy chiều cao thông thủy chỉ còn hai mét một. Quá thấp cho hành lang.
+Priya: Then let's move it to the other side of the corridor, above the doors. | Vậy ta dời nó sang phía bên kia hành lang, phía trên các cửa.
+
+Q: Where is the clash?
+* Level 2 near gridline F
+- Level 5 near gridline A
+- The basement near the pump
+- The roof near the lift
+N: Level 2, gần trục F.
+
+Q: Why not put the cable tray under the duct?
+* The headroom would be too low
+- It is too expensive
+- The duct is hot
+- The tray is broken
+N: Chiều cao thông thủy chỉ còn 2,1 m.
+
+Q: Where will they move the cable tray?
+* Above the doors on the other side
+- Into the lift
+- Outside
+- Under the floor
+N: Sang phía bên kia, phía trên các cửa.

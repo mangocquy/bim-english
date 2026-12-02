@@ -1,0 +1,26 @@
+# Priya reports a computer problem. Listen, then answer 3 questions.
+Priya: Hello, my computer is very slow and Revit keeps closing. | Xin chào, máy tôi rất chậm và Revit cứ tự đóng.
+Wei Ming: How much free space do you have on the disk? | Ổ đĩa của bạn còn trống bao nhiêu?
+Priya: Only five gigabytes left. I have many old files. | Chỉ còn năm gigabyte. Tôi có nhiều file cũ.
+Wei Ming: Please move the old files to the server, and restart the computer. Then tell me if it is better. | Hãy chuyển file cũ lên máy chủ và khởi động lại máy. Sau đó báo tôi nếu tốt hơn.
+
+Q: What is wrong with Priya's computer?
+* It is slow
+- It is stolen
+- It has no screen
+- It is too cold
+N: Máy chậm.
+
+Q: How much free space is left?
+* Five gigabytes
+- Fifty gigabytes
+- Five hundred gigabytes
+- None
+N: Còn năm gigabyte.
+
+Q: What should she do first?
+* Move old files to the server
+- Buy a new computer
+- Delete Revit
+- Ask the client
+N: Chuyển file cũ lên máy chủ.

@@ -1,0 +1,68 @@
+floor plan | mặt bằng | Please check the floor plan of Level 3.
+section | mặt cắt | I will send you a section by Thursday noon.
+elevation | mặt đứng | The north elevation is still on hold.
+detail | chi tiết | The stair detail is missing from the sheet set.
+sheet | tờ bản vẽ | Which sheet shows the door schedule?
+revision | lần chỉnh sửa bản vẽ | We will issue Revision C on Friday.
+cover sheet | trang bìa bộ bản vẽ | The cover sheet lists all the drawings in this set.
+title block | khung tên bản vẽ | The revision is missing from the title block.
+scale | tỷ lệ bản vẽ | What scale is this plan drawn at?
+north arrow | mũi tên chỉ hướng bắc | Please add a north arrow to every plan.
+legend | bảng chú giải ký hiệu | The legend explains each hatch pattern.
+drawing list | danh mục bản vẽ | Please update the drawing list before the issue.
+site plan | mặt bằng tổng thể | The site plan shows the access road.
+reflected ceiling plan | mặt bằng trần | The reflected ceiling plan is still missing the sprinklers.
+dimension | kích thước ghi trên bản vẽ | One dimension is missing on this wall.
+markup | bản đánh dấu sửa | I sent you a markup of the stair plan.
+as-built drawing | bản vẽ hoàn công | The as-built drawings must match the site.
+general arrangement | bản vẽ bố trí chung | The general arrangement plan shows all four blocks.
+sheet number | số hiệu tờ bản vẽ | The sheet number is A-201.
+revision cloud | mây đánh dấu chỗ sửa | Draw a revision cloud around the changed area.
+issue date | ngày phát hành | The issue date is missing from the sheet.
+annotation | ghi chú trên bản vẽ | Keep the annotation small and clear.
+hatch | lớp tô vân vật liệu | The hatch for concrete is too dense.
+line weight | độ đậm nét vẽ | The line weight of the walls is too thin.
+linetype | kiểu đường nét | Use a dashed linetype for hidden edges.
+symbol | ký hiệu | The symbol for the fire door is wrong.
+abbreviation | chữ viết tắt | Please list each abbreviation on the legend.
+grid bubble | đầu bong bóng trục | Move the grid bubble to the other end.
+level marker | ký hiệu cao độ | Add a level marker to the roof plan.
+spot elevation | cao độ điểm | Give a spot elevation at the top of the ramp.
+contour | đường đồng mức | The contour lines show the slope of the site.
+key plan | sơ đồ vị trí | Put a key plan in the corner of each sheet.
+match line | đường nối bản vẽ | The match line is on gridline D.
+sheet index | mục lục bản vẽ | The sheet index lists forty drawings.
+paper size | khổ giấy | The paper size is A1.
+border | khung bản vẽ | The border is too close to the edge.
+viewport | khung nhìn trên tờ bản vẽ | Drag the viewport to the centre of the sheet.
+view title | tiêu đề view | Remove the extra line from the view title.
+drawing scale | tỷ lệ của bản vẽ | The drawing scale is one to one hundred.
+plot | in bản vẽ | Please plot the set at A3.
+print set | bộ bản in | The print set is on the table.
+PDF export | xuất ra PDF | The PDF export is missing the last sheet.
+issue sheet | tờ phát hành | Update the issue sheet before you send the set.
+transmittal | phiếu chuyển giao tài liệu | Attach a transmittal to every issue.
+superseded | đã bị thay thế | Revision B is superseded by Revision C.
+draft | bản nháp | This is only a draft for discussion.
+construction drawing | bản vẽ thi công | The construction drawing set has two hundred sheets.
+shop drawing | bản vẽ chế tạo của nhà thầu | The contractor submitted the shop drawing for the facade.
+sketch | hình phác | I will send you a quick sketch.
+reference drawing | bản vẽ tham chiếu | Use the structural plan as a reference drawing.
+drawing number | số hiệu bản vẽ | Every sheet needs a unique drawing number.
+drawing title | tên bản vẽ | The drawing title is shown in the title block.
+project name | tên dự án | Please write the project name on every sheet.
+scale bar | thanh tỷ lệ | Add a scale bar so we can check the size on a print.
+room name | tên phòng | The room name is missing on the plan.
+room number | số phòng | Each room number must match the schedule.
+text note | ghi chú chữ | Please put a text note next to the column.
+general note | ghi chú chung | The general note explains the finish for all walls.
+section mark | ký hiệu mặt cắt | The section mark points to the stair.
+elevation mark | ký hiệu mặt đứng | I placed an elevation mark in the lobby.
+detail number | số hiệu chi tiết | The detail number is written inside the bubble.
+view name | tên view | Please rename the view before you print.
+print preview | xem trước khi in | Check the print preview before sending the PDF.
+paper | giấy in | The drawing fits on A3 paper.
+A3 sheet | tờ A3 | Please print the plan on an A3 sheet.
+sheet size | khổ tờ | The sheet size is A1 for the main plans.
+printout | bản in | I brought a printout of the floor plan to the site.
+folder | thư mục | Save the PDF in the project folder.

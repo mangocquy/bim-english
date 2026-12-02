@@ -1,0 +1,33 @@
+# Handover preparation: Ms Lim and Priya discuss differences between the as-built model and the site. Listen, then answer 4 questions.
+Ms Lim: Priya, the site survey shows that three walls on Level 4 were built fifty millimetres away from the model. The client expects the as-built model to match the site exactly. | Priya, khảo sát công trường cho thấy ba bức tường ở Level 4 được xây lệch mô hình 50 mm. Chủ đầu tư mong mô hình hoàn công khớp chính xác với công trường.
+Priya: Should I correct the model, or ask the contractor to explain why they did not follow the drawings? It might affect the handover date. | Em nên sửa mô hình, hay yêu cầu nhà thầu giải thích vì sao họ không theo bản vẽ? Việc này có thể ảnh hưởng ngày bàn giao.
+Ms Lim: Update the model first, because it must show what was actually built. Then I will write to the contractor and ask for a formal explanation. | Hãy cập nhật mô hình trước, vì nó phải thể hiện thực tế đã xây. Sau đó tôi sẽ viết cho nhà thầu và yêu cầu giải trình chính thức.
+Priya: Understood. I will record every difference in a list with photographs, so that we have evidence if the client asks questions later. | Em hiểu. Em sẽ ghi mọi sai khác vào danh sách kèm ảnh, để có bằng chứng nếu chủ đầu tư hỏi sau này.
+
+Q: How far were the walls built from the model?
+- 5 millimetres
+* 50 millimetres
+- 500 millimetres
+- 5 metres
+N: Lệch 50 mm.
+
+Q: What must the as-built model show?
+- The original design
+* What was actually built
+- The cheapest option
+- Nothing
+N: Thực tế đã xây.
+
+Q: What will Ms Lim ask the contractor to do?
+* Provide a formal explanation
+- Pay a fee
+- Leave the site
+- Repaint the walls
+N: Giải trình chính thức.
+
+Q: Why will Priya keep photographs?
+* As evidence
+- For a party
+- For decoration
+- To sell them
+N: Làm bằng chứng.

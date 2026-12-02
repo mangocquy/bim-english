@@ -1,0 +1,26 @@
+# Priya and Mr Tan approve a mock-up room. Listen, then answer 3 questions.
+Priya: Mr Tan, the mock-up bathroom is ready on site. Can you check the tile layout on the model? | Mr Tan, phòng tắm mẫu đã xong trên công trường. Anh kiểm tra bố cục gạch trong mô hình được không?
+Mr Tan: Yes. The tiles on the long wall are cut at the corner. It looks bad. Can we start the layout from the centre? | Được. Gạch trên tường dài bị cắt ở góc. Trông không đẹp. Ta bắt đầu bố cục từ giữa được không?
+Priya: I think so. I will ask the contractor to redo one wall as a test. | Em nghĩ được. Em sẽ nhờ nhà thầu làm lại một bức tường để thử.
+Mr Tan: Good. We will approve it when I see the photos. | Tốt. Ta sẽ duyệt khi tôi xem ảnh.
+
+Q: What room is the mock-up?
+* A bathroom
+- A kitchen
+- A lobby
+- A car park
+N: Phòng tắm mẫu.
+
+Q: What is the problem with the tiles?
+* They are cut at the corner
+- They are broken
+- They are too cheap
+- They are missing
+N: Gạch bị cắt ở góc.
+
+Q: When will Mr Tan approve it?
+* When he sees the photos
+- Never
+- Next year
+- Right now
+N: Khi anh xem ảnh.

@@ -1,0 +1,26 @@
+# Hung and Priya talk about sprinkler heads in the ceiling. Listen, then answer 3 questions.
+Hung: Priya, the sprinkler heads are in the middle of the ceiling tiles. The designer wants them centred. | Priya, các đầu phun nằm giữa tấm trần. Người thiết kế muốn chúng ở chính giữa.
+Priya: They are centred in the room, not in the tile. That is why they look off. | Chúng ở giữa phòng chứ không phải giữa tấm trần. Vì vậy trông bị lệch.
+Hung: The fire engineer allows a shift of two hundred millimetres. Can we move them to the tile centre? | Kỹ sư PCCC cho phép dịch hai trăm milimét. Ta dời chúng vào tâm tấm trần được không?
+Priya: Yes, as long as the spacing between heads stays under three point six metres. | Được, miễn là khoảng cách giữa các đầu phun dưới ba mét sáu.
+
+Q: What does the designer want?
+* Sprinklers centred in the tiles
+- No sprinklers
+- Bigger tiles
+- Red pipes
+N: Muốn các đầu phun ở giữa tấm trần.
+
+Q: How much shift does the fire engineer allow?
+* 200 mm
+- 20 mm
+- 2 metres
+- 500 mm
+N: Cho phép dịch 200 mm.
+
+Q: What is the maximum spacing between heads?
+* 3.6 metres
+- 1.2 metres
+- 6.0 metres
+- 10 metres
+N: Dưới 3,6 mét.

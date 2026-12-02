@@ -1,0 +1,26 @@
+# Mr Tan and Hung discuss a risk register. Listen, then answer 3 questions.
+Mr Tan: Hung, please update the BIM risk register. What are the biggest risks now? | Hung, hãy cập nhật sổ rủi ro BIM. Rủi ro lớn nhất hiện giờ là gì?
+Hung: First, the structural model is late. Second, the façade design is not final, so the geometry may change. | Thứ nhất, mô hình kết cấu trễ. Thứ hai, thiết kế mặt dựng chưa chốt nên hình học có thể đổi.
+Mr Tan: For each risk, write the effect, the likelihood and what we will do to reduce it. | Với mỗi rủi ro, ghi ảnh hưởng, khả năng xảy ra và việc ta làm để giảm thiểu.
+Hung: I will add an owner and a review date too. | Tôi sẽ thêm cả người phụ trách và ngày rà soát.
+
+Q: What is being updated?
+* The risk register
+- The menu
+- The salary list
+- The car park
+N: Sổ rủi ro.
+
+Q: What is the first risk?
+* The structural model is late
+- The coffee is cold
+- The lift is red
+- The roof is blue
+N: Mô hình kết cấu trễ.
+
+Q: What will Hung add?
+* An owner and a review date
+- A joke
+- A song
+- A holiday
+N: Người phụ trách và ngày rà soát.

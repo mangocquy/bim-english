@@ -1,0 +1,33 @@
+# Weekly call: Ms Lim and Hung talk about the level of detail required for the tender model. Listen, then answer 4 questions.
+Ms Lim: Hung, Singapore wants the structural and architectural models at LOD 300 for the tender, but our schedule only allows LOD 200 for the facade. | Hung, Singapore muốn mô hình kết cấu và kiến trúc ở LOD 300 cho đấu thầu, nhưng tiến độ của ta chỉ cho phép LOD 200 cho mặt dựng.
+Hung: If we model the facade at LOD 300, we would need at least ten extra days, because the supplier has not sent the final details yet. | Nếu ta dựng mặt dựng ở LOD 300, ta cần ít nhất mười ngày nữa, vì nhà cung cấp chưa gửi chi tiết cuối.
+Ms Lim: Then we should explain this to Singapore before they assume everything is ready. Could you write down which elements will stay at LOD 200? | Vậy ta nên giải thích với Singapore trước khi họ cho rằng mọi thứ đã sẵn sàng. Bạn ghi lại những cấu kiện nào sẽ ở LOD 200 được không?
+Hung: Sure. I will list them and suggest that the facade is updated to LOD 300 in the next data drop, once the supplier sends the information. | Được. Tôi sẽ liệt kê và đề xuất cập nhật mặt dựng lên LOD 300 ở đợt giao dữ liệu sau, khi nhà cung cấp gửi thông tin.
+
+Q: What level of detail does Singapore want?
+- LOD 100
+- LOD 200
+* LOD 300
+- LOD 500
+N: Singapore muốn LOD 300.
+
+Q: Which element can only reach LOD 200 now?
+- The slab
+* The facade
+- The stair
+- The lift
+N: Mặt dựng.
+
+Q: Why would LOD 300 take longer for the facade?
+- Nobody is available
+* The supplier has not sent the details
+- The computer is slow
+- The client is away
+N: Nhà cung cấp chưa gửi chi tiết.
+
+Q: When could the facade be updated to LOD 300?
+- Never
+* In the next data drop
+- Yesterday
+- After handover
+N: Ở đợt giao dữ liệu sau.

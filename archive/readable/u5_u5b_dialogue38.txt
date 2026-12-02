@@ -1,0 +1,26 @@
+# Ms Lim and Priya compare the lighting layout with the ceiling grid. Listen, then answer 3 questions.
+Ms Lim: Priya, the lights do not line up with the ceiling grid in the open office. | Priya, đèn không thẳng hàng với lưới trần ở văn phòng mở.
+Priya: The electrical engineer placed them on a three-metre module, but our grid is six hundred millimetres. | Kỹ sư điện đặt chúng theo module ba mét nhưng lưới của ta là sáu trăm milimét.
+Ms Lim: Please ask the engineer to change the module to one point two metres, so every light sits on a tile. | Hãy nhờ kỹ sư đổi module sang một mét hai để mỗi đèn nằm trên một tấm trần.
+Priya: I will send the request with a screenshot of the ceiling plan. | Tôi sẽ gửi yêu cầu kèm ảnh chụp mặt bằng trần.
+
+Q: What is the problem?
+* Lights do not line up with the grid
+- The ceiling is missing
+- The lights are broken
+- The room is dark
+N: Đèn không thẳng với lưới trần.
+
+Q: What is the ceiling grid size?
+* 600 millimetres
+- 3 metres
+- 60 millimetres
+- 6 metres
+N: Lưới 600 mm.
+
+Q: What module does Ms Lim suggest?
+* 1.2 metres
+- 3 metres
+- 0.3 metres
+- 10 metres
+N: Module 1,2 m.

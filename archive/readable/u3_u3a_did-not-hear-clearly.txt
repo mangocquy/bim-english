@@ -1,0 +1,79 @@
+Sorry, could you say that again? | Xin lỗi, bạn nhắc lại được không?
+Sorry, you are breaking up. | Xin lỗi, tiếng bạn bị ngắt quãng.
+Could you speak a little slower, please? | Bạn nói chậm lại một chút được không?
+Just to confirm, you want me to update the plans? | Để xác nhận, bạn muốn tôi cập nhật mặt bằng đúng không?
+Can you hear me clearly? | Bạn nghe tôi rõ không?
+Let me share my screen. | Để tôi chia sẻ màn hình.
+Sorry, I didn't catch that. | Xin lỗi, tôi chưa nghe rõ.
+Could you repeat the last part, please? | Bạn nhắc lại phần cuối được không?
+Could you type that in the chat? | Bạn gõ nội dung đó vào khung chat được không?
+Sorry, the line is not clear on my side. | Xin lỗi, đường truyền bên tôi không rõ.
+I think your microphone is muted. | Tôi nghĩ micro của bạn đang tắt.
+Could you turn on your camera, please? | Bạn bật camera lên được không?
+Do you mean the corridor on Level 3? | Ý bạn là hành lang ở Level 3 phải không?
+Sorry, which drawing are you referring to? | Xin lỗi, bạn đang nói đến bản vẽ nào?
+Let me check that and get back to you. | Để tôi kiểm tra rồi báo lại bạn.
+Can you share the file in the chat? | Bạn chia sẻ file vào khung chat được không?
+Could you spell that for me? | Bạn đánh vần giúp tôi được không?
+Sorry, I lost the connection for a moment. | Xin lỗi, tôi vừa bị mất kết nối một lúc.
+Sorry, could you speak a little slower? | Xin lỗi, bạn nói chậm lại một chút được không?
+Could you say that again, please? | Bạn nói lại được không?
+I did not quite follow the last point. | Tôi chưa theo kịp ý cuối.
+Do you mean the north side of the building? | Ý bạn là phía bắc của tòa nhà phải không?
+Which level are we talking about? | Ta đang nói đến tầng nào vậy?
+Is that the architectural or the structural drawing? | Đó là bản vẽ kiến trúc hay kết cấu?
+Could you share your screen, please? | Bạn chia sẻ màn hình được không?
+I cannot see your screen yet. | Tôi chưa thấy màn hình của bạn.
+Could you zoom in a little? | Bạn phóng to thêm một chút được không?
+Can you point to the area with your mouse? | Bạn dùng chuột chỉ vào khu vực đó được không?
+Sorry, my connection is unstable. | Xin lỗi, kết nối của tôi không ổn định.
+I will turn off my camera to save bandwidth. | Tôi sẽ tắt camera để tiết kiệm băng thông.
+The sound is breaking up on my side. | Âm thanh bên tôi bị ngắt quãng.
+Could you type the number in the chat? | Bạn gõ con số đó vào khung chat được không?
+Can you spell the name of the supplier? | Bạn đánh vần tên nhà cung cấp được không?
+Is it okay if I ask a quick question? | Tôi hỏi nhanh một câu được không?
+Sorry to interrupt, but I have a question. | Xin lỗi vì ngắt lời, nhưng tôi có một câu hỏi.
+Could I just clarify one thing? | Tôi xin làm rõ một điều được không?
+So, to confirm, you want the door moved to the left? | Vậy để xác nhận, bạn muốn dời cửa sang trái?
+Let me repeat that to make sure I understood. | Để tôi nhắc lại cho chắc là tôi hiểu đúng.
+If I understand correctly, the deadline is Friday. | Nếu tôi hiểu đúng thì hạn chót là thứ Sáu.
+Do you mean Singapore time or Vietnam time? | Ý bạn là giờ Singapore hay giờ Việt Nam?
+Could you send me the details by email? | Bạn gửi chi tiết cho tôi qua email được không?
+I did not receive the file. Could you send it again? | Tôi chưa nhận được file. Bạn gửi lại được không?
+The link does not open on my side. | Đường dẫn không mở được bên tôi.
+Which file name should I use? | Tôi nên dùng tên file nào?
+Are you referring to the latest revision? | Bạn đang nói đến bản chỉnh sửa mới nhất phải không?
+Could you give me an example? | Bạn cho tôi một ví dụ được không?
+What do you mean by clear height? | Bạn nói chiều cao thông thủy nghĩa là gì?
+Could you explain that term in simpler words? | Bạn giải thích thuật ngữ đó bằng từ đơn giản hơn được không?
+Sorry, my English is not perfect, please bear with me. | Xin lỗi, tiếng Anh của tôi chưa tốt, mong bạn thông cảm.
+Let me find the drawing and share it. | Để tôi tìm bản vẽ rồi chia sẻ.
+Give me a minute to open the model. | Cho tôi một phút để mở mô hình.
+Please hold on while I check. | Vui lòng chờ một chút để tôi kiểm tra.
+I am not sure, I will check with my team. | Tôi không chắc, tôi sẽ hỏi lại nhóm.
+I do not have that information right now. | Hiện tôi chưa có thông tin đó.
+Could we go back to the previous slide? | Ta quay lại slide trước được không?
+Can we go through that part again? | Ta xem lại phần đó được không?
+Could you mute your microphone when you are not speaking? | Bạn tắt micro khi không nói được không?
+I think someone is speaking, but I cannot hear them. | Tôi nghĩ có người đang nói nhưng tôi không nghe được.
+Could you write that down for me? | Bạn viết điều đó ra giúp tôi được không?
+Thank you, now it is clear. | Cảm ơn, giờ thì tôi đã rõ.
+Hello, this is Hung from the Vietnam office. | Xin chào, tôi là Hùng ở văn phòng Việt Nam.
+Good morning, can everyone hear me? | Chào buổi sáng, mọi người nghe tôi rõ không?
+I will join the meeting in two minutes. | Tôi sẽ vào cuộc họp trong hai phút nữa.
+Sorry, I am a little late. | Xin lỗi, tôi đến hơi trễ.
+Can you see my screen? | Bạn thấy màn hình của tôi không?
+Please wait a moment. | Vui lòng chờ một chút.
+Could you repeat the last sentence? | Bạn nhắc lại câu cuối được không?
+I did not catch your name. | Tôi chưa nghe rõ tên bạn.
+Sorry, the sound is not clear. | Xin lỗi, âm thanh không rõ.
+There is an echo on the line. | Đường truyền bị vang.
+I think my microphone is off. | Tôi nghĩ micro của tôi đang tắt.
+Let me turn on my camera. | Để tôi bật camera.
+Can you hear me now? | Bây giờ bạn nghe tôi chưa?
+You are breaking up. | Tiếng bạn bị đứt quãng.
+Let me reconnect. | Để tôi kết nối lại.
+I will send you the link in the chat. | Tôi sẽ gửi link vào khung chat.
+Thank you for waiting. | Cảm ơn bạn đã chờ.
+Thank you, that is clear now. | Cảm ơn, giờ tôi hiểu rồi.
+See you at the next meeting. | Hẹn gặp lại ở cuộc họp sau.

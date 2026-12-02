@@ -1,0 +1,26 @@
+# Ms Lim and Priya talk about a clash report from Navisworks. Listen, then answer 3 questions.
+Ms Lim: Priya, the new Navisworks report shows one hundred and twenty clashes. Can you group them? | Priya, báo cáo Navisworks mới cho thấy một trăm hai mươi va chạm. Em gom nhóm giúp được không?
+Priya: Yes. Many are the same pipe passing through one beam, so I can group them by location. | Được ạ. Nhiều va chạm là cùng một ống xuyên qua một dầm nên em gom theo vị trí.
+Ms Lim: Good. Please mark which ones are critical and send the list to the MEP team. | Tốt. Hãy đánh dấu cái nào nghiêm trọng và gửi danh sách cho nhóm MEP.
+Priya: I will finish by lunchtime and put the screenshots in the same file. | Em sẽ xong trước giờ ăn trưa và đặt ảnh chụp màn hình vào cùng file.
+
+Q: How many clashes are in the report?
+- 12
+* 120
+- 1,200
+- 20
+N: Một trăm hai mươi va chạm.
+
+Q: How will Priya group the clashes?
+- By colour
+* By location
+- By date
+- By size of file
+N: Gom theo vị trí.
+
+Q: Who will receive the list?
+- The client
+* The MEP team
+- The contractor
+- The security guard
+N: Danh sách gửi nhóm MEP.

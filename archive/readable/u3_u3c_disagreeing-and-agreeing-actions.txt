@@ -1,0 +1,96 @@
+I understand your point, but I am concerned about the structure. | Tôi hiểu ý bạn, nhưng tôi lo về kết cấu.
+Could we check with the structural engineer first? | Chúng ta hỏi kỹ sư kết cấu trước được không?
+I am sorry about that. I will fix it today. | Tôi xin lỗi về việc đó. Hôm nay tôi sẽ sửa.
+Could we move the deadline to Tuesday? | Chúng ta dời hạn sang thứ Ba được không?
+To summarise, I will update the model and you will send the survey file. | Tóm lại, tôi sẽ cập nhật mô hình và bạn sẽ gửi file khảo sát.
+That works for us. | Phương án đó ổn với bên chúng tôi.
+I see your point, but we need more time. | Tôi hiểu ý bạn, nhưng chúng tôi cần thêm thời gian.
+I am not sure that will work. | Tôi không chắc cách đó khả thi.
+Could you explain why that is necessary? | Bạn giải thích vì sao việc đó cần thiết được không?
+We can accept that if the client agrees. | Chúng tôi chấp nhận nếu chủ đầu tư đồng ý.
+Let's agree on the next steps. | Hãy thống nhất các bước tiếp theo.
+Who will be responsible for this item? | Ai sẽ chịu trách nhiệm hạng mục này?
+I will confirm by email after the meeting. | Tôi sẽ xác nhận bằng email sau cuộc họp.
+Can we take this offline? | Chúng ta trao đổi riêng việc này sau được không?
+Let me raise it with my manager. | Để tôi báo lại với quản lý của tôi.
+We need a decision by Friday. | Chúng tôi cần quyết định trước thứ Sáu.
+So, the action is on us. | Vậy việc này do bên chúng tôi làm.
+Thanks, that is clear now. | Cảm ơn, giờ tôi đã rõ.
+I agree with you on this point. | Tôi đồng ý với bạn ở điểm này.
+That sounds good to me. | Nghe ổn với tôi.
+I think that is a good idea. | Tôi nghĩ đó là một ý hay.
+Yes, we can do that. | Vâng, chúng tôi làm được.
+I am afraid we cannot do that by Friday. | Tôi e là chúng tôi không thể làm vậy trước thứ Sáu.
+I see your point, but I have a concern. | Tôi hiểu ý bạn, nhưng tôi có một lo ngại.
+I am not sure that is possible. | Tôi không chắc điều đó khả thi.
+I would like to suggest another way. | Tôi muốn đề xuất một cách khác.
+What if we move the meeting to Thursday? | Nếu ta dời cuộc họp sang thứ Năm thì sao?
+Would it be possible to extend the deadline? | Có thể gia hạn thêm không?
+Could we have two more days? | Chúng tôi xin thêm hai ngày được không?
+We can do it if we get the information today. | Chúng tôi làm được nếu nhận được thông tin trong hôm nay.
+That depends on the structural engineer. | Việc đó còn tùy vào kỹ sư kết cấu.
+I need to check with my manager first. | Tôi cần hỏi quản lý của tôi trước.
+Let me discuss it with the team and come back to you. | Để tôi trao đổi với nhóm rồi phản hồi bạn.
+Can we agree on a deadline? | Ta thống nhất một hạn chót được không?
+Let us agree on the next steps. | Ta hãy thống nhất các bước tiếp theo.
+Who will take the lead on this? | Ai sẽ dẫn dắt việc này?
+I can take care of this item. | Tôi có thể lo hạng mục này.
+We will take the action and report back. | Chúng tôi sẽ thực hiện và báo lại.
+Could you confirm that in writing? | Bạn xác nhận việc đó bằng văn bản được không?
+I will send a summary after the meeting. | Tôi sẽ gửi tóm tắt sau cuộc họp.
+Let us put that in the minutes. | Hãy ghi điều đó vào biên bản.
+We should record this decision. | Ta nên ghi lại quyết định này.
+Is everyone happy with this solution? | Mọi người có đồng ý với giải pháp này không?
+Does anyone have any objection? | Có ai phản đối không?
+If there are no more comments, we will proceed. | Nếu không còn ý kiến nào, ta sẽ tiến hành.
+I think we are going in the wrong direction. | Tôi nghĩ ta đang đi sai hướng.
+With respect, I see it differently. | Xin phép, tôi thấy khác.
+Could you tell me why you prefer that option? | Bạn cho tôi biết vì sao bạn thích phương án đó được không?
+What is the main reason for this change? | Lý do chính của thay đổi này là gì?
+Is it a request from the client or from the consultant? | Đó là yêu cầu từ chủ đầu tư hay từ tư vấn?
+We need approval before we can continue. | Chúng tôi cần được phê duyệt trước khi tiếp tục.
+This is outside our scope of work. | Việc này nằm ngoài phạm vi công việc của chúng tôi.
+We can only do this as an additional service. | Chúng tôi chỉ làm được việc này như một dịch vụ bổ sung.
+This will take extra time and cost. | Việc này sẽ mất thêm thời gian và chi phí.
+We have to prioritise the urgent items. | Chúng ta phải ưu tiên các việc khẩn cấp.
+Let us focus on the main issue first. | Hãy tập trung vào vấn đề chính trước.
+Let us come back to that later. | Ta quay lại việc đó sau.
+We will discuss it in the next meeting. | Chúng ta sẽ bàn việc đó ở cuộc họp sau.
+Thank you all for your time and support. | Cảm ơn mọi người đã dành thời gian và hỗ trợ.
+Have a good day, everyone. | Chúc mọi người một ngày tốt lành.
+I see your point, but we have a problem. | Tôi hiểu ý bạn, nhưng ta có vấn đề.
+I respectfully disagree. | Tôi xin phép không đồng ý.
+I am afraid that will not work. | Tôi e là cách đó không được.
+That is not what we agreed before. | Đó không phải điều ta đã thống nhất trước đó.
+Could we look at another option? | Ta xem một phương án khác được không?
+We need more information before we decide. | Chúng tôi cần thêm thông tin trước khi quyết định.
+That would delay the whole project. | Việc đó sẽ làm chậm cả dự án.
+We cannot accept that without approval from our manager. | Chúng tôi không thể chấp nhận nếu chưa có duyệt của quản lý.
+Let us find a middle way. | Hãy tìm một giải pháp dung hòa.
+I can agree to that if we get one more day. | Tôi đồng ý nếu có thêm một ngày.
+We are happy to support you on this. | Chúng tôi sẵn lòng hỗ trợ bạn việc này.
+That is fine with us. | Chúng tôi đồng ý.
+Let us confirm the next steps. | Hãy chốt các bước tiếp theo.
+Who will take this action? | Ai sẽ nhận việc này?
+By when can you finish it? | Bạn xong trước khi nào?
+I will take the action and report back on Monday. | Tôi nhận việc và báo lại vào thứ Hai.
+Please send the minutes today. | Vui lòng gửi biên bản trong hôm nay.
+We will wait for your confirmation. | Chúng tôi sẽ chờ xác nhận của bạn.
+Let us review the open actions. | Hãy xem lại các việc còn mở.
+Thank you all for your time. | Cảm ơn mọi người đã dành thời gian.
+I understand your concern, but could we discuss an alternative before we agree to the change? | Tôi hiểu mối lo của bạn, nhưng ta có thể bàn phương án khác trước khi đồng ý thay đổi không?
+If the engineer approves the opening, we can proceed, otherwise we will have to reroute the pipe. | Nếu kỹ sư duyệt lỗ mở thì ta tiếp tục, nếu không ta sẽ phải đổi tuyến ống.
+I am afraid we cannot accept this proposal unless the cost impact is clearly explained. | Tôi e rằng ta không thể chấp nhận đề xuất này nếu tác động chi phí không được giải thích rõ.
+Would it be possible to extend the deadline by two days, provided that the information arrives tomorrow? | Có thể gia hạn hai ngày không, với điều kiện thông tin đến vào ngày mai?
+We would prefer to resolve this clash in the model rather than leave it for the site to deal with. | Chúng tôi muốn giải quyết va chạm này trong mô hình hơn là để công trường xử lý.
+Let me check with my team and come back to you with a firm answer by the end of the day. | Để tôi hỏi nhóm của tôi và trả lời bạn một cách chắc chắn trước cuối ngày.
+I would like to make sure we have the same understanding before we send the revised drawings. | Tôi muốn bảo đảm ta hiểu giống nhau trước khi gửi các bản vẽ đã sửa.
+That could cause a delay on site, so we need to agree who is responsible for the next step. | Việc đó có thể gây chậm trễ ở công trường, nên ta cần thống nhất ai chịu trách nhiệm bước tiếp theo.
+Although the change is small, it affects the fire rating, so it should be approved by the consultant. | Dù thay đổi nhỏ, nó ảnh hưởng đến giới hạn chịu lửa nên cần được tư vấn duyệt.
+Could you confirm in writing that the beam will not be reduced after the structural calculation is finished? | Bạn có thể xác nhận bằng văn bản rằng dầm sẽ không bị giảm sau khi tính toán kết cấu xong không?
+We are happy to support the request, as long as the extra work is recorded as a variation. | Chúng tôi sẵn lòng hỗ trợ yêu cầu, miễn là phần việc thêm được ghi nhận là phát sinh.
+I suggest that both teams review the model together so that we do not repeat the same discussion next week. | Tôi đề nghị hai nhóm cùng xem lại mô hình để tuần sau không lặp lại cuộc thảo luận này.
+If we move the shaft, the corridor will be too narrow, so I would propose to change the door position instead. | Nếu dời hộp kỹ thuật, hành lang sẽ quá hẹp, nên tôi đề xuất đổi vị trí cửa.
+I am concerned that the schedule is not realistic, given that the supplier has not confirmed the delivery date. | Tôi lo tiến độ không thực tế, vì nhà cung cấp chưa xác nhận ngày giao hàng.
+We should not issue the drawings until every comment from the authority has been answered and approved. | Ta không nên phát hành bản vẽ cho đến khi mọi nhận xét của cơ quan thẩm duyệt được trả lời và duyệt.
+Rather than argue about who made the mistake, shall we focus on how to correct it before the pour? | Thay vì tranh cãi ai gây ra lỗi, ta tập trung vào cách sửa trước khi đổ bê tông được không?

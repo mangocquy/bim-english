@@ -1,0 +1,26 @@
+# Hung and Priya check section marks. Listen, then answer 3 questions.
+Hung: Priya, section three on Level 2 points the wrong way. It should look towards the lift. | Priya, mặt cắt số ba ở Level 2 chỉ sai hướng. Nó phải nhìn về phía thang máy.
+Priya: I see. I will flip the section line. Does the section name appear on the right sheet? | Em hiểu rồi. Em sẽ lật đường cắt. Tên mặt cắt có hiện đúng tờ không?
+Hung: Not yet. You need to place the section view on sheet A-three-oh-two. | Chưa. Em cần đặt view mặt cắt lên tờ A-302.
+Priya: Okay. After that, I will check that the callout numbers match. | Vâng. Sau đó em sẽ kiểm tra số callout có khớp không.
+
+Q: What is wrong with section three?
+* It points the wrong way
+- It is too small
+- It has no name
+- It is red
+N: Chỉ sai hướng.
+
+Q: What should Priya do first?
+* Flip the section line
+- Delete the sheet
+- Move the lift
+- Print everything
+N: Lật đường cắt.
+
+Q: Which sheet needs the section view?
+* A-302
+- A-203
+- A-110
+- A-500
+N: Đặt lên tờ A-302.

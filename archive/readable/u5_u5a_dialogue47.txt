@@ -1,0 +1,26 @@
+# Priya asks how to undo a change in Revit. Listen, then answer 3 questions.
+Priya: Hung, I moved a wall by mistake. How can I go back? | Hung, tôi lỡ dời một bức tường. Làm sao quay lại?
+Hung: Press Control and Z to undo. You can do it many times. | Nhấn Control và Z để hoàn tác. Bạn làm được nhiều lần.
+Priya: It worked, thank you. But I already synced to central. | Được rồi, cảm ơn. Nhưng tôi đã đồng bộ lên mô hình trung tâm.
+Hung: Then tell the team and fix the wall by hand. Do not panic. | Vậy hãy báo cả nhóm và sửa tường bằng tay. Đừng lo.
+
+Q: What did Priya do by mistake?
+* Moved a wall
+- Deleted a floor
+- Broke a screen
+- Lost a key
+N: Dời một bức tường.
+
+Q: Which keys undo a change?
+* Control and Z
+- Control and P
+- Alt and F4
+- Shift and A
+N: Control + Z.
+
+Q: What should she do after syncing?
+* Tell the team and fix it by hand
+- Hide it
+- Delete the model
+- Go home
+N: Báo nhóm và sửa bằng tay.

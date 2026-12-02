@@ -1,0 +1,175 @@
+## [junior · area 1] Describe your drawing. Write 2–3 sentences: the project name, the drawing title and the scale.
+(vi) Mô tả bản vẽ của bạn: tên dự án, tên bản vẽ và tỷ lệ.
+keys: project, drawing, scale
+model: This is the plan of Block A. The drawing title is Level 3 Floor Plan. The scale is one to hundred.
+
+## [junior · area 1] Describe a room. Write 2–3 sentences about the size and the door.
+(vi) Mô tả một căn phòng: kích thước và cửa.
+keys: room, wide, door
+model: The room is four metres wide and five metres long. The door is on the left wall.
+
+## [junior · area 2] Write 2–3 sentences: what you do at the end of the day in Revit.
+(vi) Viết 2–3 câu về việc bạn làm cuối ngày trong Revit.
+keys: sync, central, save
+model: At the end of the day, I sync with central. I write a short comment. Then I close the model.
+
+## [junior · area 2] Write 2–3 sentences about a team rule in your office.
+(vi) Viết 2–3 câu về một quy tắc của nhóm.
+keys: file, name, please
+model: We name every file in the same way. Please do not change another person's workset.
+
+## [junior · area 3] Write what you say in a meeting when you do not understand. Use 'could' and 'please'.
+(vi) Viết câu bạn nói khi không hiểu trong cuộc họp, dùng 'could' và 'please'.
+keys: could, please, repeat
+model: Sorry, could you repeat that, please? Could you speak a little slower?
+
+## [junior · area 3] Write 2–3 sentences to ask a colleague for a file. Be polite.
+(vi) Viết 2–3 câu nhờ đồng nghiệp gửi file, lịch sự.
+keys: could, send, file, thank
+model: Hi Hung, could you send me the door schedule, please? Thank you.
+
+## [junior · area 4] Write a short email to Mr Tan. Say the door schedule is ready and ask him to check it.
+(vi) Viết email ngắn cho Mr Tan: bảng cửa đã xong, nhờ anh kiểm tra.
+keys: Dear, door schedule, please, Kind regards
+model: Dear Mr Tan,
+The door schedule is ready. Could you check it, please?
+Kind regards,
+Quy
+
+## [junior · area 4] Write a short RFI: two different door sizes are shown on drawing A-201. Ask which one is correct. You need the reply by Friday.
+(vi) Viết RFI ngắn: bản vẽ A-201 có hai kích thước cửa khác nhau, hỏi cái nào đúng, cần trả lời trước thứ Sáu.
+keys: A-201, door, Friday, please
+model: Dear Priya,
+On drawing A-201, two different door sizes are shown. Which one is correct? Please reply by Friday.
+Kind regards,
+Quy
+
+## [junior · area 5] Write 3 sentences for the morning call: what you did yesterday and what you will do today.
+(vi) Viết 3 câu cho cuộc họp sáng: hôm qua làm gì, hôm nay làm gì.
+keys: yesterday, today, will
+model: Yesterday I updated the door schedule. Today I will check the clash report. I have no problems.
+
+## [junior · area 5] Write 3 sentences to report a clash: where it is and who will fix it.
+(vi) Viết 3 câu báo một va chạm: ở đâu và ai sửa.
+keys: clash, Level, will
+model: There is a clash on Level 3. A duct hits a beam. Priya will move the duct.
+
+## [senior · area 1] Describe the balcony slab edge detail in 3–4 sentences: thickness, height and slope.
+(vi) Mô tả chi tiết mép sàn ban công trong 3–4 câu: độ dày, chiều cao, độ dốc.
+keys: upstand, thick, high, slope
+model: The upstand at the balcony is one hundred and fifty millimetres thick and two hundred millimetres high. The top surface slopes away from the door at one in fifty. This keeps rainwater out of the room.
+
+## [senior · area 1] Explain in 3–4 sentences why a sliding door is better for the storeroom on Level 3.
+(vi) Giải thích trong 3–4 câu vì sao cửa trượt tốt hơn cho kho ở Level 3.
+keys: sliding, corridor, swing, lift
+model: The corridor on Level 3 is only one point two metres wide. A normal door hits the lift door. A sliding door needs no swing space, so it is the better option.
+
+## [senior · area 2] Write 3–4 sentences to explain what an editing request is and when to use it.
+(vi) Viết 3–4 câu giải thích yêu cầu chỉnh sửa là gì và khi nào dùng.
+keys: owner, request, element, sync
+model: An editing request asks the owner of an element for permission to change it. Use it when the element is in someone else's workset. The owner can accept after they sync.
+
+## [senior · area 2] Write an email to the team about the new file naming rule. Say what the rule is and when it starts.
+(vi) Viết email cho nhóm về quy tắc đặt tên file mới: nội dung và ngày bắt đầu.
+keys: Dear, naming, from, discipline, regards
+model: Dear all,
+From Monday, please name every file with the project code, originator, discipline, level and type, separated by hyphens. The revision goes at the end.
+Thank you for your help.
+Kind regards,
+Quy
+
+## [senior · area 3] Write what you would say to disagree politely with a colleague about the ceiling height, and offer an alternative.
+(vi) Viết câu bạn nói để bất đồng lịch sự về chiều cao trần và đề xuất phương án khác.
+keys: see, point, but, could, instead
+model: I see your point, but I am worried about the ceiling height in the corridor. Could we move the duct instead?
+
+## [senior · area 3] You did not catch a number on the call. Write two sentences to check it.
+(vi) Bạn không nghe rõ một con số trong cuộc gọi. Viết hai câu để xác nhận.
+keys: sorry, did you say, so, right
+model: Sorry, did you say fifteen or fifty? So the opening is one hundred and fifty millimetres, right?
+
+## [senior · area 4] Write the minutes of a short meeting: two decisions and two actions with names and dates.
+(vi) Viết biên bản họp ngắn: hai quyết định và hai việc có tên và ngày.
+keys: Decision, Action, by, to
+model: Meeting minutes – 3 March
+Decision 1: The sliding door is accepted for the storeroom.
+Decision 2: The corridor stays at 1.2 m.
+Action 1: Hung to update the door schedule by Friday.
+Action 2: Priya to send the new plan by Monday.
+
+## [senior · area 4] Reply to a client who says the corridor looks too narrow. Confirm the width (1.5 m), explain it meets the code and suggest a lighter wall colour.
+(vi) Trả lời khách cho rằng hành lang hẹp: xác nhận rộng 1,5 m, đạt quy chuẩn và đề xuất màu tường sáng.
+keys: Dear, 1.5, code, lighter, regards
+model: Dear Sir,
+Thank you for your comment. The corridor is 1.5 metres wide, which meets the code. The dark walls make it look smaller, so we suggest a lighter colour.
+Kind regards,
+Quy
+
+## [senior · area 5] Write a short update to the coordinator: what is late, why, and when you will finish.
+(vi) Viết cập nhật ngắn cho điều phối viên: việc gì trễ, vì sao, khi nào xong.
+keys: late, because, expect, finish
+model: The door schedule is two days late because we are waiting for the supplier's details. I expect to finish it by Thursday.
+
+## [senior · area 5] Describe a clash you solved: where it was, what clashed and how you fixed it.
+(vi) Mô tả một va chạm bạn đã giải quyết: ở đâu, cái gì va chạm, cách sửa.
+keys: clash, Level, moved, because
+model: On Level 6, the cable tray clashed with a pipe in the corridor. We moved the pipe down by one hundred millimetres and updated the model.
+
+## [coor · area 1] Explain the difference between gross and net area in 4–5 sentences and say why the ratio matters.
+(vi) Giải thích sự khác nhau giữa diện tích sàn và diện tích thông thủy trong 4–5 câu và vì sao tỷ lệ quan trọng.
+keys: gross, net, ratio, efficient
+model: Gross area includes everything inside the outer face of the walls, such as corridors and shafts. Net area counts only the usable space. A higher ratio of net to gross area means a more efficient design.
+
+## [coor · area 1] Write 4–5 sentences to explain what a tolerance is and what the contractor must do if it is exceeded.
+(vi) Viết 4–5 câu giải thích dung sai và nhà thầu phải làm gì khi vượt dung sai.
+keys: tolerance, acceptable, proposal, correction
+model: A tolerance is the acceptable difference between the drawing and the work on site. If the difference is larger, the contractor must submit a proposal for correction within an agreed time.
+
+## [coor · area 2] Write 4–5 sentences to explain LOD 200 and LOD 300 and when each is used.
+(vi) Viết 4–5 câu giải thích LOD 200 và LOD 300 và khi nào dùng.
+keys: LOD, accurate, tender, design
+model: LOD 200 is a generic model with approximate size, used in early design. LOD 300 has accurate size, position and layers, and is normally needed for tender documents. We only add detail when it has a purpose.
+
+## [coor · area 2] Write an email to a consultant: their model is three metres off to the east. Ask them to export again with the correct coordinates.
+(vi) Viết email cho tư vấn: mô hình của họ lệch 3 m về phía đông. Nhờ xuất lại với tọa độ đúng.
+keys: Dear, three metres, export, coordinates, regards
+model: Dear Wei Ming,
+We linked your IFC model and found that it is about three metres off to the east. Please do not move it by hand. Could you export it again using the project coordinates and send the new file?
+Kind regards,
+Quy
+
+## [coor · area 3] Write what you say to a client to ask for two more weeks after they add two floors. Offer a compromise.
+(vi) Viết điều bạn nói với khách để xin thêm hai tuần sau khi họ thêm hai tầng, kèm thỏa hiệp.
+keys: two more weeks, extra floors, main drawings, first
+model: The two extra floors mean we need two more weeks to update the model and drawings. As a compromise, we can deliver the main drawings first and the rest later.
+
+## [coor · area 3] Write your 4-sentence opening for a clash summary to the team: numbers, causes and next step.
+(vi) Viết 4 câu mở đầu bản tóm tắt va chạm: số liệu, nguyên nhân, bước tiếp theo.
+keys: clashes, closed, caused, workshop
+model: This week we found one hundred and twenty clashes and closed ninety. Most were caused by late changes to the ceiling layout. The remaining thirty are mainly services above the corridor. I suggest a short workshop on Thursday to agree the final ceiling zones.
+
+## [coor · area 4] Write an email to the client about an additional service (shop drawings): explain it was not in the scope, mention cost and time, and ask for approval before you start.
+(vi) Viết email cho khách về dịch vụ bổ sung (shop drawing): ngoài phạm vi, nêu chi phí và thời gian, xin duyệt trước khi làm.
+keys: scope, additional, fee, approval, before
+model: Dear Sir,
+The shop drawings you requested were not included in our original scope. We can provide them as an additional service for a separate fee, with an estimated duration of three weeks. Please confirm your approval before we start.
+Kind regards,
+Quy
+
+## [coor · area 4] Write a non-conformance notice: a column on Level 5 is 200 mm out of position. Describe the problem, say it is outside the tolerance and ask for a proposal within three days.
+(vi) Viết thông báo không phù hợp: cột ở Level 5 lệch 200 mm. Mô tả vấn đề, vượt dung sai, yêu cầu đề xuất trong ba ngày.
+keys: Level 5, 200, tolerance, proposal, three days
+model: Dear contractor,
+During our inspection we found that a column on Level 5 is 200 mm out of position, which is outside the tolerance. Photos and measurements are attached. Please send a proposal for correction within three days.
+Kind regards,
+Quy
+
+## [coor · area 5] Write a short risk entry for the BIM risk register: the risk, its effect and what you will do to reduce it.
+(vi) Viết một mục rủi ro cho sổ rủi ro BIM: rủi ro, ảnh hưởng và cách giảm thiểu.
+keys: risk, effect, reduce, owner
+model: Risk: the structural model is two weeks late. Effect: we cannot finish the coordination on time. Action to reduce: ask for a recovery plan and review weekly. Owner: Hung.
+
+## [coor · area 5] Write a lessons learned note: one thing that went well, one thing that did not and one action for the next project.
+(vi) Viết ghi chú rút kinh nghiệm: một điều tốt, một điều chưa tốt, một hành động cho dự án sau.
+keys: went well, did not, action, next project
+model: What went well: the weekly clash workshop. What did not: consultant data arrived late. Action for the next project: require data two weeks before each issue and record it in the BIM standards.

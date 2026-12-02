@@ -1,0 +1,26 @@
+# Mr Tan reminds Priya about the site visit tomorrow. Listen, then answer 3 questions.
+Mr Tan: Priya, we have a site visit at nine tomorrow. Please remember your helmet and safety shoes. | Priya, ngày mai chín giờ ta có chuyến thăm công trường. Nhớ mang mũ bảo hộ và giày bảo hộ.
+Priya: I will. Do I need to bring the drawings? | Tôi sẽ nhớ. Tôi có cần mang bản vẽ không?
+Mr Tan: Yes, please print the Level 4 plan on A3. We will check the wall positions against it. | Có, hãy in mặt bằng Level 4 khổ A3. Ta sẽ kiểm tra vị trí tường theo bản đó.
+Priya: Okay. I will also take photos and send them to the team group after the visit. | Được. Tôi cũng sẽ chụp ảnh và gửi vào nhóm sau chuyến thăm.
+
+Q: What time is the site visit?
+* Nine o'clock tomorrow
+- Nine o'clock tonight
+- Noon tomorrow
+- Five o'clock tomorrow
+N: Chuyến thăm lúc chín giờ sáng mai.
+
+Q: What should Priya print?
+* The Level 4 plan on A3
+- The roof plan on A1
+- The whole model
+- The door schedule
+N: In mặt bằng Level 4 khổ A3.
+
+Q: What will Priya do after the visit?
+- Delete the photos
+* Send photos to the team group
+- Write a contract
+- Go on holiday
+N: Cô ấy gửi ảnh vào nhóm.

@@ -1,0 +1,26 @@
+# Priya explains an issue tracker workflow. Listen, then answer 3 questions.
+Priya: Hung, from this week, every clash must be logged in the issue tracker, not in emails. | Hung, từ tuần này mọi va chạm phải ghi vào công cụ theo dõi vấn đề, không ghi trong email.
+Hung: What information should each issue have? | Mỗi vấn đề cần thông tin gì?
+Priya: A title, a screenshot, the level and gridlines, the responsible person and a due date. | Tiêu đề, ảnh chụp, tầng và trục, người chịu trách nhiệm và hạn xử lý.
+Hung: Understood. Can we export the issues as BCF and open them in the model? | Rõ. Ta có thể xuất vấn đề dưới dạng BCF và mở trong mô hình không?
+
+Q: Where must clashes be logged?
+* In the issue tracker
+- In emails
+- On paper
+- In the kitchen
+N: Trong công cụ theo dõi vấn đề.
+
+Q: What should each issue include?
+* Title, screenshot, location, person and date
+- Only a photo of lunch
+- Only a number
+- Nothing
+N: Tiêu đề, ảnh, vị trí, người, hạn.
+
+Q: What format does Hung mention?
+* BCF
+- JPEG only
+- DOC
+- MP3
+N: BCF.

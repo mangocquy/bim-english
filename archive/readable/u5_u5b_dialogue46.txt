@@ -1,0 +1,26 @@
+# Ms Lim reviews meeting minutes with Priya. Listen, then answer 3 questions.
+Ms Lim: Priya, I read the minutes. The action for the façade has no name next to it. | Priya, tôi đã đọc biên bản. Việc về mặt dựng chưa có tên người thực hiện.
+Priya: I am sorry. We did not decide who should do it. | Xin lỗi chị. Lúc đó ta chưa quyết ai làm.
+Ms Lim: Then write 'to be assigned' and send the minutes today, so everyone can comment. | Vậy ghi 'to be assigned' và gửi biên bản hôm nay để mọi người góp ý.
+Priya: Okay. I will also add the date of the next meeting. | Vâng. Tôi cũng sẽ thêm ngày họp tiếp theo.
+
+Q: What is missing in the minutes?
+* A name for the façade action
+- The date
+- The title
+- The room
+N: Thiếu tên người cho việc mặt dựng.
+
+Q: What should Priya write?
+* To be assigned
+- Done
+- Cancelled
+- Unknown person
+N: Ghi 'to be assigned'.
+
+Q: What will Priya add?
+* The date of the next meeting
+- The price
+- A song
+- A drawing
+N: Ngày họp tiếp theo.

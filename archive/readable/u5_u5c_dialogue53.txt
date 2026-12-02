@@ -1,0 +1,33 @@
+# Meeting with Singapore: Ms Lim and Wei Ming discuss who is responsible for a clash between a duct and a beam. Listen, then answer 4 questions.
+Ms Lim: Wei Ming, the MEP team says the beam is too deep and the structural team says the duct was drawn after the beam was approved. Who should change? | Wei Ming, nhóm MEP nói dầm quá sâu còn nhóm kết cấu nói ống gió được vẽ sau khi dầm đã được duyệt. Ai nên thay đổi?
+Wei Ming: According to the BIM execution plan, the structure has priority once it is approved. So the duct should move, unless the engineer agrees to reduce the beam. | Theo kế hoạch thực hiện BIM, kết cấu được ưu tiên khi đã được duyệt. Vì vậy ống gió nên dời, trừ khi kỹ sư đồng ý giảm dầm.
+Ms Lim: I agree, but the MEP team will say the ceiling height is already at the minimum. Could we ask them to propose a second route before the meeting? | Tôi đồng ý, nhưng nhóm MEP sẽ nói chiều cao trần đã ở mức tối thiểu. Ta có thể yêu cầu họ đề xuất tuyến thứ hai trước cuộc họp không?
+Wei Ming: Yes. I will write it in the issue tracker and assign it to them, with a due date of Friday so that we can close the clash next week. | Được. Tôi sẽ ghi vào bộ theo dõi vấn đề và giao cho họ, hạn thứ Sáu để ta đóng va chạm vào tuần sau.
+
+Q: Why does the MEP team think the beam should change?
+- It is too long
+* It is too deep
+- It is too old
+- It is too cheap
+N: Họ cho là dầm quá sâu.
+
+Q: What does the BIM execution plan say?
+- MEP has priority
+* Structure has priority once approved
+- The client decides
+- Nobody has priority
+N: Kết cấu được ưu tiên khi đã duyệt.
+
+Q: What will the MEP team be asked to do?
+- Delete the duct
+* Propose a second route
+- Reduce the beam
+- Stop working
+N: Đề xuất tuyến thứ hai.
+
+Q: What is the due date for the issue?
+- Monday
+- Wednesday
+* Friday
+- Next month
+N: Hạn thứ Sáu.

@@ -1,0 +1,33 @@
+# Review meeting: Mr Tan and Ms Lim discuss a clash that has been open for three weeks. Listen, then answer 4 questions.
+Mr Tan: Ms Lim, the clash at gridline C has been open for three weeks. Every time we meet, each team says the other should move first. This is not acceptable. | Ms Lim, va chạm ở trục C đã mở ba tuần. Mỗi lần họp, nhóm nào cũng nói nhóm kia nên dời trước. Điều này không thể chấp nhận.
+Ms Lim: I agree. The problem is that nobody is formally responsible. I suggest we assign one person from each team and ask them to settle it by Friday. | Tôi đồng ý. Vấn đề là không ai chịu trách nhiệm chính thức. Tôi đề nghị giao mỗi nhóm một người và yêu cầu họ giải quyết trước thứ Sáu.
+Mr Tan: Good. If they cannot agree by then, I will escalate it to the project manager so that a decision can be made before the pour next week. | Tốt. Nếu đến lúc đó họ không đồng ý, tôi sẽ báo lên quản lý dự án để có quyết định trước đợt đổ bê tông tuần sau.
+Ms Lim: I will send the minutes today, including the names and the deadline, so that nobody can say they were not informed. | Tôi sẽ gửi biên bản hôm nay, gồm tên và hạn chót, để không ai nói là họ không được thông báo.
+
+Q: How long has the clash been open?
+- Three days
+* Three weeks
+- Three months
+- Three years
+N: Ba tuần.
+
+Q: What is the main problem?
+* No one is formally responsible
+- The model is lost
+- The drawing is blurred
+- The client is angry
+N: Không ai chịu trách nhiệm chính thức.
+
+Q: What will Mr Tan do if there is no agreement by Friday?
+- Cancel the project
+* Escalate to the project manager
+- Ignore it
+- Move the beam himself
+N: Báo lên quản lý dự án.
+
+Q: Why will Ms Lim send the minutes?
+* To record names and the deadline
+- To ask for a holiday
+- To order lunch
+- To change the date
+N: Ghi tên và hạn chót.

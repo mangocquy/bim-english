@@ -1,0 +1,26 @@
+# Mr Tan and Ms Lim discuss the lift pit depth. Listen, then answer 3 questions.
+Mr Tan: Ms Lim, the lift supplier needs a pit depth of one point six metres. Our model shows one point four. | Ms Lim, nhà cung cấp thang máy cần hố pít sâu một mét sáu. Mô hình của ta là một mét bốn.
+Ms Lim: That is two hundred millimetres short. We need to lower the foundation slab at that corner. | Thiếu hai trăm milimét. Ta cần hạ sàn móng ở góc đó.
+Mr Tan: Please ask the structure team how much it will cost and how long it will take. | Hãy hỏi nhóm kết cấu chi phí bao nhiêu và mất bao lâu.
+Ms Lim: Okay. I will write to them this afternoon and copy you. | Được. Chiều nay tôi sẽ viết cho họ và cc anh.
+
+Q: How deep must the lift pit be?
+- 1.2 metres
+- 1.4 metres
+* 1.6 metres
+- 2.0 metres
+N: Cần sâu 1,6 mét.
+
+Q: What must be lowered?
+* The foundation slab at that corner
+- The roof
+- The ceiling
+- The door
+N: Hạ sàn móng ở góc đó.
+
+Q: What will Ms Lim do this afternoon?
+* Write to the structure team
+- Visit the supplier
+- Draw a new lift
+- Go home early
+N: Cô ấy viết cho nhóm kết cấu.

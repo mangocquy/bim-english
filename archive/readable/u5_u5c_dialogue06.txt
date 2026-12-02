@@ -1,0 +1,32 @@
+# Model audit: Mr Tan and Priya talk about getting ready to issue. Listen, then answer 4 questions.
+Mr Tan: Priya, before the issue on Friday, what is still open on the audit list? | Priya, trước đợt phát hành thứ Sáu, trong danh sách audit còn mục nào mở?
+Priya: Two items. The room names are still inconsistent, and the sheet index is missing three drawings. Everything else is closed. | Hai mục. Tên phòng vẫn chưa thống nhất và mục lục bản vẽ còn thiếu ba bản. Còn lại đều đã đóng.
+Mr Tan: Okay. If both are fixed by Thursday noon, we will issue on schedule. If not, I will tell the client we need one more day. | Được. Nếu cả hai xong trước trưa thứ Năm, ta phát hành đúng hạn. Nếu không, tôi sẽ báo chủ đầu tư cần thêm một ngày.
+
+Q: How many items are still open?
+- One
+* Two
+- Three
+- Ten
+N: Hai mục.
+
+Q: What is missing in the sheet index?
+* Three drawings
+- One drawing
+- The title
+- The scale
+N: Thiếu ba bản vẽ.
+
+Q: When must both be fixed?
+* Thursday noon
+- Friday evening
+- Monday
+- Next week
+N: Trước trưa thứ Năm.
+
+Q: What will Mr Tan do if they are not fixed?
+* Ask the client for one more day
+- Cancel the project
+- Issue anyway
+- Change the team
+N: Xin chủ đầu tư thêm một ngày.

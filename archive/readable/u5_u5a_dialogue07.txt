@@ -1,0 +1,26 @@
+# Mr Tan asks Hung about a late drawing issue. Listen, then answer 3 questions.
+Mr Tan: Hung, the architectural drawings for Block C were due yesterday. What is the status? | Hung, bản vẽ kiến trúc Block C đến hạn từ hôm qua. Tình hình thế nào?
+Hung: Sorry for the delay. The door schedule still has errors, so I held back the issue. I need about four more hours. | Xin lỗi vì chậm. Bảng thống kê cửa còn lỗi nên tôi giữ lại việc phát hành. Tôi cần thêm khoảng bốn giờ.
+Mr Tan: Okay. Please send me the set by five o'clock today, Singapore time. The contractor is waiting. | Được. Hãy gửi bộ bản vẽ cho tôi trước năm giờ chiều nay theo giờ Singapore. Nhà thầu đang chờ.
+Hung: Understood. I will also send a short note listing what changed. | Rõ. Tôi cũng sẽ gửi một ghi chú ngắn liệt kê những gì đã thay đổi.
+
+Q: Why did Hung hold back the issue?
+- The printer was broken
+* The door schedule had errors
+- The client cancelled
+- The model was lost
+N: Bảng thống kê cửa còn lỗi.
+
+Q: How much more time does Hung need?
+* About four hours
+- About four days
+- About forty minutes
+- One week
+N: Hung cần thêm khoảng bốn giờ.
+
+Q: What will Hung send with the drawings?
+- A new contract
+- A photo of the site
+* A short note of what changed
+- A cost estimate
+N: Anh ấy gửi ghi chú ngắn về các thay đổi.

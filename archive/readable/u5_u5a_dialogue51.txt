@@ -1,0 +1,26 @@
+# Hung explains how to mark a wrong dimension. Listen, then answer 3 questions.
+Hung: Ms Lim, I think this dimension is wrong. The room is three metres, not three point five. | Ms Lim, tôi nghĩ kích thước này sai. Phòng rộng ba mét chứ không phải ba mét rưỡi.
+Ms Lim: Good catch. How did you check it? | Phát hiện tốt. Bạn kiểm tra bằng cách nào?
+Hung: I measured it with the tool in Revit and compared it with the survey drawing. | Tôi đo bằng công cụ trong Revit và so với bản vẽ khảo sát.
+Ms Lim: Excellent. Please correct it and add a revision cloud. | Rất tốt. Hãy sửa và thêm mây revision.
+
+Q: What is wrong with the dimension?
+* It says 3.5 metres, but it is 3 metres
+- It is missing a unit
+- It is red
+- It is too small to read
+N: Ghi 3,5 m nhưng thực tế 3 m.
+
+Q: How did Hung check it?
+* Measured it in Revit and compared with the survey
+- Guessed
+- Asked the cleaner
+- Looked at the sky
+N: Đo trong Revit và so với bản khảo sát.
+
+Q: What should he add after correcting?
+* A revision cloud
+- A new floor
+- A door
+- A photo
+N: Mây revision.

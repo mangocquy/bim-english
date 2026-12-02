@@ -1,0 +1,71 @@
+family | family (họ đối tượng) | Please rebuild this family as a loadable family.
+parameter | thông số | Which parameter controls the fire rating?
+view template | mẫu view | Some sheets still use the old view template.
+schedule | bảng thống kê | Please update the door schedule.
+tag | nhãn (tag) | Add a tag to every door on Level 2.
+callout | vùng phóng to (callout) | Add a callout for the stair detail.
+type | loại đối tượng (type) | Please create a new type for this door.
+instance | đối tượng đơn lẻ (instance) | This is an instance parameter, not a type parameter.
+project browser | trình duyệt dự án | Find the sheet in the project browser.
+view range | phạm vi nhìn của view | Check the view range of the ceiling plan.
+crop region | vùng cắt của view | The crop region hides the stair.
+filter | bộ lọc hiển thị | Apply a filter to show only the fire doors.
+phase | giai đoạn (phase) | The wall belongs to the wrong phase.
+design option | phương án thiết kế | Put the new layout in a design option.
+room | phòng | Every room needs a name and a number.
+keynote | ghi chú mã vật liệu | Add a keynote for each material.
+detail level | mức hiển thị chi tiết của view | Set the detail level to fine.
+temporary dimension | kích thước tạm thời | Click the temporary dimension to edit it.
+loadable family | family nạp từ ngoài | Use a loadable family, not an in-place one.
+in-place family | family tạo tại chỗ | The in-place family makes the file heavy.
+linked model | mô hình liên kết | The linked model is not loading.
+survey point | điểm khảo sát | The survey point is far from the model.
+project base point | điểm gốc dự án | Do not move the project base point.
+shared parameter | thông số dùng chung | Use a shared parameter so it shows in the schedule.
+constraint | ràng buộc | A constraint keeps the wall at the same distance.
+category | nhóm đối tượng | Check the category of this element.
+visibility | hiển thị | Switch off the visibility of the grid.
+graphic override | ghi đè hiển thị | Use a graphic override to colour the fire walls.
+worksharing display | hiển thị chia sẻ làm việc | Turn on worksharing display to see the owners.
+scope box | hộp phạm vi | The scope box controls the grids in each view.
+level | cao độ tầng | Create a new level for the mezzanine.
+grid | trục | Please move the grid to the column centre.
+reference plane | mặt phẳng tham chiếu | Draw a reference plane to align the wall.
+array | mảng sao chép | Use an array to copy the columns.
+mirror | đối xứng | Mirror the flat to the other side.
+rotate | xoay | Rotate the plan by ten degrees.
+align | căn chỉnh | Align the wall to the grid.
+trim | cắt xén | Trim the two walls at the corner.
+join | nối | Join the beam to the column.
+unjoin | tách ra | Unjoin the wall from the floor.
+pin | ghim cố định | Pin the grids so nobody moves them.
+group | nhóm đối tượng | Make a group of the typical bathroom.
+ungroup | tách nhóm | Ungroup it before you change the layout.
+copy monitor | theo dõi bản sao | Use copy monitor to track the structural grids.
+coordination review | kiểm tra phối hợp | Run a coordination review after each update.
+audit | kiểm tra tệp | Open the file with the audit option.
+file size | dung lượng tệp | The file size is now four hundred megabytes.
+model health | tình trạng mô hình | We check the model health every week.
+template | mẫu dự án | Start a new project from the office template.
+browser organisation | cách sắp xếp trình duyệt | Change the browser organisation to sort by discipline.
+section box | hộp cắt 3D | Use a section box to isolate this room.
+3D view | view 3D | Send me a 3D view of the clash.
+perspective | phối cảnh | Switch to a perspective view.
+ribbon | thanh công cụ ribbon | Click the Architecture tab on the ribbon.
+properties palette | bảng thuộc tính | Change the height in the properties palette.
+status bar | thanh trạng thái | The status bar shows the active workset.
+view control bar | thanh điều khiển view | Use the view control bar to change the scale.
+quick access toolbar | thanh truy cập nhanh | I added Save to the quick access toolbar.
+undo | hoàn tác | Press undo if you make a mistake.
+redo | làm lại | Use redo to bring back the last change.
+select | chọn | Select the wall and press Delete.
+delete | xóa | Do not delete the level by mistake.
+move | di chuyển | Move the door to the centre of the wall.
+copy | sao chép | Copy the window to the next room.
+text | chữ | Change the size of the text.
+wall type | loại tường | Choose the wall type in the properties palette.
+door type | loại cửa | The door type controls the width and the height.
+floor plan view | view mặt bằng | Open the floor plan view of Level 2.
+ceiling plan | mặt bằng trần | The lights are shown in the ceiling plan.
+default 3D view | view 3D mặc định | Open the default 3D view to check the model.
+save | lưu | Please save the file before you close it.

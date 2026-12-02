@@ -1,0 +1,33 @@
+# Meeting: Ms Lim and Wei Ming review how comments are tracked in the common data environment. Listen, then answer 4 questions.
+Ms Lim: Wei Ming, the client has asked why three comments from last month are still marked as open in the common data environment, although we replied by email. | Wei Ming, chủ đầu tư hỏi vì sao ba nhận xét từ tháng trước vẫn đang mở trong môi trường dữ liệu chung, dù ta đã trả lời bằng email.
+Wei Ming: I think the replies were not uploaded to the system, so the reviewers cannot see them. Emails are not a formal record of our response. | Tôi nghĩ các phản hồi chưa được tải lên hệ thống nên người duyệt không thấy. Email không phải hồ sơ chính thức về phản hồi của ta.
+Ms Lim: Then please upload them today and change the status to answered. We should also remind the team that every reply must be entered in the system. | Vậy hãy tải lên hôm nay và đổi trạng thái thành đã trả lời. Ta cũng nên nhắc nhóm rằng mọi phản hồi phải được nhập vào hệ thống.
+Wei Ming: I will send a short reminder and add the rule to the checklist, so that this does not happen again after the next review. | Tôi sẽ gửi lời nhắc ngắn và thêm quy tắc vào danh mục kiểm tra, để việc này không lặp lại sau đợt duyệt tới.
+
+Q: What did the client ask about?
+* Comments still marked as open
+- The colour of the logo
+- The salary
+- The parking
+N: Nhận xét vẫn đang mở.
+
+Q: Why are the comments still open?
+* The replies were not uploaded
+- They were deleted
+- They are too old
+- They are in English
+N: Phản hồi chưa được tải lên.
+
+Q: What status should be set after uploading?
+* Answered
+- Deleted
+- Hidden
+- Rejected
+N: Đã trả lời.
+
+Q: What will Wei Ming add to the checklist?
+* A rule about entering replies in the system
+- A holiday
+- A new logo
+- A joke
+N: Quy tắc nhập phản hồi.

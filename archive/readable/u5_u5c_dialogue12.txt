@@ -1,0 +1,26 @@
+# Mr Tan asks Hung about shared parameters. Listen, then answer 3 questions.
+Mr Tan: Hung, I cannot see the Zone Code parameter in the door schedule. Did you add it? | Hung, tôi không thấy thông số Zone Code trong bảng cửa. Bạn đã thêm chưa?
+Hung: I created it as a project parameter, not a shared parameter. So the schedule cannot use it in tags. | Tôi tạo nó là thông số dự án, không phải thông số dùng chung. Nên bảng không dùng được trong tag.
+Mr Tan: Please recreate it as a shared parameter, using the company text file. | Hãy tạo lại thành thông số dùng chung, dùng file văn bản của công ty.
+Hung: Okay. I will do it after lunch and tell you. | Được. Tôi sẽ làm sau bữa trưa và báo anh.
+
+Q: Which parameter is missing?
+* Zone Code
+- Door Width
+- Level Name
+- Wall Type
+N: Thiếu thông số Zone Code.
+
+Q: What type of parameter did Hung create?
+- A shared parameter
+* A project parameter
+- A global parameter
+- A type name
+N: Anh ấy tạo thông số dự án.
+
+Q: When will Hung fix it?
+* After lunch
+- Next year
+- Right now at midnight
+- He will not fix it
+N: Sau bữa trưa.

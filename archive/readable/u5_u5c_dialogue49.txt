@@ -1,0 +1,26 @@
+# Hung and Priya compare two design options with the model. Listen, then answer 3 questions.
+Hung: Priya, the client wants to compare Option A and Option B for the atrium. What should we show? | Priya, chủ đầu tư muốn so sánh Phương án A và B cho giếng trời. Ta nên trình bày gì?
+Priya: Use design options in Revit, and make a table: floor area, glazing area and an estimated cost. | Dùng design option trong Revit và làm bảng: diện tích sàn, diện tích kính và chi phí ước tính.
+Hung: Option B has more glazing, so the cost is higher, but the daylight is better. | Phương án B có nhiều kính hơn nên chi phí cao hơn nhưng ánh sáng tự nhiên tốt hơn.
+Priya: Then show both sides fairly, and let the client choose. | Vậy hãy trình bày cả hai mặt công bằng và để chủ đầu tư chọn.
+
+Q: What is being compared?
+* Two atrium options
+- Two cars
+- Two lunches
+- Two cities
+N: Hai phương án giếng trời.
+
+Q: What is the advantage of Option B?
+* Better daylight
+- Lower cost
+- Fewer windows
+- No glass
+N: Ánh sáng tự nhiên tốt hơn.
+
+Q: Who decides?
+* The client
+- Hung alone
+- The neighbours
+- Nobody
+N: Chủ đầu tư.

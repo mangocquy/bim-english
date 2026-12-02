@@ -1,0 +1,26 @@
+# Hung updates the window schedule with Priya. Listen, then answer 3 questions.
+Hung: Priya, the window schedule shows fourteen types, but the drawings show only twelve. | Priya, bảng cửa sổ có mười bốn loại nhưng bản vẽ chỉ có mười hai.
+Priya: Two types are not used any more. They were from the old design. | Hai loại không còn dùng. Chúng thuộc thiết kế cũ.
+Hung: Then we should delete them, otherwise the contractor will be confused. | Vậy ta nên xóa chúng, nếu không nhà thầu sẽ nhầm.
+Priya: Yes, and please add the glass type and the sill height to the schedule. | Đúng, và hãy thêm loại kính và chiều cao bệ vào bảng.
+
+Q: How many window types are in the schedule?
+* Fourteen
+- Twelve
+- Two
+- Forty
+N: Mười bốn loại.
+
+Q: Why are two types not needed?
+* They are from the old design
+- They are too big
+- They are broken
+- They are expensive
+N: Chúng thuộc thiết kế cũ.
+
+Q: What should be added to the schedule?
+* Glass type and sill height
+- The price
+- The weather
+- The architect's phone
+N: Loại kính và chiều cao bệ.

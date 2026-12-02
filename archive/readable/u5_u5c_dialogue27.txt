@@ -1,0 +1,26 @@
+# Priya and Wei Ming agree IFC export settings. Listen, then answer 3 questions.
+Priya: Wei Ming, the IFC files from our office lose the room names. What export settings do you use? | Wei Ming, các file IFC từ văn phòng chúng tôi bị mất tên phòng. Anh dùng thiết lập xuất nào?
+Wei Ming: We export spaces as well, and use the coordination view setting. Also, we export the shared parameters as property sets. | Chúng tôi xuất cả không gian và dùng thiết lập coordination view. Chúng tôi cũng xuất thông số dùng chung thành property set.
+Priya: Can you send me your export setup file so we use the same one? | Anh gửi file thiết lập xuất cho tôi để ta dùng giống nhau được không?
+Wei Ming: Sure. I will put it in the standards folder and write a short note about how to use it. | Được. Tôi sẽ đặt vào thư mục standards và viết ghi chú ngắn cách dùng.
+
+Q: What is the problem with the IFC files?
+* Room names are lost
+- They are too beautiful
+- They are empty
+- They are in Chinese
+N: Mất tên phòng.
+
+Q: What else does Wei Ming export?
+* Shared parameters as property sets
+- Photos
+- Emails
+- Music
+N: Thông số dùng chung thành property set.
+
+Q: Where will Wei Ming put the setup file?
+* In the standards folder
+- In the bin
+- On the roof
+- In an email only
+N: Thư mục standards.

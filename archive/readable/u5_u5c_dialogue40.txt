@@ -1,0 +1,26 @@
+# Hung asks Ms Lim about model federation levels. Listen, then answer 3 questions.
+Hung: Ms Lim, the federated model takes five minutes to open. How can we make it lighter? | Ms Lim, mô hình tổng hợp mất năm phút để mở. Làm sao giảm nhẹ?
+Ms Lim: Split it by zone, purge unused families, and replace very detailed furniture with simpler versions. | Chia theo khu vực, dọn family không dùng và thay nội thất quá chi tiết bằng bản đơn giản.
+Hung: Should we keep the façade in a separate file? | Ta có nên để mặt dựng ở file riêng không?
+Ms Lim: Yes, link it as its own model. It also makes the responsibility clearer. | Có, link như một mô hình riêng. Việc đó cũng làm trách nhiệm rõ hơn.
+
+Q: How long does the federated model take to open?
+* Five minutes
+- Five seconds
+- Five hours
+- Five days
+N: Năm phút.
+
+Q: What does Ms Lim suggest for furniture?
+* Use simpler versions
+- Delete the building
+- Make it bigger
+- Colour it red
+N: Dùng bản đơn giản.
+
+Q: Why keep the façade separate?
+* It makes responsibility clearer
+- It is cheaper
+- It is smaller
+- It is prettier
+N: Trách nhiệm rõ hơn.

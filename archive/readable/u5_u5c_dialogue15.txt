@@ -1,0 +1,26 @@
+# Ms Lim and Wei Ming align the ceiling grid. Listen, then answer 3 questions.
+Ms Lim: Wei Ming, in the open office the ceiling grid does not line up with the columns. | Wei Ming, ở văn phòng mở lưới trần không thẳng hàng với các cột.
+Wei Ming: The grid starts from the corner of the room. We can start it from gridline B instead. | Lưới bắt đầu từ góc phòng. Ta có thể bắt đầu từ trục B.
+Ms Lim: Good. Then the cut tiles will be along the edge, not in the middle of the room. | Tốt. Khi đó các tấm bị cắt sẽ nằm ở mép, không phải giữa phòng.
+Wei Ming: I will move the grid and check the lights and the air outlets. | Tôi sẽ dời lưới và kiểm tra đèn và miệng gió.
+
+Q: What is the problem in the open office?
+* The grid does not line up with the columns
+- The ceiling is missing
+- The columns are red
+- The room is too cold
+N: Lưới trần không thẳng với cột.
+
+Q: Where will the grid start from?
+* Gridline B
+- The door
+- The window
+- The lift
+N: Bắt đầu từ trục B.
+
+Q: What else will Wei Ming check?
+* The lights and the air outlets
+- The parking
+- The roof
+- The staircase
+N: Kiểm tra đèn và miệng gió.

@@ -1,0 +1,26 @@
+# Hung and Ms Lim review the family naming rule. Listen, then answer 3 questions.
+Hung: Ms Lim, I made a new chair family. What should I call it? | Ms Lim, tôi vừa làm một family ghế mới. Tôi nên đặt tên thế nào?
+Ms Lim: Use the company rule: category, then the product, then the size. For example, Chair, Office, six hundred. | Dùng quy tắc công ty: nhóm, rồi sản phẩm, rồi kích thước. Ví dụ Chair, Office, 600.
+Hung: Do I use spaces or underscores? | Tôi dùng khoảng trắng hay gạch dưới?
+Ms Lim: Use underscores, and no special characters. Then save it in the shared library folder. | Dùng gạch dưới, không ký tự đặc biệt. Rồi lưu vào thư mục thư viện chung.
+
+Q: What family did Hung make?
+* A chair family
+- A door family
+- A window family
+- A lift family
+N: Family ghế.
+
+Q: What should be used between words?
+* Underscores
+- Spaces
+- Dots
+- Stars
+N: Dùng gạch dưới.
+
+Q: Where should the family be saved?
+* In the shared library folder
+- On the desktop
+- In an email
+- In the trash
+N: Lưu vào thư mục thư viện chung.

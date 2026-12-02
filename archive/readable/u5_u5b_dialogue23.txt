@@ -1,0 +1,26 @@
+# Hung and Wei Ming agree on a daily sync routine. Listen, then answer 3 questions.
+Hung: Wei Ming, to avoid mistakes, can we agree on a daily sync time? | Wei Ming, để tránh sai sót, ta thống nhất giờ đồng bộ hằng ngày được không?
+Wei Ming: Good idea. Let's sync to central at noon and at five, and write a short message in the group. | Ý hay. Ta đồng bộ với mô hình trung tâm lúc mười hai giờ và năm giờ, và viết tin ngắn trong nhóm.
+Hung: What if someone is still editing at five? | Nếu có người còn sửa lúc năm giờ thì sao?
+Wei Ming: They should finish within ten minutes and relinquish all elements before they leave. | Họ nên xong trong mười phút và trả lại mọi phần tử trước khi về.
+
+Q: When will they sync to central?
+* At noon and at five
+- Only on Monday
+- Once a month
+- At midnight
+N: Lúc mười hai giờ và năm giờ.
+
+Q: Where should the short message be written?
+* In the group
+- On the wall
+- In a letter
+- Nowhere
+N: Trong nhóm.
+
+Q: What should people do before they leave?
+* Relinquish all elements
+- Delete the model
+- Turn off the lift
+- Print everything
+N: Trả lại mọi phần tử.

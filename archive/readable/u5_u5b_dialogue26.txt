@@ -1,0 +1,26 @@
+# Mr Tan and Ms Lim review the fire escape stair width. Listen, then answer 3 questions.
+Mr Tan: Ms Lim, the fire escape stair on Level 1 is one point one metres wide. The authority asks for one point two. | Ms Lim, cầu thang thoát hiểm ở Level 1 rộng một mét một. Cơ quan chức năng yêu cầu một mét hai.
+Ms Lim: We only need to move the wall by one hundred millimetres, but that changes the apartment next to it. | Ta chỉ cần dời tường một trăm milimét nhưng việc đó ảnh hưởng căn hộ bên cạnh.
+Mr Tan: It is a code requirement, so we have no choice. How big is the effect? | Đó là yêu cầu quy chuẩn nên ta không có lựa chọn. Ảnh hưởng lớn không?
+Ms Lim: The apartment loses one square metre. I will check that it still meets the minimum area. | Căn hộ mất một mét vuông. Tôi sẽ kiểm tra xem còn đủ diện tích tối thiểu không.
+
+Q: How wide is the stair now?
+* 1.1 metres
+- 1.2 metres
+- 1.5 metres
+- 0.9 metres
+N: Hiện rộng 1,1 m.
+
+Q: Why must it change?
+* It is a code requirement
+- The client likes it
+- It is cheaper
+- It is prettier
+N: Là yêu cầu quy chuẩn.
+
+Q: What will Ms Lim check?
+* That the apartment meets the minimum area
+- The price of lifts
+- The roof drawing
+- The car park
+N: Căn hộ còn đủ diện tích tối thiểu.

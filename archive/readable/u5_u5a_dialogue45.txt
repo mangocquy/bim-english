@@ -1,0 +1,26 @@
+# Ms Lim welcomes a visitor to the office. Listen, then answer 3 questions.
+Priya: Good afternoon. Welcome to our office. Can I help you? | Chào buổi chiều. Chào mừng đến văn phòng. Tôi giúp gì được ạ?
+Wei Ming: Hello, I am Wei Ming from the Singapore office. I have a meeting with Ms Lim at three. | Xin chào, tôi là Wei Ming từ văn phòng Singapore. Tôi có cuộc họp với Ms Lim lúc ba giờ.
+Priya: Please sign in here, and take a visitor card. I will call Ms Lim now. | Vui lòng ký tên ở đây và nhận thẻ khách. Tôi sẽ gọi Ms Lim ngay.
+Wei Ming: Thank you. Could I have some water, please? | Cảm ơn. Cho tôi xin ít nước được không?
+
+Q: Where is Wei Ming from?
+* The Singapore office
+- The Hanoi office
+- The site
+- The bank
+N: Văn phòng Singapore.
+
+Q: What time is the meeting?
+* Three o'clock
+- Two o'clock
+- Nine o'clock
+- Noon
+N: Ba giờ.
+
+Q: What must Wei Ming take?
+* A visitor card
+- A helmet
+- A key
+- A map
+N: Thẻ khách.

@@ -1,0 +1,33 @@
+# Teams call: Priya and Wei Ming discuss how to handle conflicting comments from two consultants. Listen, then answer 4 questions.
+Priya: Wei Ming, the fire consultant wants the corridor door to open outward, but the architect says it will block the corridor when it is open. Both comments are in the same review. | Wei Ming, tư vấn PCCC muốn cửa hành lang mở ra ngoài, nhưng kiến trúc sư nói nó sẽ chặn hành lang khi mở. Cả hai nhận xét nằm trong cùng một đợt duyệt.
+Wei Ming: We should not choose one without telling the other. Let us arrange a short meeting and propose a recessed door so that it does not obstruct the corridor. | Ta không nên chọn một bên mà không báo bên kia. Hãy sắp xếp một cuộc họp ngắn và đề xuất cửa lùi vào để không cản hành lang.
+Priya: That may work, although the wall would be thicker around the door. I will check the effect on the room size before the meeting. | Cách đó có thể được, dù tường quanh cửa sẽ dày hơn. Em sẽ kiểm tra ảnh hưởng đến diện tích phòng trước cuộc họp.
+Wei Ming: Good. Please record both comments and our decision in the review log, so the client can see why the design was changed. | Tốt. Hãy ghi cả hai nhận xét và quyết định của ta vào nhật ký duyệt, để chủ đầu tư thấy lý do thiết kế được thay đổi.
+
+Q: What does the fire consultant want?
+* The door to open outward
+- No door
+- A smaller corridor
+- A window
+N: Cửa mở ra ngoài.
+
+Q: What does the architect worry about?
+* The door blocks the corridor
+- The colour
+- The price
+- The handle
+N: Cửa chặn hành lang.
+
+Q: What solution does Wei Ming suggest?
+* A recessed door
+- A wall
+- A bigger lift
+- No meeting
+N: Cửa lùi vào.
+
+Q: Where should the decision be recorded?
+* In the review log
+- On a napkin
+- In a song
+- Nowhere
+N: Trong nhật ký duyệt.

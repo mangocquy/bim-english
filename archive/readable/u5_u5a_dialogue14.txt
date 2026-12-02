@@ -1,0 +1,26 @@
+# Ms Lim explains revision clouds to Hung. Listen, then answer 3 questions.
+Ms Lim: Hung, every change since the last issue must have a revision cloud. I cannot see one on sheet A-two-oh-one. | Hung, mọi thay đổi từ lần phát hành trước phải có mây revision. Tôi không thấy cái nào trên tờ A-201.
+Hung: I moved two walls, but I forgot to draw the cloud. | Tôi đã dời hai bức tường nhưng quên vẽ mây.
+Ms Lim: Please add the cloud and write the reason in the revision table. The contractor reads that first. | Hãy thêm mây và ghi lý do vào bảng revision. Nhà thầu đọc nó đầu tiên.
+Hung: Okay. I will also check the other sheets now. | Được. Tôi cũng sẽ kiểm tra các tờ khác ngay bây giờ.
+
+Q: What is missing on sheet A-201?
+* A revision cloud
+- A title
+- A door
+- A scale bar
+N: Thiếu mây revision.
+
+Q: What did Hung change?
+* Two walls
+- Two doors
+- Two floors
+- Two roofs
+N: Anh ấy dời hai bức tường.
+
+Q: Where should the reason be written?
+* In the revision table
+- On the wall
+- In a text message
+- Nowhere
+N: Ghi vào bảng revision.

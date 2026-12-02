@@ -1,0 +1,26 @@
+# Priya takes a phone message for Mr Tan. Listen, then answer 3 questions.
+Ms Lim: Hello, may I speak to Mr Tan, please? | Xin chào, tôi có thể nói chuyện với Mr Tan không?
+Priya: I am sorry, he is in a meeting. Can I take a message? | Xin lỗi, anh ấy đang họp. Tôi nhận lời nhắn được không?
+Ms Lim: Yes. Please tell him the structural drawings are ready. My number is nine two one five. | Được. Nhờ báo anh ấy bản vẽ kết cấu đã xong. Số của tôi là chín hai một năm.
+Priya: Let me repeat: the structural drawings are ready, and I should call back on nine two one five. I will tell him. | Để tôi nhắc lại: bản vẽ kết cấu đã xong và gọi lại số chín hai một năm. Tôi sẽ báo anh ấy.
+
+Q: Why can't Mr Tan speak now?
+* He is in a meeting
+- He is at lunch
+- He is on holiday
+- He left the company
+N: Anh ấy đang họp.
+
+Q: What is the message?
+* The structural drawings are ready
+- The lift is broken
+- The meeting is cancelled
+- The client is angry
+N: Bản vẽ kết cấu đã xong.
+
+Q: What does Priya do with the message?
+* She repeats it to check
+- She ignores it
+- She deletes it
+- She sends it to the client
+N: Cô ấy nhắc lại để kiểm tra.

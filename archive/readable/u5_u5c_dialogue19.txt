@@ -1,0 +1,26 @@
+# Hung asks Mr Tan how to write an email to a consultant. Listen, then answer 3 questions.
+Hung: Mr Tan, I need to ask the MEP consultant for the pipe sizes. How should I start the email? | Mr Tan, tôi cần hỏi tư vấn MEP về kích thước ống. Tôi nên mở đầu email thế nào?
+Mr Tan: Keep it short and polite. Say what you need, why you need it, and the date. | Hãy ngắn gọn và lịch sự. Nói bạn cần gì, vì sao cần và vào ngày nào.
+Hung: Something like: Could you please confirm the pipe sizes by Friday so we can finalise the shaft? | Kiểu như: Anh vui lòng xác nhận kích thước ống trước thứ Sáu để chúng tôi chốt hộp kỹ thuật?
+Mr Tan: Perfect. Attach a screenshot of the shaft too. | Hoàn hảo. Đính kèm thêm ảnh chụp hộp kỹ thuật.
+
+Q: What does Hung need from the consultant?
+* Pipe sizes
+- A new drawing
+- A lunch invitation
+- A phone number
+N: Cần kích thước ống.
+
+Q: What should the email include?
+* What you need, why, and the date
+- A long story
+- A joke
+- Nothing
+N: Nói cần gì, vì sao, ngày nào.
+
+Q: What should Hung attach?
+* A screenshot of the shaft
+- A photo of his lunch
+- A holiday plan
+- A salary slip
+N: Đính kèm ảnh chụp hộp kỹ thuật.

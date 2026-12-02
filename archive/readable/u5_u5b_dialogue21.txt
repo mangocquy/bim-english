@@ -1,0 +1,26 @@
+# Wei Ming and Priya fix the level names. Listen, then answer 3 questions.
+Wei Ming: Priya, the levels in the model are called Level one, Level two, and Ground. It is confusing. | Priya, các tầng trong mô hình tên là Level one, Level two và Ground. Dễ nhầm.
+Priya: Which names should we use? | Ta nên dùng tên nào?
+Wei Ming: Use L-zero-one, L-zero-two and so on, and L-G for ground. The elevations must match the structure model. | Dùng L-01, L-02, v.v. và L-G cho tầng trệt. Cao độ phải khớp mô hình kết cấu.
+Priya: Okay. I will rename them and check that the views update. | Vâng. Em sẽ đổi tên và kiểm tra các view có cập nhật không.
+
+Q: What is confusing in the model?
+* The level names
+- The colours
+- The doors
+- The fonts
+N: Tên tầng khó hiểu.
+
+Q: What name will the ground level have?
+* L-G
+- Level ten
+- Ground one
+- Base
+N: L-G.
+
+Q: What must match the structure model?
+* The elevations
+- The door colours
+- The page size
+- The lunch time
+N: Cao độ phải khớp.

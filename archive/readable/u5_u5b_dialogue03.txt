@@ -1,0 +1,30 @@
+# Voice message from Priya about a heavy file. Listen, then answer 4 questions.
+Priya: Hi Hung, Priya here. The architectural model is now four hundred and fifty megabytes and it is slow to open. Please purge the unused families, remove the imported CAD files, and compress the file. Then sync to central tonight and send me the new size by tomorrow morning. Thanks. | Chào Hùng, Priya đây. Mô hình kiến trúc giờ nặng 450 MB và mở rất chậm. Hãy xóa các family không dùng, bỏ file CAD nhập vào và nén file. Sau đó đồng bộ lên trung tâm tối nay và gửi tôi dung lượng mới trước sáng mai. Cảm ơn.
+
+Q: How big is the model now?
+- 45 megabytes
+* 450 megabytes
+- 4 gigabytes
+- 150 megabytes
+N: 450 MB.
+
+Q: What should be removed?
+- The sheets
+* The imported CAD files
+- The levels
+- The grids
+N: Bỏ các file CAD nhập vào.
+
+Q: When should Hung sync to central?
+* Tonight
+- Next week
+- Tomorrow evening
+- Never
+N: Đồng bộ tối nay.
+
+Q: What should Hung send Priya?
+* The new file size
+- The drawings
+- A photo
+- The minutes
+N: Gửi dung lượng mới.

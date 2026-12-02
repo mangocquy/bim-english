@@ -1,0 +1,26 @@
+# Wei Ming helps Hung after a Revit crash. Listen, then answer 3 questions.
+Wei Ming: Hung, I saw the central model is locked. What happened? | Hung, tôi thấy mô hình trung tâm bị khóa. Có chuyện gì?
+Hung: Revit crashed while I was syncing. I think my local file is damaged. | Revit bị treo khi tôi đang đồng bộ. Tôi nghĩ file cục bộ của tôi bị hỏng.
+Wei Ming: Do not sync again. Create a new local file from the central model and copy your last changes by hand. | Đừng đồng bộ lại. Hãy tạo file cục bộ mới từ mô hình trung tâm và chép các thay đổi cuối bằng tay.
+Hung: Okay. I will tell you when it is finished. | Được. Tôi sẽ báo anh khi xong.
+
+Q: What happened to Revit?
+* It crashed while syncing
+- It was uninstalled
+- It was too bright
+- It printed twice
+N: Revit bị treo khi đồng bộ.
+
+Q: What should Hung not do?
+* Sync again
+- Make coffee
+- Open the central model
+- Talk to Wei Ming
+N: Đừng đồng bộ lại.
+
+Q: How can Hung start again?
+* Create a new local file from the central model
+- Delete the central model
+- Wait one year
+- Buy a new computer
+N: Tạo file cục bộ mới từ mô hình trung tâm.

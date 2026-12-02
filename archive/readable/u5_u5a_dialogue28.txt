@@ -1,0 +1,26 @@
+# Hung introduces himself to the Singapore team. Listen, then answer 3 questions.
+Hung: Hello everyone, my name is Hung. I am a BIM modeller in the Vietnam office. | Xin chào mọi người, tên tôi là Hùng. Tôi là BIM modeller ở văn phòng Việt Nam.
+Mr Tan: Welcome, Hung. How long have you worked with Revit? | Chào mừng Hùng. Bạn dùng Revit bao lâu rồi?
+Hung: For three years. I mostly work on residential projects. | Ba năm. Tôi chủ yếu làm các dự án nhà ở.
+Mr Tan: Great. You will support the Block C team starting next week. | Tuyệt. Từ tuần sau bạn sẽ hỗ trợ nhóm Block C.
+
+Q: What is Hung's job?
+* BIM modeller
+- Site manager
+- Client
+- Driver
+N: Anh là BIM modeller.
+
+Q: How long has Hung used Revit?
+* Three years
+- Three months
+- Thirty years
+- One week
+N: Ba năm.
+
+Q: Which team will Hung support?
+* The Block C team
+- The finance team
+- The kitchen team
+- No team
+N: Nhóm Block C.

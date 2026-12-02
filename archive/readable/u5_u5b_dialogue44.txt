@@ -1,0 +1,26 @@
+# Mr Tan and Priya check wall quantities for tender. Listen, then answer 3 questions.
+Mr Tan: Priya, the tender needs the total area of the partition walls. Can you extract it? | Priya, hồ sơ đấu thầu cần tổng diện tích vách ngăn. Bạn xuất được không?
+Priya: Yes. The schedule shows four thousand two hundred square metres, but it includes the walls that are demolished. | Được. Bảng cho bốn nghìn hai trăm mét vuông nhưng gồm cả các tường bị phá dỡ.
+Mr Tan: Please filter by phase and show only the new walls. | Hãy lọc theo giai đoạn và chỉ hiện tường mới.
+Priya: After the filter, it is three thousand eight hundred square metres. I will send the Excel file. | Sau khi lọc còn ba nghìn tám trăm mét vuông. Tôi sẽ gửi file Excel.
+
+Q: What does the tender need?
+* The partition wall area
+- The staff list
+- The lunch menu
+- A new logo
+N: Diện tích vách ngăn.
+
+Q: Why is the first total too high?
+* It includes demolished walls
+- It includes windows
+- It includes doors
+- It is in feet
+N: Gồm cả tường phá dỡ.
+
+Q: What is the final area?
+* 3,800 square metres
+- 4,200 square metres
+- 380 square metres
+- 8,300 square metres
+N: 3.800 m².

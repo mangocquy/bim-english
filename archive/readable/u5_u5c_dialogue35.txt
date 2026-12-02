@@ -1,0 +1,26 @@
+# Wei Ming and Hung review a shop drawing. Listen, then answer 3 questions.
+Wei Ming: Hung, the contractor sent the shop drawing for the steel stair. Let's check it against our design. | Hung, nhà thầu gửi bản vẽ shop drawing cầu thang thép. Ta kiểm tra theo thiết kế của ta.
+Hung: The riser is one hundred and ninety millimetres, but our drawing says one hundred and seventy-five. | Chiều cao bậc là một trăm chín mươi milimét nhưng bản vẽ của ta ghi một trăm bảy mươi lăm.
+Wei Ming: That does not meet the code. Mark it as 'revise and resubmit' and list the reason. | Điều đó không đạt quy chuẩn. Đánh dấu 'revise and resubmit' và ghi lý do.
+Hung: I will also attach our stair detail so they can see the correct dimensions. | Tôi cũng sẽ đính kèm chi tiết cầu thang của ta để họ thấy kích thước đúng.
+
+Q: What is being reviewed?
+* A shop drawing for a steel stair
+- A lunch bill
+- A car
+- A garden
+N: Shop drawing cầu thang thép.
+
+Q: What is wrong with the riser?
+* It is 190 mm, not 175 mm
+- It is missing
+- It is red
+- It is wet
+N: 190 mm chứ không phải 175 mm.
+
+Q: What status will they give?
+* Revise and resubmit
+- Approved
+- No comment
+- Cancelled
+N: Revise and resubmit.

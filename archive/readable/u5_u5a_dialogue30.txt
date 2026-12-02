@@ -1,0 +1,26 @@
+# Hung writes a weekly report with Mr Tan. Listen, then answer 3 questions.
+Mr Tan: Hung, please send me the weekly report every Friday morning. | Hung, hãy gửi tôi báo cáo tuần vào sáng thứ Sáu hằng tuần.
+Hung: What should I write in it? | Tôi nên viết gì trong đó?
+Mr Tan: Write what you finished, what you are doing now, and any problems. Keep it short. | Viết việc đã xong, việc đang làm và các vấn đề. Viết ngắn gọn.
+Hung: Understood. I will use bullet points so it is easy to read. | Rõ. Tôi sẽ dùng gạch đầu dòng để dễ đọc.
+
+Q: When is the report due?
+* Friday morning
+- Monday night
+- Sunday
+- Every hour
+N: Sáng thứ Sáu.
+
+Q: What should the report include?
+* What is finished, what is in progress, and problems
+- Only photos
+- A long story
+- Only the weather
+N: Việc đã xong, đang làm và vấn đề.
+
+Q: How should Hung write it?
+* Short, with bullet points
+- Very long
+- In capital letters
+- Without words
+N: Ngắn gọn, dùng gạch đầu dòng.

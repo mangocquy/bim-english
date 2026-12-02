@@ -1,0 +1,33 @@
+# Technical discussion: Priya and Wei Ming review an approval comment about the ceiling height in the corridor. Listen, then answer 4 questions.
+Priya: Wei Ming, the reviewer commented that the ceiling height in the corridor is two point three metres, but the specification requires a minimum of two point four. | Wei Ming, người duyệt nhận xét rằng chiều cao trần hành lang là 2,3 m, trong khi chỉ dẫn kỹ thuật yêu cầu tối thiểu 2,4 m.
+Wei Ming: The ducts are the problem. We could lower them in the central part and keep the full height at the doors, but the MEP team has to agree. | Vấn đề là các ống gió. Ta có thể hạ chúng ở phần giữa và giữ đủ chiều cao ở chỗ cửa, nhưng nhóm MEP phải đồng ý.
+Priya: If they refuse, we may need to reduce the beam depth. That would be a bigger change and the engineer would have to recalculate. | Nếu họ từ chối, ta có thể phải giảm chiều sâu dầm. Đó là thay đổi lớn hơn và kỹ sư sẽ phải tính lại.
+Wei Ming: Let us try the simpler option first. I will arrange a call with MEP this afternoon and send the section beforehand. | Hãy thử phương án đơn giản trước. Tôi sẽ sắp xếp một cuộc gọi với MEP chiều nay và gửi mặt cắt trước.
+
+Q: What is the current ceiling height?
+* 2.3 metres
+- 2.4 metres
+- 2.5 metres
+- 3.0 metres
+N: 2,3 m.
+
+Q: What is required by the specification?
+* At least 2.4 metres
+- At least 3 metres
+- At most 2 metres
+- No limit
+N: Tối thiểu 2,4 m.
+
+Q: What is the simpler option?
+* Lower the ducts in the central part
+- Remove the beam
+- Delete the corridor
+- Cancel the project
+N: Hạ ống gió ở phần giữa.
+
+Q: What will Wei Ming send before the call?
+* The section
+- A bill
+- A photo
+- A menu
+N: Mặt cắt.

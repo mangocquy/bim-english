@@ -1,0 +1,79 @@
+clear height | chiều cao thông thủy | The minimum clear height is two point four metres.
+ceiling height | chiều cao trần | What is the ceiling height in the corridor?
+floor-to-floor height | chiều cao tầng | The floor-to-floor height is three point six metres.
+sill height | chiều cao bệ cửa sổ | The sill height is nine hundred millimetres.
+clearance | khoảng hở | There is no clearance between the duct and the beam.
+gridline | trục (gridline) | The clash is near gridline C.
+overall dimension | kích thước tổng thể | The overall dimension of the block is sixty metres.
+setback | khoảng lùi công trình | The building has a five metre setback from the boundary.
+offset | độ lệch | The beam has a fifty millimetre offset from the column.
+tolerance | dung sai | The allowed tolerance is plus or minus five millimetres.
+thickness | độ dày | The wall thickness is two hundred millimetres.
+width | chiều rộng | What is the clear width of the corridor?
+span | nhịp (khoảng cách giữa hai gối đỡ) | The beam span is eight metres.
+slope | độ dốc | The ramp slope is one in twelve.
+area | diện tích | The gross floor area is on the area schedule.
+spacing | khoảng cách bố trí | The column spacing is eight metres.
+headroom | chiều cao thông thoáng đầu người | The headroom under the stair is too low.
+depth | chiều sâu hoặc chiều cao tiết diện | The beam depth is six hundred millimetres.
+length | chiều dài | The length of the room is eight metres.
+height | chiều cao | What is the floor to floor height?
+floor to floor height | chiều cao tầng | The floor to floor height is four metres.
+floor to ceiling height | chiều cao thông thủy từ sàn đến trần | The floor to ceiling height is two point seven metres.
+clear width | bề rộng thông thủy | The clear width of the door is nine hundred millimetres.
+diameter | đường kính | The pipe diameter is one hundred millimetres.
+radius | bán kính | The radius of the curve is five metres.
+perimeter | chu vi | The perimeter of the plot is two hundred metres.
+volume | thể tích | The concrete volume is fifty cubic metres.
+gross floor area | tổng diện tích sàn | The gross floor area is ten thousand square metres.
+net area | diện tích thông thủy | The net area of the office is eighty square metres.
+plot ratio | hệ số sử dụng đất | The plot ratio must not exceed four.
+site coverage | mật độ xây dựng | The site coverage is sixty percent.
+building height | chiều cao công trình | The building height limit is fifty metres.
+boundary | ranh giới lô đất | The wall sits on the boundary.
+centreline | tim, đường tim | Dimension from the centreline of the column.
+face of wall | mặt tường | Measure from the face of wall.
+datum | mặt chuẩn | All levels refer to the same datum.
+bearing | góc phương vị | The bearing of the road is thirty degrees.
+angle | góc | The angle of the roof is fifteen degrees.
+gradient | độ dốc | The gradient of the ramp is one in twelve.
+fall | độ dốc thoát nước | The fall of the floor is one in a hundred.
+minimum | tối thiểu | The minimum width of the corridor is one point two metres.
+maximum | tối đa | The maximum travel distance is thirty metres.
+approximately | xấp xỉ | The room is approximately twenty square metres.
+exactly | chính xác | The slab is exactly two hundred millimetres thick.
+millimetre | milimét | Give all dimensions in millimetres.
+metre | mét | The corridor is forty metres long.
+square metre | mét vuông | The flat is seventy square metres in total.
+cubic metre | mét khối | We need ten cubic metres of concrete.
+unit | đơn vị | Please check the unit of the dimension.
+metric | hệ mét | The project uses the metric system.
+imperial | hệ inch | The supplier sent the drawing in imperial units.
+round up | làm tròn lên | Please round up the area to the nearest metre.
+round down | làm tròn xuống | Round down the thickness to ten millimetres.
+ratio | tỷ lệ, tỷ số | The ratio of glass to wall is forty percent.
+percentage | phần trăm | What percentage of the floor is circulation?
+increase | tăng | We need to increase the corridor width.
+decrease | giảm | Please decrease the wall thickness by fifty millimetres.
+equal | bằng nhau | The two openings must be equal in size.
+approximate | gần đúng | This is an approximate figure only.
+level difference | chênh cao độ | The level difference between the two slabs is fifty millimetres.
+step in slab | bậc sàn | There is a step in slab at the toilet.
+finished floor level | cao độ sàn hoàn thiện | The finished floor level is plus three point six.
+structural floor level | cao độ sàn kết cấu | The structural floor level is lower than the finished floor level.
+top of slab | mặt trên sàn | Top of slab is at plus ten point eight.
+underside of beam | đáy dầm | The underside of beam is at two point eight metres.
+soffit | đáy sàn | The soffit of the slab is exposed.
+clear opening | khoảng mở thông thủy | The clear opening of the door is nine hundred millimetres.
+minimum clearance | khoảng hở tối thiểu | We need a minimum clearance of one hundred millimetres.
+vertical clearance | khoảng hở theo phương đứng | The vertical clearance below the duct is two point one metres.
+horizontal clearance | khoảng hở theo phương ngang | Keep a horizontal clearance around the pipe.
+tolerance limit | giới hạn dung sai | The tolerance limit is plus or minus five millimetres.
+offset distance | khoảng dịch | The offset distance from the gridline is three hundred millimetres.
+coordinate | tọa độ | Check the coordinate of the survey point.
+elevation level | cao độ | The elevation level of the roof is shown on the section.
+reduced level | cao độ quy đổi | The reduced level is measured from the datum.
+site datum | mốc cao độ công trình | The site datum is fixed by the surveyor.
+setting out | định vị công trình | Setting out starts from the main gridlines.
+total height | tổng chiều cao | The total height of the building is sixty metres.
+net floor area | diện tích sàn sử dụng | The net floor area excludes the walls and the shafts.

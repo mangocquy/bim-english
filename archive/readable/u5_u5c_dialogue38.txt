@@ -1,0 +1,26 @@
+# Ms Lim and Wei Ming agree a model handover format. Listen, then answer 3 questions.
+Ms Lim: Wei Ming, at handover the client wants an as-built model, not the design model. What should we deliver? | Wei Ming, khi bàn giao chủ đầu tư muốn mô hình hoàn công chứ không phải mô hình thiết kế. Ta nên giao gì?
+Wei Ming: We should update the model with the site changes, remove the temporary elements, and purge unused families. | Ta nên cập nhật mô hình theo thay đổi tại công trường, xóa các cấu kiện tạm và dọn các family không dùng.
+Ms Lim: Also include an asset data sheet, with equipment tags and warranty dates. | Cũng nên kèm bảng dữ liệu tài sản, có mã thiết bị và ngày bảo hành.
+Wei Ming: Agreed. I will write a handover checklist and share it with the contractor. | Đồng ý. Tôi sẽ viết danh sách kiểm tra bàn giao và chia sẻ với nhà thầu.
+
+Q: What does the client want at handover?
+* An as-built model
+- A design sketch
+- A new design
+- A render only
+N: Mô hình hoàn công.
+
+Q: What should be removed from the model?
+* Temporary elements
+- The walls
+- The floors
+- The doors
+N: Cấu kiện tạm.
+
+Q: What does the asset data sheet include?
+* Equipment tags and warranty dates
+- Lunch orders
+- Staff photos
+- Weather reports
+N: Mã thiết bị và ngày bảo hành.

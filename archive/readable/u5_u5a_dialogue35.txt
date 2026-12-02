@@ -1,0 +1,26 @@
+# Priya learns about the project template. Listen, then answer 3 questions.
+Priya: Hung, which template should I use for a new Revit project? | Hung, tôi nên dùng template nào cho dự án Revit mới?
+Hung: Always use the company template. It has the title block, the views and the families ready. | Luôn dùng template công ty. Nó có sẵn khung tên, view và family.
+Priya: Where can I find it? | Tôi tìm nó ở đâu?
+Hung: It is in the standards folder on the server. Do not change the original file, please. | Nó ở thư mục standards trên máy chủ. Đừng sửa file gốc nhé.
+
+Q: Which template should Priya use?
+* The company template
+- Any template
+- None
+- An old file from home
+N: Template công ty.
+
+Q: What is ready in the template?
+* Title block, views and families
+- Only the lunch menu
+- Nothing
+- A finished building
+N: Khung tên, view và family.
+
+Q: Where is the template?
+* In the standards folder on the server
+- On the desktop
+- In the email
+- In a book
+N: Thư mục standards trên máy chủ.

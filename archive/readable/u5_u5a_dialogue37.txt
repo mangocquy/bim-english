@@ -1,0 +1,26 @@
+# Priya marks up a PDF. Listen, then answer 3 questions.
+Priya: Mr Tan, I checked the PDF and found three mistakes. I marked them in red. | Mr Tan, tôi kiểm tra PDF và thấy ba lỗi. Tôi đã đánh dấu đỏ.
+Mr Tan: Thank you. What are the mistakes? | Cảm ơn. Các lỗi là gì?
+Priya: Two room names are wrong, and one door number is missing. | Hai tên phòng sai và thiếu một số cửa.
+Mr Tan: Please send the marked-up PDF to Hung so he can fix them today. | Hãy gửi PDF đã đánh dấu cho Hung để anh ấy sửa trong hôm nay.
+
+Q: How many mistakes did Priya find?
+* Three
+- Thirty
+- One
+- None
+N: Ba lỗi.
+
+Q: What colour did she use for the marks?
+* Red
+- Blue
+- Green
+- Black
+N: Màu đỏ.
+
+Q: Who will fix the mistakes?
+* Hung
+- The client
+- The cleaner
+- Nobody
+N: Hung sẽ sửa.

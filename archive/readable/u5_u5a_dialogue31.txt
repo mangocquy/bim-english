@@ -1,0 +1,26 @@
+# Priya finds a room on the plan. Listen, then answer 3 questions.
+Priya: Hung, I cannot find the meeting room on the Level 3 plan. | Hung, tôi không tìm thấy phòng họp trên mặt bằng Level 3.
+Hung: Look at the room number. It is room three zero five, next to the lift. | Nhìn số phòng. Là phòng ba không năm, cạnh thang máy.
+Priya: Oh, I see it now. It is the small room at the end of the corridor. | À, giờ tôi thấy rồi. Đó là phòng nhỏ ở cuối hành lang.
+Hung: Yes, that's right. The room name is Meeting Room Two. | Đúng rồi. Tên phòng là Meeting Room Two.
+
+Q: What is Priya looking for?
+* The meeting room
+- The toilet
+- The roof
+- The car park
+N: Phòng họp.
+
+Q: What is the room number?
+* 305
+- 350
+- 503
+- 35
+N: Phòng 305.
+
+Q: Where is the room?
+* Next to the lift
+- Next to the stairs on Level 1
+- In the basement
+- On the roof
+N: Cạnh thang máy.

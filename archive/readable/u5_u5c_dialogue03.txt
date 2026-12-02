@@ -1,0 +1,32 @@
+# Model audit: Priya asks Hung about naming views and sheets. Listen, then answer 4 questions.
+Priya: The names of the views are inconsistent. Some start with the level, some with the discipline, and some have your initials in them. | Tên view không thống nhất. Có view bắt đầu bằng tầng, có view bằng bộ môn, có view còn chứa tên viết tắt của bạn.
+Hung: I used my own names when I was testing. Which naming convention should I follow? | Tôi đặt tên riêng khi thử nghiệm. Tôi nên theo quy tắc đặt tên nào?
+Priya: Use the office standard: discipline, then level, then view type. For example, A, L03, floor plan. Please rename all views and delete the working views. | Dùng chuẩn văn phòng: bộ môn, rồi tầng, rồi loại view. Ví dụ A, L03, floor plan. Hãy đổi tên mọi view và xóa các view làm việc.
+
+Q: What is wrong with the view names?
+* They are inconsistent
+- They are too short
+- They are in Chinese
+- They are missing
+N: Tên không thống nhất.
+
+Q: Why did Hung use his own names?
+* He was testing
+- He forgot
+- The client asked
+- The software did it
+N: Anh ấy đặt khi thử nghiệm.
+
+Q: What is the order of the standard name?
+- Level, discipline, type
+* Discipline, level, type
+- Type, level, discipline
+- Date, name, level
+N: Bộ môn, tầng, loại view.
+
+Q: What should Hung delete?
+- The sheets
+* The working views
+- The levels
+- The grids
+N: Xóa các view làm việc.

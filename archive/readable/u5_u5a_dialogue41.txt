@@ -1,0 +1,26 @@
+# Hung asks Priya to repeat a name. Listen, then answer 3 questions.
+Hung: Sorry, Priya, could you spell the name of the supplier? | Xin lỗi Priya, bạn đánh vần tên nhà cung cấp được không?
+Priya: Sure. It is K, A, R, L, S, E, N. Karlsen. | Được. K, A, R, L, S, E, N. Karlsen.
+Hung: Thank you. And what is their phone number? | Cảm ơn. Số điện thoại của họ là gì?
+Priya: I will send it to you in a message, so you do not make a mistake. | Tôi sẽ gửi qua tin nhắn để bạn không bị nhầm.
+
+Q: What does Hung ask Priya to do?
+* Spell a name
+- Sing
+- Draw a plan
+- Print a file
+N: Đánh vần một cái tên.
+
+Q: What is the name of the supplier?
+* Karlsen
+- Carlson
+- Carson
+- Larsen
+N: Karlsen.
+
+Q: How will Priya send the phone number?
+* In a message
+- By post
+- She will not
+- On the whiteboard
+N: Qua tin nhắn.

@@ -1,0 +1,26 @@
+# Priya asks Hung where to save a file. Listen, then answer 3 questions.
+Priya: Hung, where should I save the final PDF of the floor plans? | Hung, tôi nên lưu file PDF cuối của mặt bằng ở đâu?
+Hung: Please save it in the folder called Issued, inside the project folder. | Hãy lưu vào thư mục tên Issued, nằm trong thư mục dự án.
+Priya: And how should I name the file? | Còn đặt tên file thế nào?
+Hung: Start with the project number, then the sheet number, then the revision. For example, P2045, A201, Rev B. | Bắt đầu bằng số dự án, rồi số tờ, rồi revision. Ví dụ P2045, A201, Rev B.
+
+Q: Where should Priya save the PDF?
+* In the Issued folder
+- On the desktop
+- In an email
+- In the Recycle Bin
+N: Lưu trong thư mục Issued.
+
+Q: What does the file name start with?
+* The project number
+- The date of lunch
+- The client's name
+- The page size
+N: Bắt đầu bằng số dự án.
+
+Q: What comes at the end of the file name?
+* The revision
+- The weather
+- The architect's name
+- The paper colour
+N: Cuối cùng là revision.

@@ -1,0 +1,26 @@
+# Hung loses the internet during a call. Listen, then answer 3 questions.
+Hung: Sorry, my internet is very slow. Can you hear me? | Xin lỗi, mạng của tôi rất chậm. Bạn nghe tôi không?
+Wei Ming: I can hear you, but your video is frozen. Please turn off your camera. | Tôi nghe được nhưng video của bạn bị đứng. Hãy tắt camera.
+Hung: Okay, I turned it off. Is it better now? | Vâng, tôi đã tắt. Bây giờ tốt hơn chưa?
+Wei Ming: Yes, much better. Let's continue. | Có, tốt hơn nhiều. Ta tiếp tục nhé.
+
+Q: What is the problem?
+* Hung's internet is slow
+- The room is cold
+- The screen is broken
+- The drawing is lost
+N: Mạng của Hung chậm.
+
+Q: What does Wei Ming ask Hung to do?
+* Turn off his camera
+- Leave the call
+- Call again tomorrow
+- Send an email
+N: Tắt camera.
+
+Q: How is the call after that?
+* Much better
+- Worse
+- The same
+- Finished
+N: Tốt hơn nhiều.

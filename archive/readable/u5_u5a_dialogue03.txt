@@ -1,0 +1,32 @@
+# Coordination meeting: Ms Lim and Wei Ming discuss fire doors in the corridor. Listen, then answer 4 questions.
+Ms Lim: Wei Ming, the fire consultant says the corridor doors on Level 2 must be sixty minute rated, not thirty. This changes the door schedule. | Wei Ming, tư vấn PCCC nói cửa hành lang Level 2 phải chịu lửa 60 phút chứ không phải 30. Việc này đổi bảng thống kê cửa.
+Wei Ming: Understood. How many doors are affected? And does the frame size change as well? | Tôi hiểu. Có bao nhiêu cửa bị ảnh hưởng? Và kích thước khung có đổi không?
+Ms Lim: Twelve doors. The frame stays the same, but the supplier needs the new rating by Wednesday. | Mười hai cửa. Khung giữ nguyên, nhưng nhà cung cấp cần giới hạn chịu lửa mới trước thứ Tư.
+
+Q: What rating is required now?
+- 30 minutes
+* 60 minutes
+- 90 minutes
+- 120 minutes
+N: Yêu cầu 60 phút.
+
+Q: How many doors change?
+- Two
+* Twelve
+- Twenty
+- Sixty
+N: Mười hai cửa.
+
+Q: Does the frame size change?
+- Yes, it gets bigger
+- Yes, it gets smaller
+* No, it stays the same
+- Nobody knows
+N: Khung giữ nguyên.
+
+Q: When does the supplier need the new rating?
+- Monday
+* Wednesday
+- Friday
+- Next month
+N: Trước thứ Tư.

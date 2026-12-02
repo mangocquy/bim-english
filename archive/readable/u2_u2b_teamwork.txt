@@ -1,0 +1,81 @@
+central model | mô hình trung tâm | Sync to the central model before you go home.
+workset | workset (vùng làm việc) | Put the stair on the architecture workset.
+sync | đồng bộ | Please sync before you close Revit.
+reload latest | tải bản mới nhất | Please reload latest before you edit.
+link | liên kết (link) | Reload the link when the structure changes.
+shared coordinates | tọa độ chung | The link is not using shared coordinates.
+worksharing | làm việc chung trên một mô hình | Worksharing is switched on for this project.
+local copy | bản sao cục bộ trên máy | Always work in your local copy.
+relinquish | trả lại quyền chỉnh sửa | Please relinquish all elements before you leave.
+borrow | mượn quyền chỉnh sửa đối tượng | You can borrow the element if nobody owns it.
+editing request | yêu cầu quyền chỉnh sửa | I sent you an editing request for the stair.
+ownership | quyền sở hữu đối tượng | Who has ownership of this wall?
+detach from central | tách khỏi mô hình trung tâm | Do not detach from central without asking.
+backup | bản sao lưu | The backup folder is growing too fast.
+naming convention | quy tắc đặt tên | Please follow the naming convention.
+workflow | quy trình làm việc | We need a clear workflow for the link updates.
+deadline | hạn chót | The deadline for the model is Friday.
+milestone | mốc tiến độ | The next milestone is the tender issue.
+synchronise | đồng bộ | Please synchronise before lunch.
+sync with central | đồng bộ với trung tâm | Please sync with central every hour.
+save to central | lưu lên trung tâm | Save to central before you leave.
+open workset | workset đang mở | Close any open workset you do not need.
+active workset | workset đang làm việc | Check your active workset before you draw.
+workset owner | người sở hữu workset | The workset owner is on leave.
+element owner | người sở hữu đối tượng | I do not know who is the element owner.
+permission | quyền hạn | Do you have permission to edit the structure?
+role | vai trò | What is your role on the project?
+model manager | người quản lý mô hình | The model manager sets up the worksets.
+BIM coordinator | điều phối viên BIM | The BIM coordinator runs the weekly meeting.
+discipline | bộ môn | Each discipline works in its own model.
+responsibility | trách nhiệm | The responsibility for the shaft belongs to MEP.
+handover | bàn giao | The handover is next month.
+issue | phát hành hoặc vấn đề | We will issue the drawings on Friday.
+approval | phê duyệt | We are waiting for the approval of the client.
+review | xem xét | Please review the markup and reply.
+comment | góp ý | The consultant added a comment on the plan.
+status | trạng thái | What is the status of the model?
+progress | tiến độ | Please report the progress every Monday.
+delay | chậm trễ | The delay is because of late information.
+priority | ưu tiên | The stair is the first priority.
+urgent | khẩn cấp | This request is urgent.
+task | nhiệm vụ | Who is responsible for this task?
+assign | giao việc | I will assign the task to Hung.
+follow up | theo dõi tiếp | I will follow up with the structural team.
+update | cập nhật | Please update the model by noon.
+upload | tải lên | Upload the file to the shared folder.
+download | tải xuống | Download the latest model from the server.
+shared folder | thư mục dùng chung | Put the PDF in the shared folder.
+file name | tên tệp | The file name must follow the standard.
+version | phiên bản | Which version of Revit are you using?
+upgrade | nâng cấp | We need to upgrade the model to the new version.
+standard | tiêu chuẩn | Please follow the office standard.
+guideline | hướng dẫn | The guideline explains how to name the views.
+checklist | danh sách kiểm tra | Use the checklist before you issue.
+template file | tệp mẫu | Open the template file for the new project.
+training | đào tạo | The team needs training on the new workflow.
+feedback | phản hồi | Thank you for the feedback.
+check in | nhận nhiệm vụ | Please check in before you start the work.
+check out | trả nhiệm vụ | Check out your element when you finish.
+element borrowing | mượn phần tử | Element borrowing helps to avoid conflicts.
+conflict | xung đột | There is a conflict between two edits.
+overwrite | ghi đè | Do not overwrite the latest version.
+file lock | khóa file | A file lock stops others from saving.
+model upload | tải mô hình lên | The model upload takes ten minutes.
+shared model | mô hình dùng chung | Everyone works on the shared model.
+working model | mô hình làm việc | Keep a working model for your own tests.
+workset visibility | hiển thị workset | Turn off the workset visibility to speed up the model.
+user name | tên người dùng | Check your user name in the options.
+license | giấy phép phần mềm | The license ends next month.
+update the link | cập nhật liên kết | Please update the link after the structure team saves.
+reload from | nạp lại từ | Reload from the new folder path.
+path | đường dẫn | The link path is wrong.
+relative path | đường dẫn tương đối | Use a relative path so the link does not break.
+absolute path | đường dẫn tuyệt đối | An absolute path only works on one computer.
+folder structure | cấu trúc thư mục | We follow the same folder structure in all projects.
+issue log | nhật ký vấn đề | I added the problem to the issue log.
+handover meeting | họp bàn giao | The handover meeting is on Monday.
+daily sync | đồng bộ hằng ngày | We agreed on a daily sync at noon.
+time zone | múi giờ | Singapore is in a different time zone from some countries.
+working hours | giờ làm việc | Our working hours overlap for six hours.
+leave request | đơn xin nghỉ | I sent a leave request for Friday.

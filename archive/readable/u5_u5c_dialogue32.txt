@@ -1,0 +1,26 @@
+# Hung and Mr Tan set clash detection tolerances. Listen, then answer 3 questions.
+Hung: Mr Tan, the clash test shows many clashes of only two or three millimetres. They are not real problems. | Mr Tan, kiểm tra va chạm cho nhiều va chạm chỉ hai hoặc ba milimét. Chúng không phải vấn đề thật.
+Mr Tan: Right. For hard clashes, set the tolerance to ten millimetres. For clearance checks, use fifty. | Đúng. Với va chạm cứng, đặt dung sai mười milimét. Với kiểm tra khoảng hở, dùng năm mươi.
+Hung: Should I write the tolerance in the report? | Tôi có ghi dung sai vào báo cáo không?
+Mr Tan: Always. Otherwise nobody knows how to compare this report with the next one. | Luôn luôn. Nếu không không ai biết cách so sánh báo cáo này với báo cáo sau.
+
+Q: What is the problem with the clash test?
+* Many tiny clashes are not real problems
+- No clashes are found
+- The model is lost
+- The report is too short
+N: Nhiều va chạm rất nhỏ không phải vấn đề thật.
+
+Q: What tolerance is used for hard clashes?
+* 10 millimetres
+- 50 millimetres
+- 1 metre
+- 0 millimetres
+N: Dung sai 10 mm.
+
+Q: Why write the tolerance in the report?
+* To compare reports later
+- To fill space
+- To confuse people
+- For the printer
+N: Để so sánh các báo cáo sau.

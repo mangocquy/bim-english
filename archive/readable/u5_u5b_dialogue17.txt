@@ -1,0 +1,26 @@
+# Ms Lim discusses a rendering request with Priya. Listen, then answer 3 questions.
+Ms Lim: Priya, the client wants two images of the lobby for a presentation on Friday. | Priya, khách hàng muốn hai ảnh phối cảnh sảnh cho buổi thuyết trình thứ Sáu.
+Priya: One in the day and one in the evening? I need the final materials first. | Một ảnh ban ngày và một ảnh buổi tối ạ? Em cần vật liệu chốt trước.
+Ms Lim: Use the marble floor and the timber wall. I will confirm the light colour tomorrow. | Dùng sàn đá cẩm thạch và tường gỗ. Ngày mai tôi sẽ xác nhận màu ánh sáng.
+Priya: Okay. I will send the first draft on Wednesday. | Vâng. Em sẽ gửi bản nháp đầu vào thứ Tư.
+
+Q: How many images does the client want?
+* Two
+- Ten
+- One
+- Twenty
+N: Khách muốn hai ảnh.
+
+Q: Which materials will be used?
+* Marble floor and timber wall
+- Carpet and glass
+- Tile and brick
+- Steel and concrete
+N: Sàn cẩm thạch và tường gỗ.
+
+Q: When will Priya send the first draft?
+* On Wednesday
+- On Friday
+- On Sunday
+- Today
+N: Bản nháp vào thứ Tư.

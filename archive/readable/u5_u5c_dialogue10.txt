@@ -1,0 +1,26 @@
+# Wei Ming checks the accessible toilet layout with Priya. Listen, then answer 3 questions.
+Wei Ming: Priya, the accessible toilet on Level 1 looks too small. What is the clear space? | Priya, nhà vệ sinh người khuyết tật ở Level 1 có vẻ quá nhỏ. Khoảng trống là bao nhiêu?
+Priya: It is one point three by one point eight metres. The code needs a one point five metre turning circle. | Là một mét ba nhân một mét tám. Quy chuẩn cần vòng quay một mét rưỡi.
+Wei Ming: So the door must swing outward and the basin must move to the side wall. | Vậy cửa phải mở ra ngoài và chậu rửa phải dời sang tường bên.
+Priya: I will redraw it and show you two options in the afternoon. | Em sẽ vẽ lại và cho anh xem hai phương án vào buổi chiều.
+
+Q: What is the problem with the toilet?
+* It is too small
+- It has no door
+- It is too cold
+- It has no light
+N: Nhà vệ sinh quá nhỏ.
+
+Q: What turning circle does the code need?
+- 1.0 metre
+- 1.3 metres
+* 1.5 metres
+- 2.0 metres
+N: Cần vòng quay 1,5 mét.
+
+Q: Which way should the door swing?
+* Outward
+- Inward
+- Upward
+- It should be sliding
+N: Cửa mở ra ngoài.

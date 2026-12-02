@@ -1,0 +1,26 @@
+# Ms Lim explains an additional service to the client. Listen, then answer 3 questions.
+Ms Lim: Mr Tan, the client now asks us to produce shop drawings. That was not in our original scope. | Mr Tan, chủ đầu tư giờ yêu cầu ta làm bản vẽ shop drawing. Việc đó không có trong phạm vi ban đầu.
+Mr Tan: Correct. We can do it as an additional service, but we need a separate agreement and a fee. | Đúng. Ta có thể làm như dịch vụ bổ sung nhưng cần thỏa thuận riêng và phí.
+Ms Lim: I will write to the client, explain the difference, and attach a short proposal. | Tôi sẽ viết cho chủ đầu tư, giải thích sự khác biệt và đính kèm đề xuất ngắn.
+Mr Tan: Good. Please copy me, and do not start any work before they approve. | Tốt. Hãy cc tôi và đừng bắt đầu việc nào trước khi họ duyệt.
+
+Q: What does the client ask for?
+* Shop drawings
+- A new building
+- Lunch
+- A holiday
+N: Bản vẽ shop drawing.
+
+Q: How can the work be done?
+* As an additional service with a fee
+- For free
+- Never
+- Only at night
+N: Dịch vụ bổ sung có phí.
+
+Q: When can the team start?
+* After the client approves
+- Immediately
+- Yesterday
+- Never
+N: Sau khi chủ đầu tư duyệt.

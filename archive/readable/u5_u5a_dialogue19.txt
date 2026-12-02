@@ -1,0 +1,26 @@
+# Mr Tan and Ms Lim prepare the tender drawings. Listen, then answer 3 questions.
+Mr Tan: Ms Lim, the tender drawings go out on the fifteenth. How many sheets do we have? | Ms Lim, bản vẽ đấu thầu phát hành ngày mười lăm. Ta có bao nhiêu tờ?
+Ms Lim: One hundred and forty sheets. About thirty are still marked as draft. | Một trăm bốn mươi tờ. Khoảng ba mươi tờ vẫn đang ghi là bản nháp.
+Mr Tan: Please change them to tender status and check that every sheet has a date and a revision. | Hãy chuyển chúng sang trạng thái đấu thầu và kiểm tra mỗi tờ có ngày và revision.
+Ms Lim: Will do. I will give you a final list on the fourteenth. | Sẽ làm. Tôi sẽ đưa anh danh sách cuối vào ngày mười bốn.
+
+Q: When do the tender drawings go out?
+* On the fifteenth
+- On the fifth
+- On the fiftieth
+- Next year
+N: Phát hành ngày mười lăm.
+
+Q: How many sheets are still drafts?
+* About 30
+- About 3
+- About 300
+- None
+N: Khoảng 30 tờ.
+
+Q: When will Ms Lim give the final list?
+* On the fourteenth
+- On the fifteenth
+- On the first
+- Tonight
+N: Ngày mười bốn.

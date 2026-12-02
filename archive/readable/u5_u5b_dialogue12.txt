@@ -1,0 +1,26 @@
+# Wei Ming and Hung discuss the finish schedule. Listen, then answer 3 questions.
+Wei Ming: Hung, the finish schedule says the corridor floor is ceramic tile, but the drawings show vinyl. | Hung, bảng hoàn thiện ghi sàn hành lang là gạch men, nhưng bản vẽ lại thể hiện vinyl.
+Hung: Let me check the material tag. I think the room still uses the old finish from version one. | Để tôi kiểm tra ký hiệu vật liệu. Tôi nghĩ phòng vẫn dùng hoàn thiện cũ của phiên bản một.
+Wei Ming: The client approved vinyl last week. Please update the room finish in the model. | Khách đã duyệt vinyl tuần trước. Hãy cập nhật hoàn thiện phòng trong mô hình.
+Hung: Done in ten minutes. I will also check the other corridors. | Xong trong mười phút. Tôi cũng sẽ kiểm tra các hành lang khác.
+
+Q: What does the finish schedule say about the corridor floor?
+* Ceramic tile
+- Vinyl
+- Carpet
+- Timber
+N: Bảng ghi gạch men.
+
+Q: What did the client approve?
+* Vinyl
+- Marble
+- Carpet
+- Concrete
+N: Khách đã duyệt vinyl.
+
+Q: What else will Hung check?
+* The other corridors
+- The roof
+- The car park
+- The lifts
+N: Kiểm tra các hành lang khác.

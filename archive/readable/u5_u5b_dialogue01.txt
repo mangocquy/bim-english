@@ -1,0 +1,30 @@
+# Voice message from Wei Ming (Singapore office) about the Block B apartment layout. Listen, then answer 4 questions.
+Wei Ming: Hi team, it's Wei Ming from the Singapore office. Quick one on the Block B apartment layout. The client has asked us to shift the partition between the living room and the bedroom by three hundred millimetres towards the balcony, and the entrance door should now swing outwards because of the fire engineer's comment. Please update the plans, the door schedule and the area schedule, and issue them as Revision C. I need it by Friday five p.m. Singapore time. By the way, don't touch the façade, it's still on hold. If you have any question on the door hardware, send me a message before you start. Thanks! | Chào cả nhóm, Wei Ming ở văn phòng Singapore. Có việc gấp về bố cục căn hộ Block B. Khách hàng yêu cầu dời vách ngăn giữa phòng khách và phòng ngủ 300 milimét về phía ban công, và cửa vào giờ phải mở ra ngoài theo ý kiến của kỹ sư PCCC. Vui lòng cập nhật mặt bằng, bảng thống kê cửa, bảng thống kê diện tích, và phát hành thành Revision C. Tôi cần trước 5 giờ chiều thứ Sáu giờ Singapore. Nhân tiện, đừng đụng vào mặt đứng, phần đó còn tạm dừng. Nếu có câu hỏi về phụ kiện cửa, nhắn cho tôi trước khi bắt đầu. Cảm ơn!
+
+Q: How far should the partition be moved, and in which direction?
+* 300 millimetres towards the balcony
+- 300 millimetres towards the corridor
+- 30 millimetres towards the balcony
+- 3,000 millimetres towards the bedroom
+N: Dời 300 mm về phía ban công.
+
+Q: Why does the entrance door need to change?
+- The client prefers another colour
+* The fire engineer made a comment
+- There is a structural issue
+- To save cost
+N: Theo ý kiến của kỹ sư PCCC (fire engineer).
+
+Q: Which revision should the documents be issued as?
+- Revision A
+- Revision B
+* Revision C
+- Revision D
+N: Phát hành thành Revision C.
+
+Q: What should the team NOT change?
+- The door schedule
+- The area schedule
+- The floor plans
+* The façade
+N: Không đụng vào façade (mặt đứng), còn tạm dừng.

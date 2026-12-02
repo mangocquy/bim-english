@@ -1,0 +1,26 @@
+# Wei Ming and Ms Lim discuss the model responsibility matrix. Listen, then answer 3 questions.
+Wei Ming: Ms Lim, there is confusion about who models the ceiling supports. Both MEP and architecture think it is the other team. | Ms Lim, đang có nhầm lẫn về việc ai dựng giá đỡ trần. Cả MEP và kiến trúc đều nghĩ là nhóm kia.
+Ms Lim: That is why we have a responsibility matrix. According to it, MEP models the hangers, and we model the ceiling. | Vì vậy ta có ma trận trách nhiệm. Theo đó MEP dựng ty treo còn ta dựng trần.
+Wei Ming: Then let's send the matrix to both teams again and ask them to confirm. | Vậy ta gửi lại ma trận cho cả hai nhóm và yêu cầu xác nhận.
+Ms Lim: Good. I will also add the missing items, so nothing falls between the teams. | Tốt. Tôi cũng sẽ thêm các mục còn thiếu để không việc nào bị bỏ sót giữa các nhóm.
+
+Q: What is the confusion about?
+* Who models the ceiling supports
+- Who pays for lunch
+- Who owns the office
+- Who drives
+N: Ai dựng giá đỡ trần.
+
+Q: According to the matrix, who models the hangers?
+* MEP
+- The architect
+- The client
+- The cleaner
+N: MEP dựng ty treo.
+
+Q: What will Ms Lim add?
+* The missing items
+- A new logo
+- A new floor
+- A holiday
+N: Các mục còn thiếu.

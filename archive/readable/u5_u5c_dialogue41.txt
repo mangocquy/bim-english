@@ -1,0 +1,26 @@
+# Wei Ming and Priya manage a design freeze. Listen, then answer 3 questions.
+Wei Ming: Priya, we need a design freeze on Friday so the drawings can be issued for tender. | Priya, ta cần chốt thiết kế vào thứ Sáu để phát hành bản vẽ đấu thầu.
+Priya: The client may still ask for changes. How do we deal with late requests? | Chủ đầu tư vẫn có thể yêu cầu đổi. Ta xử lý yêu cầu muộn thế nào?
+Wei Ming: After the freeze, every change needs written approval and an impact assessment. | Sau khi chốt, mọi thay đổi cần duyệt bằng văn bản và đánh giá tác động.
+Priya: I will send this rule to the client today, so they know the process. | Tôi sẽ gửi quy tắc này cho chủ đầu tư hôm nay để họ biết quy trình.
+
+Q: When is the design freeze?
+* Friday
+- Sunday
+- Next year
+- Yesterday
+N: Thứ Sáu.
+
+Q: What is needed for changes after the freeze?
+* Written approval and impact assessment
+- A phone call
+- Nothing
+- A drawing only
+N: Duyệt văn bản và đánh giá tác động.
+
+Q: Who will Priya inform?
+* The client
+- The neighbours
+- The bank
+- The press
+N: Chủ đầu tư.

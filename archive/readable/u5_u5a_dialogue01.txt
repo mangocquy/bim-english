@@ -1,0 +1,39 @@
+# Weekly coordination meeting between Mr Tan (BIM Manager, Singapore) and Ms Lim (architect). Listen, then answer 5 questions.
+Mr Tan: Morning, everyone. Let's go through the coordination items quickly. On the latest federated model, we're seeing around forty clashes between the ducts and the structural beams on Level 3, mostly in the corridor near gridline C to D. Can your team check if you can lower the corridor ceiling by one hundred millimetres? | Chào mọi người. Ta xem nhanh các mục phối hợp. Trên mô hình tổng hợp mới nhất có khoảng bốn mươi va chạm giữa ống gió và dầm kết cấu ở Level 3, chủ yếu ở hành lang gần trục C đến D. Nhóm bạn kiểm tra xem hạ trần hành lang xuống một trăm milimét được không?
+Ms Lim: I'm not so sure about that. The minimum clear height there is two point four metres, so we only have fifty millimetres to play with. Maybe we can ask MEP to reroute instead. | Tôi không chắc lắm. Chiều cao thông thủy tối thiểu ở đó là 2,4 mét nên ta chỉ có 50 milimét để xoay xở. Có lẽ nên nhờ MEP đổi tuyến thì hơn.
+Mr Tan: Okay, let's do this. MEP will reroute first. If that doesn't work, Vietnam team, please propose a ceiling option and send me a section by Thursday noon, Singapore time. And please sync to the central model before you go home today, because the model on the server is still the old version. | Được, ta làm thế này. MEP đổi tuyến trước. Nếu không được, nhóm Việt Nam hãy đề xuất phương án trần và gửi tôi một mặt cắt trước trưa thứ Năm giờ Singapore. Và hãy đồng bộ với mô hình trung tâm trước khi về hôm nay, vì mô hình trên máy chủ vẫn là bản cũ.
+
+Q: Where are most of the clashes?
+- Level 2, near gridlines A to B
+* Level 3, near gridlines C to D
+- The basement
+- The roof
+N: Mr Tan nói các va chạm nằm ở hành lang Level 3, gần trục C đến D.
+
+Q: What is the problem between the ducts and the beams?
+- The size is wrong
+- A family is missing
+* They clash
+- They are on the wrong level
+N: Ống gió và dầm đang va chạm (clash).
+
+Q: What is the minimum clear height in the corridor?
+- 2.0 metres
+* 2.4 metres
+- 2.5 metres
+- 3.0 metres
+N: Ms Lim: "two point four metres".
+
+Q: What should the Vietnam team send, and when?
+- A schedule on Friday
+* A section by Thursday noon, Singapore time
+- A floor plan on Monday
+- Nothing
+N: Mặt cắt, trước trưa thứ Năm giờ Singapore.
+
+Q: What should the team do before going home today?
+- Reload the link
+- Delete the old model
+* Sync to the central model
+- Create a new view
+N: Đồng bộ (sync) với mô hình trung tâm vì bản trên máy chủ còn cũ.

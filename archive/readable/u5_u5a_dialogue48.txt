@@ -1,0 +1,26 @@
+# Mr Tan explains the daily routine to a new colleague. Listen, then answer 3 questions.
+Mr Tan: Welcome to the team, Hung. Let me explain our daily routine. | Chào mừng Hung vào nhóm. Để tôi giải thích quy trình hằng ngày.
+Mr Tan: First, open the central model and check the messages from the team. | Đầu tiên, mở mô hình trung tâm và xem tin nhắn từ nhóm.
+Hung: What should I do before I go home? | Tôi cần làm gì trước khi về?
+Mr Tan: Sync to central, relinquish your elements, and close the file. | Đồng bộ lên trung tâm, trả lại các phần tử và đóng file.
+
+Q: What should Hung do first each day?
+* Open the central model and check messages
+- Print everything
+- Go to lunch
+- Delete the old files
+N: Mở mô hình trung tâm và xem tin nhắn.
+
+Q: What should he do before going home?
+* Sync, relinquish and close
+- Only turn off the light
+- Send a joke
+- Nothing
+N: Đồng bộ, trả phần tử, đóng file.
+
+Q: Who is Hung?
+* A new colleague
+- The client
+- The contractor
+- The driver
+N: Đồng nghiệp mới.

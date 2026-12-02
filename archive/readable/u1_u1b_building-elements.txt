@@ -1,0 +1,78 @@
+partition | vách ngăn | The partition moves three hundred millimetres towards the balcony.
+slab | sàn bê tông | The toilet slab is lower than the corridor.
+beam | dầm | The duct clashes with the beam.
+column | cột | Is this column structural?
+curtain wall | tường kính mặt dựng | The curtain wall detail is not final yet.
+shaft | hộp kỹ thuật | All the pipes run through the shaft.
+shear wall | vách cứng chịu lực ngang | The shear wall continues up to the roof.
+footing | móng | The footing is deeper than the lift pit.
+pile cap | đài móng cọc | The pile cap is under gridline B.
+parapet | tường chắn mái | The parapet is one metre high.
+staircase | cầu thang | The staircase must be fire rated.
+lift core | lõi thang máy | Please coordinate the openings in the lift core.
+cladding | lớp ốp mặt ngoài | The cladding supplier needs the final dimensions.
+raised floor | sàn nâng | The raised floor is three hundred millimetres high.
+false ceiling | trần giả | The false ceiling hides the ducts.
+louvre | cửa lá sách | Add a louvre to the plant room wall.
+opening | lỗ mở trên sàn hoặc tường | The opening in the slab is too small.
+lintel | lanh tô | A lintel is needed above the window.
+wall | tường | The wall stops below the ceiling.
+door | cửa đi | Which way does the door swing?
+window | cửa sổ | The window sill is nine hundred millimetres high.
+stair | cầu thang | The stair needs a second handrail.
+ramp | dốc, đường dốc | The ramp is for wheelchair access.
+railing | lan can | The railing is one point one metres high.
+handrail | tay vịn | Add a handrail on both sides of the stair.
+balcony | ban công | The balcony slab is lower than the floor.
+roof | mái | The roof falls to the west.
+skylight | cửa mái lấy sáng | The skylight is above the atrium.
+ceiling | trần | The ceiling is three metres high.
+floor finish | lớp hoàn thiện sàn | The floor finish is polished concrete.
+screed | lớp vữa cán nền | The screed is fifty millimetres thick.
+waterproofing | chống thấm | The waterproofing must go up the wall.
+insulation | cách nhiệt | Please add insulation to the roof.
+fire rating | giới hạn chịu lửa | What is the fire rating of this door?
+riser | ống đứng | The riser passes through every floor.
+void | khoảng trống thông tầng | The void above the lobby is double height.
+atrium | sảnh thông tầng | The atrium brings light to the offices.
+lobby | sảnh | The lobby has a high ceiling.
+corridor | hành lang | The corridor is two metres wide.
+lift lobby | sảnh thang máy | The lift lobby is next to the stair.
+plant room | phòng kỹ thuật | The plant room is on the roof.
+basement | tầng hầm | The basement is used for parking.
+podium | khối đế | The podium holds the shops and the car park.
+façade | mặt đứng công trình | The façade design is not final.
+canopy | mái che | The canopy covers the main entrance.
+expansion joint | khe giãn nở | Keep the expansion joint clear of the wall.
+slab edge | mép sàn | The slab edge is exposed on the balcony.
+kerb | bờ lề đường | The kerb is one hundred and fifty millimetres high.
+sill | bệ cửa sổ | The sill should slope outward.
+threshold | ngưỡng cửa | Keep the threshold flush with the floor.
+door frame | khung cửa | The door frame is aluminium.
+ironmongery | phụ kiện cửa | The ironmongery schedule is not complete.
+sanitary fitting | thiết bị vệ sinh | Each sanitary fitting needs a tag.
+fixture | thiết bị cố định | Every fixture must be on the schedule.
+structural wall | tường chịu lực | The structural wall cannot be removed.
+non-load-bearing wall | tường không chịu lực | This is a non-load-bearing wall, so we can move it.
+brick wall | tường gạch | The brick wall is two hundred millimetres thick.
+concrete wall | tường bê tông | The concrete wall carries the load from the roof.
+glass partition | vách kính | We use a glass partition between the offices.
+suspended ceiling | trần thả | The suspended ceiling hides the ducts.
+ceiling void | khoảng không trên trần | There is not enough space in the ceiling void.
+floor slab | sàn bê tông | The floor slab is three hundred millimetres thick.
+transfer slab | sàn chuyển | The transfer slab is on Level 4.
+retaining wall | tường chắn | The retaining wall holds the soil around the basement.
+ground beam | dầm móng | The ground beam connects the pile caps.
+cantilever | công xôn | The balcony is a cantilever of one point five metres.
+mezzanine | tầng lửng | The mezzanine is above the entrance lobby.
+service shaft | hộp kỹ thuật | The service shaft goes through all floors.
+duct shaft | hộp gen ống gió | The duct shaft is next to the lift core.
+riser shaft | hộp gen đứng | Pipes run inside the riser shaft.
+fire-rated wall | tường chống cháy | The shaft needs a fire-rated wall.
+acoustic panel | tấm tiêu âm | The acoustic panel reduces noise in the meeting room.
+skirting | len chân tường | The skirting is made of timber.
+cornice | phào trần | The cornice is shown in the section.
+louvre door | cửa chớp | The plant room has a louvre door for ventilation.
+sliding door | cửa trượt | A sliding door saves space in the corridor.
+double door | cửa hai cánh | The main entrance has a double door.
+fire door | cửa chống cháy | Every fire door must close by itself.

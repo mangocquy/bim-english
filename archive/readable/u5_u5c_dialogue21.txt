@@ -1,0 +1,26 @@
+# Ms Lim talks to Wei Ming about gridline changes. Listen, then answer 3 questions.
+Ms Lim: Wei Ming, the engineer moved gridline C by two hundred millimetres. Please update ours. | Wei Ming, kỹ sư đã dời trục C hai trăm milimét. Hãy cập nhật của ta.
+Wei Ming: If I move the grid, the walls attached to it will move too. Is that what you want? | Nếu tôi dời lưới, các tường gắn với nó cũng sẽ dời. Chị muốn vậy không?
+Ms Lim: Only the corridor wall should move. Unpin the grid and check the walls one by one. | Chỉ tường hành lang nên dời. Hãy bỏ ghim lưới và kiểm tra từng tường.
+Wei Ming: Understood. I will send you before-and-after screenshots. | Rõ. Tôi sẽ gửi chị ảnh chụp trước và sau.
+
+Q: Which gridline moved?
+* C
+- A
+- F
+- H
+N: Trục C.
+
+Q: How far did it move?
+* 200 mm
+- 20 mm
+- 2 metres
+- 20 metres
+N: Hai trăm milimét.
+
+Q: What will Wei Ming send?
+* Before-and-after screenshots
+- A contract
+- A bill
+- Flowers
+N: Ảnh chụp trước và sau.

@@ -1,0 +1,26 @@
+# Priya and Wei Ming deal with late information from a consultant. Listen, then answer 3 questions.
+Priya: Wei Ming, the structural consultant has not sent the column sizes yet. The deadline was yesterday. | Wei Ming, tư vấn kết cấu chưa gửi kích thước cột. Hạn là hôm qua.
+Wei Ming: Please send a reminder and copy their manager. Explain that we cannot finish the plans without it. | Hãy gửi nhắc và cc quản lý của họ. Giải thích ta không thể hoàn thành mặt bằng nếu thiếu.
+Priya: Meanwhile, can we use the sizes from the last version? | Trong lúc đó, ta dùng kích thước bản trước được không?
+Wei Ming: Yes, but mark them as 'to be confirmed' so nobody takes them as final. | Được, nhưng đánh dấu 'to be confirmed' để không ai coi là bản cuối.
+
+Q: What is late?
+* The column sizes
+- The coffee
+- The train
+- The invoice
+N: Kích thước cột.
+
+Q: Who should be copied in the reminder?
+* The consultant's manager
+- The client's driver
+- A friend
+- Nobody
+N: Quản lý của tư vấn.
+
+Q: How should the old sizes be marked?
+* To be confirmed
+- Final
+- Deleted
+- Approved
+N: Ghi 'to be confirmed'.

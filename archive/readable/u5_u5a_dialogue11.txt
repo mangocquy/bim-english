@@ -1,0 +1,26 @@
+# Ms Lim explains the sheet numbering rule to Hung. Listen, then answer 3 questions.
+Ms Lim: Hung, please check the sheet numbers. Architectural sheets must start with A, then the level, then two digits. | Hung, hãy kiểm tra số tờ. Tờ kiến trúc phải bắt đầu bằng A, rồi đến tầng, rồi hai chữ số.
+Hung: So the third plan on Level 4 should be A, four, zero, three? | Vậy mặt bằng thứ ba ở Level 4 nên là A, bốn, không, ba?
+Ms Lim: Correct. Some sheets in the set still use the old format, like A-fifty-one. | Đúng. Một số tờ trong bộ vẫn dùng định dạng cũ, như A-năm mươi mốt.
+Hung: I will rename them and update the drawing list. | Tôi sẽ đổi tên và cập nhật danh mục bản vẽ.
+
+Q: What letter do architectural sheets start with?
+- S
+* A
+- M
+- E
+N: Tờ kiến trúc bắt đầu bằng A.
+
+Q: What is the correct number for the third plan on Level 4?
+* A403
+- A430
+- A341
+- A4003
+N: A, 4, 0, 3.
+
+Q: What will Hung update after renaming?
+* The drawing list
+- The salary
+- The site photos
+- The contract
+N: Cập nhật danh mục bản vẽ.

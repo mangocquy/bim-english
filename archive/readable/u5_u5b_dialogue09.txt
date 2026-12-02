@@ -1,0 +1,26 @@
+# Hung and Wei Ming discuss the parking layout. Listen, then answer 3 questions.
+Hung: Wei Ming, the basement parking has only eighty-eight spaces. The brief says ninety. | Wei Ming, tầng hầm đậu xe chỉ có tám mươi tám chỗ. Yêu cầu là chín mươi.
+Wei Ming: We can gain two spaces if we move the ramp wall by half a metre. | Ta có thể thêm hai chỗ nếu dời tường dốc nửa mét.
+Hung: But the structure engineer must agree, because there is a column next to it. | Nhưng kỹ sư kết cấu phải đồng ý vì có một cột bên cạnh.
+Wei Ming: Right. Please draw the option and I will send it to him today. | Đúng. Hãy vẽ phương án đó và tôi sẽ gửi cho anh ấy hôm nay.
+
+Q: How many parking spaces are there now?
+- 80
+* 88
+- 90
+- 98
+N: Hiện có tám mươi tám chỗ.
+
+Q: What can give two more spaces?
+* Moving the ramp wall by half a metre
+- Removing a column
+- Making the building taller
+- Closing the lift
+N: Dời tường dốc nửa mét.
+
+Q: Who must agree to the change?
+* The structure engineer
+- The landscape designer
+- The cleaner
+- The neighbour
+N: Cần kỹ sư kết cấu đồng ý.

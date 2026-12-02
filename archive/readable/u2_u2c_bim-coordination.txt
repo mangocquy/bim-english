@@ -1,0 +1,77 @@
+clash detection | kiểm tra va chạm | We run clash detection every Monday.
+federated model | mô hình tổng hợp | The federated model shows forty clashes on Level 3.
+model health check | kiểm tra tình trạng mô hình | Run the model health check again.
+warning | cảnh báo | Please fix every warning in this view.
+purge unused | xóa đối tượng không dùng | Purge unused families to reduce the file size.
+level of detail | mức độ chi tiết | What level of detail do you need for this issue?
+clash | va chạm giữa các đối tượng | The biggest clash is between the duct and the beam.
+hard clash | va chạm cứng (hai đối tượng chiếm cùng chỗ) | A hard clash means two objects occupy the same space.
+soft clash | va chạm mềm (thiếu khoảng hở) | A soft clash means there is not enough clearance.
+coordination meeting | họp phối hợp | The coordination meeting starts at ten.
+BIM execution plan | kế hoạch thực hiện BIM | The BIM execution plan defines who models what.
+IFC | định dạng trao đổi IFC | Please export the model to IFC.
+viewpoint | góc nhìn đã lưu | I saved a viewpoint for each clash.
+model audit | đợt kiểm tra mô hình | The model audit starts on Monday.
+origin | gốc tọa độ | The survey point is far from the project origin.
+tender | đấu thầu | We will issue the model for tender.
+as-built model | mô hình hoàn công | The as-built model must match the site.
+resolve | giải quyết | We resolved thirty clashes last week.
+clash report | báo cáo va chạm | The clash report has two hundred items.
+clash group | nhóm va chạm | Put all the duct clashes in one clash group.
+tolerance zone | vùng dung sai | Set a tolerance zone for the soft clash.
+model merge | gộp mô hình | The model merge takes ten minutes.
+coordination model | mô hình phối hợp | Open the coordination model and check the shaft.
+issue tracker | công cụ theo dõi vấn đề | Log the clash in the issue tracker.
+BCF | định dạng BCF | Send the issues as a BCF file.
+Navisworks | phần mềm Navisworks | Navisworks is used for the clash check.
+MEP coordination | phối hợp cơ điện | The MEP coordination drawing is due on Monday.
+services | hệ thống kỹ thuật | The services run above the corridor ceiling.
+duct | ống gió | The duct is too big for the ceiling void.
+pipe | ống nước | The pipe crosses the beam.
+cable tray | máng cáp | The cable tray is under the slab.
+sprinkler | đầu phun nước | The sprinkler must be in the centre of the tile.
+fire damper | van chặn lửa | Add a fire damper at the wall.
+sleeve | ống lồng xuyên tường | Show a sleeve where the pipe passes through the wall.
+penetration | lỗ xuyên | Each penetration needs a fire seal.
+access panel | cửa thăm trần | Put an access panel below the valve.
+valve | van | The valve needs space for the handle.
+equipment | thiết bị | The equipment is too heavy for this slab.
+maintenance space | không gian bảo trì | Keep the maintenance space in front of the unit.
+structural opening | lỗ mở kết cấu | The structural opening is not on the plan.
+transfer beam | dầm chuyển | A transfer beam supports the column above.
+drop beam | dầm sâu | The drop beam lowers the ceiling.
+slab drop | giật cấp sàn | The slab drop is for the bathroom.
+column grid | lưới cột | The column grid is eight by eight metres.
+load | tải trọng | The slab cannot take this load.
+deflection | độ võng | The deflection of the beam is too large.
+reinforcement | cốt thép | The reinforcement is too dense at the joint.
+formwork | ván khuôn | The formwork is ready for the slab.
+pour | đổ bê tông | The pour is planned for Saturday.
+lap | nối chồng | The lap length is fifty times the bar diameter.
+cover | lớp bê tông bảo vệ | The cover to the bar is thirty millimetres.
+site instruction | chỉ thị tại công trường | A site instruction changed the door type.
+variation | phát sinh thay đổi | The variation will add two weeks.
+request for information | yêu cầu cung cấp thông tin | Send a request for information to the architect.
+submittal | hồ sơ trình duyệt | The submittal for the tiles is rejected.
+mock-up | mẫu thử thực tế | We built a mock-up of the façade.
+inspection | nghiệm thu, kiểm tra | The inspection is on Wednesday.
+defect | khiếm khuyết | There is a defect in the ceiling.
+clash tolerance | dung sai va chạm | Set the clash tolerance to ten millimetres.
+clash status | trạng thái va chạm | The clash status is active until it is fixed.
+approved clash | va chạm được chấp nhận | This is an approved clash, so we keep it.
+false clash | va chạm giả | The report has many false clashes.
+duplicate clash | va chạm trùng lặp | Please remove the duplicate clash from the list.
+clearance clash | va chạm khoảng hở | A clearance clash is a conflict with the safety space.
+responsible party | bên chịu trách nhiệm | Each clash needs a responsible party.
+assigned to | giao cho | The clash is assigned to the MEP team.
+due date | hạn xử lý | The due date for this issue is Friday.
+closed issue | vấn đề đã đóng | A closed issue is not shown in the next report.
+open issue | vấn đề còn mở | There are fifteen open issues in the log.
+model version | phiên bản mô hình | Always write the model version in the report.
+file naming | cách đặt tên file | File naming follows the project standard.
+data drop | đợt nộp dữ liệu | The next data drop is on the fifteenth.
+information requirement | yêu cầu thông tin | The information requirement is in the execution plan.
+level of information need | mức độ thông tin cần có | The level of information need depends on the stage.
+LOD 300 | LOD 300 | The structural model must be at LOD 300 by tender.
+LOD 400 | LOD 400 | LOD 400 means it is ready for fabrication.
+common data environment | môi trường dữ liệu chung | The common data environment stores all approved files.

@@ -1,0 +1,26 @@
+# Priya reports a defect found at the site. Listen, then answer 3 questions.
+Priya: Mr Tan, during the inspection I found that a column is two hundred millimetres out of position on Level 5. | Mr Tan, khi kiểm tra tôi thấy một cột lệch hai trăm milimét ở Level 5.
+Mr Tan: That is outside the tolerance. Please take photos and measurements, and write a non-conformance report. | Vậy là vượt dung sai. Hãy chụp ảnh, đo đạc và viết biên bản không phù hợp.
+Priya: Should I tell the contractor now? | Tôi có nên báo nhà thầu ngay không?
+Mr Tan: Yes, by email with the report attached. We need their proposal for correction within three days. | Có, bằng email kèm báo cáo. Ta cần đề xuất sửa chữa của họ trong ba ngày.
+
+Q: What did Priya find?
+* A column out of position
+- A broken window
+- A missing lift
+- A wet floor
+N: Một cột lệch vị trí.
+
+Q: How far out is the column?
+* 200 millimetres
+- 20 millimetres
+- 2 metres
+- 2 millimetres
+N: Lệch 200 mm.
+
+Q: What must the contractor provide?
+* A proposal for correction in three days
+- A cake
+- A new column in one hour
+- Nothing
+N: Đề xuất sửa chữa trong ba ngày.

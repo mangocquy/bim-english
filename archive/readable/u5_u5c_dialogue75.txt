@@ -1,0 +1,33 @@
+# Coordination call: Hung and Wei Ming discuss changing the lift size after the client's request. Listen, then answer 4 questions.
+Hung: Wei Ming, the client wants a larger lift that can carry a hospital bed. The lift pit and the shaft walls would both have to change. | Wei Ming, chủ đầu tư muốn thang máy lớn hơn để chở được giường bệnh. Hố pit và vách giếng thang đều phải đổi.
+Wei Ming: That would affect the structure around the core, so we cannot agree before the engineer checks the load. Please ask for his opinion first. | Việc đó sẽ ảnh hưởng kết cấu quanh lõi, nên ta không thể đồng ý trước khi kỹ sư kiểm tra tải. Hãy hỏi ý kiến anh ấy trước.
+Hung: He is travelling until Thursday, so the answer will take at least three days. Is it acceptable to tell the client that we will reply next week? | Anh ấy đi công tác đến thứ Năm nên câu trả lời mất ít nhất ba ngày. Ta nói với chủ đầu tư là sẽ phản hồi tuần sau có được không?
+Wei Ming: Yes, and we should mention that a larger lift may increase the cost, because the supplier will need to adjust the price as well. | Được, và ta nên nói rằng thang lớn hơn có thể làm tăng chi phí, vì nhà cung cấp cũng sẽ phải điều chỉnh giá.
+
+Q: Why does the client want a larger lift?
+* To carry a hospital bed
+- To look nicer
+- To save money
+- To reduce noise
+N: Để chở giường bệnh.
+
+Q: Who must check the load first?
+* The engineer
+- The driver
+- The client
+- The supplier
+N: Kỹ sư.
+
+Q: When will the engineer be back?
+* Thursday
+- Monday
+- Sunday
+- Next year
+N: Thứ Năm.
+
+Q: What should be mentioned to the client about the cost?
+* It may increase
+- It will disappear
+- It is free
+- It is fixed
+N: Chi phí có thể tăng.

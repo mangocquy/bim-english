@@ -1,0 +1,26 @@
+# Hung and Priya check corridor services and ceiling height. Listen, then answer 3 questions.
+Hung: Priya, in the corridor on Level 6, the pipes and the cable tray take most of the ceiling space. | Priya, ở hành lang Level 6, ống và máng cáp chiếm gần hết không gian trần.
+Priya: The ceiling must be at two point four metres. Right now we only get two point two. | Trần phải ở cao độ hai mét bốn. Hiện giờ chỉ được hai mét hai.
+Hung: We could combine the pipes and put them on one support. | Ta có thể gom các ống và đặt trên một giá đỡ.
+Priya: Good idea. Let's ask the MEP team to try it and send us a new section. | Ý hay. Nhờ nhóm MEP thử và gửi mặt cắt mới.
+
+Q: What takes the ceiling space?
+* Pipes and a cable tray
+- Furniture
+- Windows
+- Stairs
+N: Ống và máng cáp.
+
+Q: What ceiling height is needed?
+* 2.4 metres
+- 2.2 metres
+- 3 metres
+- 1.8 metres
+N: Cần 2,4 m.
+
+Q: What is the idea?
+* Combine the pipes on one support
+- Remove the ceiling
+- Make the corridor wider
+- Cancel the pipes
+N: Gom ống trên một giá đỡ.

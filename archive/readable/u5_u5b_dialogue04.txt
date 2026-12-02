@@ -1,0 +1,30 @@
+# Voice message from Wei Ming about room sizes. Listen, then answer 4 questions.
+Wei Ming: Hello team, Wei Ming. The client wants the master bedroom in Block A to be bigger. Please increase the width from three point six to four metres, and reduce the balcony depth to one point two. Check that the area schedule still adds up, and update the door swing for the bathroom. Send me the plan before Thursday. | Chào nhóm, Wei Ming đây. Chủ đầu tư muốn phòng ngủ chính ở Block A rộng hơn. Hãy tăng bề rộng từ 3,6 lên 4 mét và giảm chiều sâu ban công xuống 1,2. Kiểm tra bảng diện tích còn khớp không và cập nhật chiều mở cửa phòng tắm. Gửi tôi mặt bằng trước thứ Năm.
+
+Q: Which room gets bigger?
+- The kitchen
+* The master bedroom
+- The living room
+- The lobby
+N: Phòng ngủ chính.
+
+Q: What is the new width?
+- 3.6 metres
+* 4 metres
+- 1.2 metres
+- 5 metres
+N: Rộng 4 mét.
+
+Q: What should the balcony depth become?
+* 1.2 metres
+- 2 metres
+- 4 metres
+- No change
+N: Ban công sâu 1,2 m.
+
+Q: When does Wei Ming need the plan?
+* Before Thursday
+- Next month
+- Today
+- Monday
+N: Trước thứ Năm.

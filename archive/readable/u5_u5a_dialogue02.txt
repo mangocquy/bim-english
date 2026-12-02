@@ -1,0 +1,32 @@
+# Coordination meeting: Mr Tan and Hung discuss a slab opening for a drainage pipe. Listen, then answer 4 questions.
+Mr Tan: Hung, the plumbing team needs a one hundred and fifty millimetre opening in the slab at Level 5, next to the lift core. Can you confirm it does not hit the beam? | Hung, nhóm cấp thoát nước cần một lỗ 150 mm trên sàn Level 5, cạnh lõi thang máy. Bạn xác nhận nó không chạm dầm chứ?
+Hung: I checked the model this morning. The beam is fifty millimetres away from the opening, so it is tight but possible. I will ask the structural engineer to approve it. | Sáng nay tôi đã kiểm tra mô hình. Dầm cách lỗ 50 mm nên khá sát nhưng làm được. Tôi sẽ nhờ kỹ sư kết cấu duyệt.
+Mr Tan: Good. Please send the request today and copy me. We need the answer before the pour on Saturday. | Tốt. Hãy gửi yêu cầu hôm nay và cc tôi. Ta cần câu trả lời trước khi đổ bê tông thứ Bảy.
+
+Q: How big is the opening?
+- 100 millimetres
+* 150 millimetres
+- 200 millimetres
+- 500 millimetres
+N: Lỗ rộng 150 mm.
+
+Q: Where is the opening?
+* Level 5, next to the lift core
+- Level 3, near the stair
+- The basement
+- The roof
+N: Level 5, cạnh lõi thang máy.
+
+Q: How far is the beam from the opening?
+- 5 millimetres
+* 50 millimetres
+- 500 millimetres
+- 1 metre
+N: Dầm cách 50 mm.
+
+Q: What is the deadline for the answer?
+* Before the pour on Saturday
+- Next month
+- Tomorrow morning
+- After handover
+N: Cần trả lời trước khi đổ bê tông thứ Bảy.

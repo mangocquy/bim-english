@@ -1,0 +1,26 @@
+# Wei Ming checks the car park ramp slope. Listen, then answer 3 questions.
+Wei Ming: Hung, what is the slope of the car park ramp? It looks very steep. | Hung, độ dốc của dốc xe là bao nhiêu? Trông rất dốc.
+Hung: It is one in six, which is sixteen point seven percent. | Là một trên sáu, tức mười sáu phẩy bảy phần trăm.
+Wei Ming: The maximum is one in eight for a straight ramp. We need a longer ramp or a lower floor level. | Tối đa là một trên tám cho dốc thẳng. Ta cần dốc dài hơn hoặc cao độ sàn thấp hơn.
+Hung: I will test a longer ramp and check if it fits inside the building line. | Tôi sẽ thử dốc dài hơn và xem có nằm trong chỉ giới xây dựng không.
+
+Q: What is the ramp slope now?
+* One in six
+- One in eight
+- One in twenty
+- Flat
+N: Một trên sáu.
+
+Q: What is the maximum for a straight ramp?
+* One in eight
+- One in six
+- One in two
+- One in fifty
+N: Tối đa một trên tám.
+
+Q: What will Hung test?
+* A longer ramp
+- A taller building
+- No ramp
+- A new site
+N: Dốc dài hơn.

@@ -1,0 +1,26 @@
+# Wei Ming and Ms Lim discuss dimension standards. Listen, then answer 3 questions.
+Wei Ming: Ms Lim, some dimensions on the plan are in feet. Our standard is millimetres. | Ms Lim, một số kích thước trên mặt bằng ở đơn vị feet. Tiêu chuẩn của ta là milimét.
+Ms Lim: That is probably from the old template. Please change the project units and the dimension style. | Có lẽ do template cũ. Hãy đổi đơn vị dự án và kiểu kích thước.
+Wei Ming: Should I use one decimal place? | Tôi dùng một chữ số thập phân nhé?
+Ms Lim: No decimals. Use whole millimetres, and keep the text size at two point five. | Không thập phân. Dùng milimét nguyên và giữ cỡ chữ hai phẩy năm.
+
+Q: What unit is the company standard?
+* Millimetres
+- Feet
+- Inches
+- Yards
+N: Tiêu chuẩn là milimét.
+
+Q: Where did the wrong units probably come from?
+* The old template
+- The printer
+- The client
+- The weather
+N: Có lẽ từ template cũ.
+
+Q: What text size should be used?
+* 2.5
+- 25
+- 0.25
+- 250
+N: Cỡ chữ 2,5.

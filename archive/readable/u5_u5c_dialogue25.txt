@@ -1,0 +1,26 @@
+# Wei Ming negotiates a deadline extension with Mr Tan. Listen, then answer 3 questions.
+Wei Ming: Mr Tan, the client added two floors last week. We need two more weeks to update the model and the drawings. | Mr Tan, tuần trước chủ đầu tư thêm hai tầng. Chúng tôi cần thêm hai tuần để cập nhật mô hình và bản vẽ.
+Mr Tan: I understand, but the tender date is fixed. Could you finish the main drawings first and send the rest later? | Tôi hiểu nhưng ngày đấu thầu cố định. Bạn xong các bản vẽ chính trước và gửi phần còn lại sau được không?
+Wei Ming: That is possible if we get approval to work overtime on the weekend. | Được nếu chúng tôi được duyệt làm thêm cuối tuần.
+Mr Tan: I will ask for approval today. Please send me the list of drawings in order of priority. | Hôm nay tôi sẽ xin duyệt. Hãy gửi tôi danh sách bản vẽ theo thứ tự ưu tiên.
+
+Q: Why does Wei Ming need more time?
+* Two floors were added
+- The computer broke
+- The office closed
+- Nobody is working
+N: Chủ đầu tư thêm hai tầng.
+
+Q: What does Mr Tan suggest?
+* Finish the main drawings first
+- Cancel the project
+- Hire a new team
+- Wait for a year
+N: Xong bản vẽ chính trước.
+
+Q: What does Wei Ming need for weekend work?
+* Approval for overtime
+- A new template
+- A bigger screen
+- A holiday
+N: Duyệt làm thêm.

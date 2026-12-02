@@ -1,0 +1,26 @@
+# Hung asks Wei Ming to move a meeting because of the time difference. Listen, then answer 3 questions.
+Hung: Wei Ming, our meeting is at four o'clock Vietnam time. That is five in Singapore, right? | Wei Ming, cuộc họp lúc bốn giờ giờ Việt Nam. Vậy là năm giờ ở Singapore, đúng không?
+Wei Ming: No, Singapore is one hour ahead of Vietnam. So four in Vietnam is five in Singapore. You are correct. | Không, Singapore nhanh hơn Việt Nam một giờ. Nên bốn giờ ở Việt Nam là năm giờ ở Singapore. Bạn đúng.
+Hung: Can we move it one hour earlier? Some of our team must leave at five. | Ta dời sớm một giờ được không? Một số người của chúng tôi phải về lúc năm giờ.
+Wei Ming: Sure. Let's meet at three Vietnam time. I will update the invitation. | Được. Họp lúc ba giờ giờ Việt Nam. Tôi sẽ cập nhật lời mời.
+
+Q: What time is the meeting at first?
+* 4 pm Vietnam time
+- 3 pm Vietnam time
+- 5 pm Vietnam time
+- 9 am Vietnam time
+N: Ban đầu là bốn giờ chiều giờ Việt Nam.
+
+Q: Why does Hung want to move it?
+* Some people must leave at five
+- The room is booked
+- It is a holiday
+- The computer is broken
+N: Một số người phải về lúc năm giờ.
+
+Q: What is the new time in Vietnam?
+- 2 pm
+* 3 pm
+- 4 pm
+- 6 pm
+N: Họp lúc ba giờ giờ Việt Nam.

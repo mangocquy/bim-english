@@ -1,0 +1,26 @@
+# Hung and Ms Lim discuss a quality gate for the federated model. Listen, then answer 3 questions.
+Ms Lim: Hung, before we merge the models into the federated model, we need a quality gate. What should we check? | Hung, trước khi gộp các mô hình vào mô hình tổng hợp, ta cần một cổng kiểm soát chất lượng. Ta nên kiểm tra gì?
+Hung: First, the coordinates and the levels must match. Second, no model should have more than two hundred warnings. | Trước hết, tọa độ và cao độ phải khớp. Thứ hai, không mô hình nào được quá hai trăm cảnh báo.
+Ms Lim: Add file size and naming too. Anything that fails goes back to the author with a short report. | Thêm cả dung lượng file và cách đặt tên. Cái nào không đạt sẽ trả lại tác giả kèm báo cáo ngắn.
+Hung: I will make a one-page checklist and test it on the next data drop. | Tôi sẽ làm danh sách kiểm tra một trang và thử ở đợt nộp dữ liệu tới.
+
+Q: What is the quality gate for?
+* Before merging models
+- After the handover
+- For the lunch
+- For the car park
+N: Trước khi gộp mô hình.
+
+Q: What is the maximum warning count?
+* 200
+- 20
+- 2,000
+- 2
+N: Tối đa 200.
+
+Q: What happens to a model that fails?
+* It goes back to the author with a report
+- It is deleted
+- It is approved
+- It is printed
+N: Trả lại tác giả kèm báo cáo.

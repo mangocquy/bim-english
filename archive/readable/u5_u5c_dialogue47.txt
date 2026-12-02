@@ -1,0 +1,26 @@
+# Priya and Hung discuss data security with the client's files. Listen, then answer 3 questions.
+Priya: Hung, the client asked how we protect their model data. What can we say? | Hung, chủ đầu tư hỏi ta bảo vệ dữ liệu mô hình thế nào. Ta nói gì?
+Hung: Only the project team has access, every user has a login, and we keep a backup every night. | Chỉ nhóm dự án được truy cập, mỗi người có tài khoản và ta sao lưu mỗi đêm.
+Priya: What about sending files to the consultants? | Còn gửi file cho các tư vấn thì sao?
+Hung: We use the shared platform, not email, and we remove their access when the project ends. | Ta dùng nền tảng chung chứ không dùng email, và thu hồi quyền truy cập khi dự án kết thúc.
+
+Q: What did the client ask about?
+* Data protection
+- Lunch
+- Parking
+- Holidays
+N: Bảo vệ dữ liệu.
+
+Q: How often is the backup made?
+* Every night
+- Every year
+- Never
+- Once
+N: Mỗi đêm.
+
+Q: When is access removed?
+* When the project ends
+- Never
+- Every Monday
+- Before it starts
+N: Khi dự án kết thúc.

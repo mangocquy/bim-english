@@ -1,0 +1,26 @@
+# Wei Ming and Ms Lim review the BIM scope of a new bid. Listen, then answer 3 questions.
+Wei Ming: Ms Lim, for the new bid, the client asks for 4D simulation. Do we have the skills? | Ms Lim, với hồ sơ thầu mới, chủ đầu tư yêu cầu mô phỏng 4D. Ta có đủ kỹ năng không?
+Ms Lim: We have done a small one, but not for a whole tower. We should be honest about it. | Ta đã làm một bài nhỏ nhưng chưa cho cả tòa tháp. Ta nên trung thực về điều đó.
+Wei Ming: We could partner with a specialist and include the cost in our proposal. | Ta có thể hợp tác với đơn vị chuyên môn và đưa chi phí vào đề xuất.
+Ms Lim: Good. Let's list the extra tasks and the hours needed before we price it. | Tốt. Hãy liệt kê các việc thêm và số giờ cần trước khi báo giá.
+
+Q: What extra service does the new bid ask for?
+* 4D simulation
+- A garden
+- A lift
+- A road
+N: Mô phỏng 4D.
+
+Q: What is the honest answer about experience?
+* A small one done, not a whole tower
+- Many towers done
+- Never heard of it
+- Done everything
+N: Làm bài nhỏ, chưa cả tòa tháp.
+
+Q: What do they do before pricing?
+* List extra tasks and hours
+- Wait a year
+- Cancel
+- Hire ten people
+N: Liệt kê việc thêm và số giờ.

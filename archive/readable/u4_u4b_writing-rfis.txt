@@ -1,0 +1,77 @@
+Please confirm which slab drop is correct. | Vui lòng xác nhận độ hạ sàn nào là đúng.
+The architectural plan shows a different level from the structural plan. | Mặt bằng kiến trúc cho cao độ khác với mặt bằng kết cấu.
+We need your answer to issue the next revision. | Chúng tôi cần câu trả lời của bạn để phát hành lần chỉnh sửa tiếp theo.
+Please reply by Wednesday. | Vui lòng trả lời trước thứ Tư.
+Please refer to the structural sheet for the exact location. | Vui lòng xem bản vẽ kết cấu để biết vị trí chính xác.
+There is a conflict between the two drawings. | Có mâu thuẫn giữa hai bản vẽ.
+We would like to clarify the following item. | Chúng tôi muốn làm rõ hạng mục sau.
+The drawings do not show the fire rating of this wall. | Bản vẽ không thể hiện thời gian chịu lửa của tường này.
+Please advise the preferred solution. | Vui lòng cho biết giải pháp ưu tiên.
+Please confirm the level of the top of slab. | Vui lòng xác nhận cao độ mặt trên sàn.
+This information is required before we can proceed. | Cần có thông tin này trước khi chúng tôi tiếp tục.
+The two documents are inconsistent. | Hai tài liệu này không thống nhất.
+Please see the attached sketch. | Vui lòng xem hình phác đính kèm.
+Which drawing takes precedence? | Bản vẽ nào được ưu tiên?
+We assume the beam is two hundred millimetres wide. | Chúng tôi giả định dầm rộng hai trăm milimét.
+Please confirm if our assumption is correct. | Vui lòng xác nhận giả định của chúng tôi có đúng không.
+The work cannot start until we receive your reply. | Công việc không thể bắt đầu cho đến khi chúng tôi nhận được phản hồi của bạn.
+This RFI is urgent. | RFI này khẩn cấp.
+We have a query regarding the stair detail. | Chúng tôi có một thắc mắc về chi tiết cầu thang.
+Please clarify the width of the corridor. | Vui lòng làm rõ bề rộng hành lang.
+The drawing does not show the level of the roof. | Bản vẽ không thể hiện cao độ mái.
+The dimension is missing on the drawing. | Bản vẽ thiếu kích thước.
+There is a discrepancy between the plan and the section. | Có sự sai lệch giữa mặt bằng và mặt cắt.
+The architectural and structural levels are different. | Cao độ kiến trúc và kết cấu khác nhau.
+Please confirm which drawing is correct. | Vui lòng xác nhận bản vẽ nào đúng.
+Please advise how to proceed. | Vui lòng hướng dẫn cách tiếp tục.
+We need your decision on the door type. | Chúng tôi cần quyết định của bạn về loại cửa.
+Please provide the missing information. | Vui lòng cung cấp thông tin còn thiếu.
+Could you provide a detail for this junction? | Bạn cung cấp chi tiết cho vị trí nối này được không?
+Please issue a revised drawing. | Vui lòng phát hành bản vẽ đã chỉnh sửa.
+This item is not clear in the specification. | Hạng mục này chưa rõ trong bản đặc tả.
+The specification calls for a different material. | Bản đặc tả yêu cầu vật liệu khác.
+Which finish should we use for the floor? | Ta nên dùng lớp hoàn thiện nào cho sàn?
+Is the fire rating two hours or one hour? | Giới hạn chịu lửa là hai giờ hay một giờ?
+Does this wall need to be fire rated? | Bức tường này có cần chịu lửa không?
+Is the opening for the duct approved? | Lỗ mở cho ống gió đã được duyệt chưa?
+Where should we place the access panel? | Ta nên đặt cửa thăm ở đâu?
+Who is responsible for this opening? | Ai chịu trách nhiệm lỗ mở này?
+What is the required ceiling height here? | Chiều cao trần yêu cầu ở đây là bao nhiêu?
+Can the slab thickness be reduced? | Có thể giảm chiều dày sàn không?
+Can we change the position of the column? | Chúng tôi có thể đổi vị trí cột không?
+Please check if this change affects the structure. | Vui lòng kiểm tra thay đổi này có ảnh hưởng kết cấu không.
+We assume that the existing wall will remain. | Chúng tôi giả định tường hiện hữu sẽ được giữ lại.
+Please confirm our assumption. | Vui lòng xác nhận giả định của chúng tôi.
+In the absence of a reply, we will proceed as shown. | Nếu không có phản hồi, chúng tôi sẽ làm như thể hiện.
+Please reply by Wednesday to avoid delay. | Vui lòng phản hồi trước thứ Tư để tránh chậm trễ.
+This RFI affects the critical path. | RFI này ảnh hưởng đến đường găng.
+This is a request for information on the ceiling level. | Đây là yêu cầu cung cấp thông tin về cao độ trần.
+The reference is drawing A-201, revision B. | Tham chiếu là bản vẽ A-201, bản B.
+See the attached markup for details. | Xem bản đánh dấu đính kèm để biết chi tiết.
+I have highlighted the area in red. | Tôi đã tô đỏ khu vực đó.
+Please see the cloud on the drawing. | Vui lòng xem vùng đám mây trên bản vẽ.
+The RFI number is zero twelve. | Số RFI là không mười hai.
+This question was raised in the last meeting. | Câu hỏi này đã được nêu ở cuộc họp trước.
+The answer is shown in the revised plan. | Câu trả lời nằm trong mặt bằng đã chỉnh sửa.
+Your response has been noted. | Phản hồi của bạn đã được ghi nhận.
+The query is now closed. | Thắc mắc này đã được đóng.
+We need a formal reply for the record. | Chúng tôi cần phản hồi chính thức để lưu hồ sơ.
+Thank you for the clarification. | Cảm ơn bạn đã làm rõ.
+Could you clarify the wall thickness? | Bạn làm rõ chiều dày tường được không?
+Please confirm the door size. | Vui lòng xác nhận kích thước cửa.
+The detail is not clear on the drawing. | Chi tiết chưa rõ trên bản vẽ.
+There is a conflict between the architectural and structural drawings. | Có mâu thuẫn giữa bản vẽ kiến trúc và kết cấu.
+The two drawings show different dimensions. | Hai bản vẽ thể hiện kích thước khác nhau.
+The dimension is missing on the plan. | Mặt bằng thiếu kích thước.
+Please provide the missing dimension. | Vui lòng bổ sung kích thước còn thiếu.
+Please confirm the ceiling height in the lobby. | Vui lòng xác nhận chiều cao trần sảnh.
+Which drawing should we follow? | Chúng tôi nên làm theo bản vẽ nào?
+We need your reply before we order the material. | Chúng tôi cần phản hồi của bạn trước khi đặt vật liệu.
+This RFI affects the schedule. | RFI này ảnh hưởng đến tiến độ.
+Please reply within three working days. | Vui lòng trả lời trong ba ngày làm việc.
+The reply is overdue. | Phản hồi đã quá hạn.
+This is a reminder for RFI number twelve. | Đây là nhắc lại cho RFI số mười hai.
+The RFI has been answered. | RFI đã được trả lời.
+The answer is shown in the revised drawing. | Câu trả lời nằm trong bản vẽ sửa đổi.
+The RFI was raised by the contractor. | RFI do nhà thầu nêu ra.
+Please close this RFI. | Vui lòng đóng RFI này.

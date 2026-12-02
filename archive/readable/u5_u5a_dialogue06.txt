@@ -1,0 +1,32 @@
+# Coordination meeting: Ms Lim and Wei Ming discuss the beam size and the ceiling height of a meeting room. Listen, then answer 4 questions.
+Ms Lim: Wei Ming, the meeting room on Level 4 has a beam that is six hundred millimetres deep. With the ducts, the ceiling would only be two point two metres high. | Wei Ming, phòng họp Level 4 có dầm sâu 600 mm. Cùng với ống gió thì trần chỉ cao 2,2 m.
+Wei Ming: That is too low. Can the beam be reduced to five hundred? Or can we shift the duct next to the beam? | Thấp quá. Dầm có giảm xuống 500 được không? Hoặc ta dời ống gió cạnh dầm?
+Ms Lim: The engineer says five hundred is possible but the slab must be thicker. I prefer to shift the duct. Please try it in the model and send me a section. | Kỹ sư nói 500 được nhưng sàn phải dày hơn. Tôi thích dời ống gió hơn. Hãy thử trong mô hình và gửi tôi mặt cắt.
+
+Q: How deep is the beam?
+- 500 millimetres
+* 600 millimetres
+- 2.2 metres
+- 50 millimetres
+N: Dầm sâu 600 mm.
+
+Q: What would the ceiling height be?
+- 2.0 metres
+* 2.2 metres
+- 2.4 metres
+- 3.0 metres
+N: Trần chỉ cao 2,2 m.
+
+Q: What is the problem with reducing the beam?
+- It costs nothing
+* The slab must be thicker
+- The duct gets bigger
+- It is not allowed
+N: Sàn phải dày hơn.
+
+Q: What does Ms Lim prefer?
+* To shift the duct
+- To remove the beam
+- To lower the floor
+- To cancel the room
+N: Cô muốn dời ống gió.

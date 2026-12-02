@@ -1,0 +1,26 @@
+# Mr Tan and Ms Lim discuss sustainability data in the model. Listen, then answer 3 questions.
+Mr Tan: Ms Lim, the client wants a green building certificate. Can the model give us the data? | Ms Lim, chủ đầu tư muốn chứng nhận công trình xanh. Mô hình có cung cấp dữ liệu được không?
+Ms Lim: Yes. We can extract glazing areas, material quantities and the roof area for the energy analysis. | Được. Ta có thể xuất diện tích kính, khối lượng vật liệu và diện tích mái cho phân tích năng lượng.
+Mr Tan: Please also add the recycled content of key materials as a parameter. | Hãy thêm cả hàm lượng tái chế của vật liệu chính thành một thông số.
+Ms Lim: I will ask the suppliers for the data and fill the schedule next week. | Tôi sẽ hỏi nhà cung cấp lấy dữ liệu và điền vào bảng thống kê tuần sau.
+
+Q: What certificate does the client want?
+* A green building certificate
+- A new logo
+- A car park
+- A cheaper site
+N: Chứng nhận công trình xanh.
+
+Q: What can be extracted for the energy analysis?
+* Glazing areas, quantities and roof area
+- Staff names
+- Lunch menus
+- Music
+N: Diện tích kính, khối lượng, mái.
+
+Q: Who will provide the recycled content data?
+* The suppliers
+- The neighbours
+- The bank
+- The cleaners
+N: Nhà cung cấp.

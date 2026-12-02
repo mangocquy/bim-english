@@ -1,0 +1,33 @@
+# Phone call: Hung and Priya discuss whether to accept a change that is outside the agreed scope. Listen, then answer 4 questions.
+Hung: Priya, the client's representative asked us to add interior details for the ground floor, but our contract only covers the structure and the main architecture. | Priya, đại diện khách hàng yêu cầu ta thêm chi tiết nội thất tầng trệt, nhưng hợp đồng của ta chỉ gồm kết cấu và kiến trúc chính.
+Priya: If we do it without a written instruction, they may later say it was part of the original scope. We should ask for a formal variation first. | Nếu ta làm mà không có chỉ thị bằng văn bản, sau này họ có thể nói đó là một phần của phạm vi ban đầu. Ta nên xin phát sinh chính thức trước.
+Hung: That makes sense. Could you help me draft a polite email that explains the extra work, the time required and the additional fee? | Có lý. Em giúp tôi soạn email lịch sự giải thích phần việc thêm, thời gian cần và phí bổ sung được không?
+Priya: Of course. We should say that we are happy to proceed once the variation is approved, and that the programme may change if the approval is late. | Được ạ. Ta nên nói rằng ta sẵn sàng làm khi phát sinh được duyệt, và tiến độ có thể thay đổi nếu việc duyệt bị chậm.
+
+Q: What does the contract cover?
+- Only interiors
+* Structure and main architecture
+- Landscape only
+- Nothing
+N: Kết cấu và kiến trúc chính.
+
+Q: What is the risk of working without written instruction?
+- Nothing
+* They may say it was in the original scope
+- The model will be lost
+- The printer will break
+N: Họ có thể nói nằm trong phạm vi ban đầu.
+
+Q: What should the email include?
+- A joke
+* The extra work, time and fee
+- A photo of lunch
+- The holiday plan
+N: Việc thêm, thời gian và phí.
+
+Q: What might change if the approval is late?
+- The weather
+* The programme
+- The company name
+- The language
+N: Tiến độ có thể thay đổi.

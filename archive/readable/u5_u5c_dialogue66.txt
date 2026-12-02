@@ -1,0 +1,33 @@
+# Project call: Wei Ming and Mr Tan discuss a dispute about the cost of a design change. Listen, then answer 4 questions.
+Wei Ming: Mr Tan, the contractor claims that the change to the stair added twenty percent to their cost, but I think they included work that was already in the original drawing. | Mr Tan, nhà thầu đòi rằng thay đổi cầu thang làm tăng 20% chi phí của họ, nhưng tôi nghĩ họ đã tính cả phần việc vốn có trong bản vẽ gốc.
+Mr Tan: We need to be careful. Please compare the two revisions and list exactly which elements are new, so that we can respond with facts and not opinions. | Ta cần thận trọng. Hãy so sánh hai revision và liệt kê chính xác các cấu kiện nào là mới, để ta trả lời bằng sự thật chứ không phải ý kiến.
+Wei Ming: I can do that by tomorrow. Should I also ask the contractor to send the breakdown of their price, so that we can check it line by line? | Tôi làm được trước ngày mai. Tôi có nên yêu cầu nhà thầu gửi bảng chi tiết giá để ta kiểm tra từng dòng không?
+Mr Tan: Yes, but let me write that email, because the wording must be neutral. We do not want to accept or reject the claim before we have seen the figures. | Có, nhưng để tôi viết email đó, vì cách diễn đạt phải trung lập. Ta không muốn chấp nhận hay bác yêu cầu trước khi xem số liệu.
+
+Q: How much extra does the contractor claim?
+- Two percent
+* Twenty percent
+- Fifty percent
+- Two hundred percent
+N: Đòi tăng 20%.
+
+Q: What does Wei Ming suspect?
+* The contractor included work already in the drawing
+- The stair is missing
+- The model is lost
+- The price is too low
+N: Nhà thầu tính cả phần việc vốn có.
+
+Q: What will Wei Ming prepare?
+* A list of new elements
+- A new contract
+- A holiday plan
+- A menu
+N: Danh sách cấu kiện mới.
+
+Q: Why will Mr Tan write the email himself?
+* The wording must be neutral
+- He likes writing
+- Wei Ming is away
+- It is faster
+N: Cách diễn đạt phải trung lập.

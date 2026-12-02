@@ -1,0 +1,26 @@
+# Wei Ming asks Hung about the drawing scale. Listen, then answer 3 questions.
+Wei Ming: Hung, what scale is this plan? It looks too small. | Hung, bản này tỷ lệ bao nhiêu? Trông nhỏ quá.
+Hung: It is one to one hundred. For the detail, I use one to twenty. | Là một trên một trăm. Với chi tiết tôi dùng một trên hai mươi.
+Wei Ming: Can you show the scale on the sheet? | Bạn thể hiện tỷ lệ trên tờ được không?
+Hung: Yes. I will add a scale bar under each view. | Được. Tôi sẽ thêm thanh tỷ lệ dưới mỗi view.
+
+Q: What is the scale of the plan?
+* 1 to 100
+- 1 to 20
+- 1 to 1
+- 1 to 1000
+N: Tỷ lệ 1:100.
+
+Q: Which scale is used for the detail?
+* 1 to 20
+- 1 to 100
+- 1 to 500
+- 1 to 5
+N: Chi tiết dùng 1:20.
+
+Q: What will Hung add?
+* A scale bar
+- A new roof
+- A colour
+- A page number
+N: Thanh tỷ lệ.

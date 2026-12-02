@@ -1,0 +1,26 @@
+# Priya and Mr Tan manage revisions. Listen, then answer 3 questions.
+Priya: Mr Tan, the client wants changes to the lobby, but we already issued Revision C. | Mr Tan, chủ đầu tư muốn đổi sảnh nhưng ta đã phát hành Revision C.
+Mr Tan: Then the next issue will be Revision D. Please list all changes in the revision table. | Vậy lần phát hành tới là Revision D. Hãy liệt kê mọi thay đổi trong bảng revision.
+Priya: Should I keep the old clouds from Revision C? | Tôi có giữ mây cũ của Revision C không?
+Mr Tan: No. Remove them, and only show the clouds for Revision D. | Không. Xóa chúng và chỉ hiện mây của Revision D.
+
+Q: Which revision was already issued?
+* Revision C
+- Revision D
+- Revision A
+- Revision Z
+N: Revision C.
+
+Q: What will the next issue be?
+* Revision D
+- Revision B
+- Revision C again
+- Revision A
+N: Revision D.
+
+Q: What should happen to the old clouds?
+* They should be removed
+- They should stay
+- They should be bigger
+- They should be coloured
+N: Xóa chúng.

@@ -1,0 +1,26 @@
+# Mr Tan and Priya talk about issuing PDFs to the contractor. Listen, then answer 3 questions.
+Mr Tan: Priya, how are the PDFs for the contractor going? | Priya, các file PDF gửi nhà thầu thế nào rồi?
+Priya: I have exported all the sheets, but the file is eighty megabytes. The email will not accept it. | Em đã xuất tất cả tờ, nhưng file nặng tám mươi megabyte. Email sẽ không nhận.
+Mr Tan: Then upload it to the shared folder and send them the link. Please also write the revision date in the email. | Vậy hãy tải lên thư mục chung và gửi họ đường dẫn. Cũng ghi ngày revision vào email.
+Priya: Understood. I will do it now. | Em hiểu rồi. Em làm ngay.
+
+Q: What is the problem with the PDF file?
+* It is too big for email
+- It is empty
+- It is in Chinese
+- It has no pages
+N: File nặng 80 MB.
+
+Q: How should Priya send it?
+- By post
+* With a link to the shared folder
+- By fax
+- She should not send it
+N: Tải lên thư mục chung và gửi link.
+
+Q: What should be written in the email?
+* The revision date
+- The weather
+- A joke
+- The price of lunch
+N: Ghi ngày revision.

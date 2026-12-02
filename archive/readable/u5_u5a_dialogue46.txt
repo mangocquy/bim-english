@@ -1,0 +1,26 @@
+# Hung asks about the lunch break and working time. Listen, then answer 3 questions.
+Hung: Priya, what time is the lunch break in the Singapore office? | Priya, giờ nghỉ trưa ở văn phòng Singapore là mấy giờ?
+Priya: We usually eat from twelve to one. Why? | Chúng tôi thường ăn từ mười hai đến một giờ. Sao vậy?
+Hung: I want to arrange a call. It is eleven to twelve in Vietnam. | Tôi muốn sắp xếp một cuộc gọi. Ở Việt Nam là từ mười một đến mười hai giờ.
+Priya: Then please call after one, our time. That is noon in Vietnam. | Vậy hãy gọi sau một giờ giờ chúng tôi. Tức là mười hai giờ ở Việt Nam.
+
+Q: When is lunch in Singapore?
+* Twelve to one
+- Nine to ten
+- Five to six
+- Three to four
+N: Mười hai đến một giờ.
+
+Q: What does Hung want to arrange?
+* A call
+- A party
+- A holiday
+- A new office
+N: Một cuộc gọi.
+
+Q: When should Hung call?
+* After one o'clock Singapore time
+- At six in the morning
+- At midnight
+- Before nine
+N: Sau một giờ giờ Singapore.

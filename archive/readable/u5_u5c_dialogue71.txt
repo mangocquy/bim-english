@@ -1,0 +1,33 @@
+# Phone call: Hung and Mr Tan discuss how to answer an angry email from the contractor. Listen, then answer 4 questions.
+Hung: Mr Tan, the contractor wrote that our drawings are always late and that this is causing losses on site. They want a meeting with the client tomorrow. | Mr Tan, nhà thầu viết rằng bản vẽ của ta luôn trễ và điều này gây thiệt hại ở công trường. Họ muốn họp với chủ đầu tư vào ngày mai.
+Mr Tan: We should respond calmly. Please collect the dates of every issue and the dates of the contractor's requests, so that we can see where the delay really started. | Ta nên phản hồi bình tĩnh. Hãy thu thập ngày của mọi lần phát hành và ngày các yêu cầu của nhà thầu, để thấy sự chậm trễ thực sự bắt đầu từ đâu.
+Hung: I have already noticed that two requests were sent without the information we needed, so we waited for several days before we could answer. | Tôi đã thấy hai yêu cầu được gửi mà thiếu thông tin ta cần, nên ta phải chờ vài ngày mới trả lời được.
+Mr Tan: Good. We will not blame anyone. We will present the facts politely and propose a better process, so that this situation does not happen again. | Tốt. Ta sẽ không đổ lỗi cho ai. Ta sẽ trình bày sự thật một cách lịch sự và đề xuất quy trình tốt hơn để tình huống này không lặp lại.
+
+Q: What does the contractor complain about?
+* Late drawings
+- Bad food
+- Noise
+- The weather
+N: Bản vẽ trễ.
+
+Q: What does Mr Tan ask Hung to collect?
+* The dates of issues and requests
+- The salaries
+- The photographs
+- The invoices
+N: Ngày phát hành và ngày yêu cầu.
+
+Q: Why did the team wait for several days?
+* Requests lacked information
+- The office was closed
+- The computer was broken
+- Nobody cared
+N: Yêu cầu thiếu thông tin.
+
+Q: What approach does Mr Tan choose?
+* Present facts and propose a better process
+- Blame the contractor
+- Ignore the email
+- Cancel the project
+N: Trình bày sự thật và đề xuất quy trình tốt hơn.

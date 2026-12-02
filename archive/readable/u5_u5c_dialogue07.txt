@@ -1,0 +1,26 @@
+# Ms Lim and Wei Ming discuss a change to the ceiling height. Listen, then answer 3 questions.
+Ms Lim: Wei Ming, the client wants the ceiling in the lobby raised from three metres to three point six. | Wei Ming, khách hàng muốn nâng trần sảnh từ ba mét lên ba mét sáu.
+Wei Ming: That is a big change. The air-conditioning ducts are at three point two metres. They will need to move up too. | Đó là thay đổi lớn. Ống điều hòa đang ở cao độ ba mét hai. Chúng cũng cần nâng lên.
+Ms Lim: I know. Can you check if there is enough space above the beams? | Tôi biết. Anh kiểm tra xem có đủ chỗ phía trên dầm không?
+Wei Ming: I will check the section and reply tomorrow morning. | Tôi sẽ kiểm tra mặt cắt và trả lời vào sáng mai.
+
+Q: What does the client want to change?
+- The floor finish
+* The lobby ceiling height
+- The door colour
+- The roof shape
+N: Khách muốn nâng chiều cao trần sảnh.
+
+Q: What is the new ceiling height?
+- 3.0 metres
+- 3.2 metres
+* 3.6 metres
+- 4.0 metres
+N: Từ 3 m lên 3,6 m.
+
+Q: When will Wei Ming reply?
+* Tomorrow morning
+- Tonight
+- Next week
+- In one hour
+N: Anh ấy trả lời sáng mai.

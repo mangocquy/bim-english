@@ -1,0 +1,33 @@
+# Planning meeting: Mr Tan and Hung update the BIM execution plan after the client changed the software. Listen, then answer 4 questions.
+Mr Tan: Hung, the client now wants all models to be delivered in IFC four, instead of IFC two by three. This changes our export settings and the checking procedure. | Hung, chủ đầu tư giờ muốn mọi mô hình được giao theo IFC 4, thay vì IFC 2x3. Việc này đổi thiết lập xuất file và quy trình kiểm tra của ta.
+Hung: Our current template is set up for the old format, so we need to test it first. Otherwise, some parameters may be lost when the file is exported. | Template hiện tại được thiết lập cho định dạng cũ, nên ta cần thử trước. Nếu không, một số thông số có thể mất khi xuất file.
+Mr Tan: Please do a test export this week and send the result to Singapore for review. We will update the plan only after they confirm that the data is correct. | Hãy thử xuất file trong tuần này và gửi kết quả cho Singapore xem. Ta chỉ cập nhật kế hoạch sau khi họ xác nhận dữ liệu đúng.
+Hung: Noted. I will also ask if they have a checking tool that we can use, so that we find the errors before the official delivery. | Đã ghi nhận. Tôi cũng sẽ hỏi họ có công cụ kiểm tra nào ta dùng được không, để tìm lỗi trước đợt giao chính thức.
+
+Q: What format does the client want now?
+- IFC 2x3
+* IFC 4
+- PDF only
+- Excel
+N: IFC 4.
+
+Q: What might be lost during export?
+* Some parameters
+- The colour of the room
+- The logo
+- Nothing
+N: Một số thông số.
+
+Q: When will the plan be updated?
+* After Singapore confirms the data
+- Before the test
+- Never
+- Immediately
+N: Sau khi Singapore xác nhận.
+
+Q: What will Hung ask Singapore for?
+* A checking tool
+- A salary
+- A holiday
+- A new computer
+N: Công cụ kiểm tra.

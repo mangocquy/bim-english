@@ -1,0 +1,26 @@
+# Hung books a meeting room. Listen, then answer 3 questions.
+Hung: Hello, I would like to book the meeting room for Thursday afternoon, please. | Xin chào, tôi muốn đặt phòng họp chiều thứ Năm.
+Ms Lim: What time, and how many people? | Mấy giờ và bao nhiêu người?
+Hung: From two to three o'clock. There will be six people. | Từ hai đến ba giờ. Sẽ có sáu người.
+Ms Lim: Room B is free then. It has a screen, so you can show the model. | Phòng B trống lúc đó. Phòng có màn hình nên bạn có thể trình chiếu mô hình.
+
+Q: Which day does Hung want to book?
+* Thursday
+- Monday
+- Sunday
+- Friday
+N: Thứ Năm.
+
+Q: How many people will come?
+* Six
+- Three
+- Sixteen
+- Twelve
+N: Sáu người.
+
+Q: Which room is free?
+* Room B
+- Room A
+- Room D
+- The lobby
+N: Phòng B.

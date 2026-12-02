@@ -1,0 +1,26 @@
+# Priya finds an element in the wrong workset. Listen, then answer 3 questions.
+Priya: Wei Ming, I found the stair in the furniture workset. It should be in the core workset. | Wei Ming, tôi thấy cầu thang nằm trong workset nội thất. Nó phải ở workset lõi.
+Wei Ming: That is why it disappears when we switch off the furniture. Who owns it? | Đó là lý do nó biến mất khi ta tắt nội thất. Ai đang sở hữu nó?
+Priya: It is owned by Hung, and he is offline. I will send an editing request. | Hung đang sở hữu và anh ấy đang offline. Tôi sẽ gửi yêu cầu chỉnh sửa.
+Wei Ming: Good. When you get permission, move it and sync with a comment. | Tốt. Khi được cho phép, hãy chuyển nó và đồng bộ kèm ghi chú.
+
+Q: Where is the stair now?
+* In the furniture workset
+- In the core workset
+- In the roof workset
+- Nowhere
+N: Workset nội thất.
+
+Q: Why can't Priya move it at once?
+* Hung owns it and is offline
+- The stair is broken
+- It is locked by the client
+- It is too heavy
+N: Hung sở hữu và đang offline.
+
+Q: What will Priya send?
+* An editing request
+- A bill
+- A photo
+- A contract
+N: Yêu cầu chỉnh sửa.

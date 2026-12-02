@@ -1,0 +1,33 @@
+# Team meeting: Mr Tan and Priya talk about the supplier who cannot deliver the windows on time. Listen, then answer 4 questions.
+Mr Tan: Priya, the window supplier says delivery will be three weeks late because of a problem at their factory. The contractor has asked whether the design can be changed. | Priya, nhà cung cấp cửa sổ nói giao hàng sẽ chậm ba tuần vì sự cố ở nhà máy của họ. Nhà thầu hỏi liệu có thể thay đổi thiết kế không.
+Priya: We could use a standard size instead of the special one, although the architect might not like the change in the proportions of the facade. | Ta có thể dùng kích thước tiêu chuẩn thay cho loại đặc biệt, dù kiến trúc sư có thể không thích thay đổi tỷ lệ của mặt đứng.
+Mr Tan: Please prepare an elevation with the standard windows and send it to the architect. If they approve, we will issue a revision tomorrow. | Hãy chuẩn bị mặt đứng với cửa sổ tiêu chuẩn và gửi kiến trúc sư. Nếu họ duyệt, ngày mai ta sẽ phát hành revision.
+Priya: I will also ask the contractor to confirm in writing that the new size can be delivered within two weeks, so that we are not misled again. | Em cũng sẽ yêu cầu nhà thầu xác nhận bằng văn bản rằng kích thước mới giao được trong hai tuần, để ta không bị sai lệch thông tin nữa.
+
+Q: How late will the windows be?
+- Three days
+* Three weeks
+- Three months
+- Three hours
+N: Trễ ba tuần.
+
+Q: What is the proposed alternative?
+* Standard window sizes
+- No windows
+- Glass doors
+- A bigger wall
+N: Kích thước cửa sổ tiêu chuẩn.
+
+Q: Who must approve the change in appearance?
+* The architect
+- The driver
+- The supplier
+- The neighbour
+N: Kiến trúc sư.
+
+Q: What will Priya ask the contractor to confirm in writing?
+* That the new size arrives within two weeks
+- The colour
+- Their lunch
+- The holiday
+N: Giao trong hai tuần.

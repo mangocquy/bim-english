@@ -1,0 +1,26 @@
+# Priya updates a door tag. Listen, then answer 3 questions.
+Priya: Hung, the door tag on Level 2 shows D-twelve, but the schedule says D-twenty-one. | Hung, tag cửa ở Level 2 hiện D-12 nhưng bảng ghi D-21.
+Hung: I think I typed the wrong number. Let me check the model. | Tôi nghĩ tôi gõ sai số. Để tôi kiểm tra mô hình.
+Priya: The correct one is D-twenty-one, because it is the fire door. | Số đúng là D-21 vì đó là cửa chống cháy.
+Hung: Okay, I will change it and check the other doors too. | Được, tôi sẽ đổi và kiểm tra cả các cửa khác.
+
+Q: What is wrong with the door tag?
+* The number is wrong
+- The door is missing
+- The wall is red
+- The page is empty
+N: Số sai.
+
+Q: What is the correct number?
+* D-21
+- D-12
+- D-2
+- D-120
+N: D-21.
+
+Q: What will Hung also check?
+* The other doors
+- The roof
+- The lift
+- The car park
+N: Các cửa khác.

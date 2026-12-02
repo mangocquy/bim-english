@@ -1,0 +1,32 @@
+# Model audit: Mr Tan and Hung talk about a broken linked model. Listen, then answer 4 questions.
+Mr Tan: Hung, the structural link is showing as not found when I open the central file. Did someone move it? | Hùng, link kết cấu báo không tìm thấy khi tôi mở file trung tâm. Có ai dời nó không?
+Hung: Yes, the structural team renamed the folder last week. I did not know. I can reload the link from the new path. | Vâng, nhóm kết cấu đổi tên thư mục tuần trước. Tôi không biết. Tôi tải lại link từ đường dẫn mới được.
+Mr Tan: Please do that now, and use a relative path so it does not break again. Then tell the team to inform us before they rename anything. | Hãy làm ngay, và dùng đường dẫn tương đối để không lỗi nữa. Rồi báo nhóm kết cấu thông báo cho ta trước khi đổi tên gì.
+
+Q: What is wrong with the structural link?
+* It is not found
+- It is too big
+- It is in the wrong colour
+- It is duplicated
+N: Link không tìm thấy.
+
+Q: Who renamed the folder?
+* The structural team
+- Hung
+- The client
+- Mr Tan
+N: Nhóm kết cấu đổi tên.
+
+Q: What kind of path should be used?
+* A relative path
+- A long path
+- A desktop path
+- An email path
+N: Đường dẫn tương đối.
+
+Q: What should the team do in future?
+* Inform before renaming
+- Rename without telling
+- Delete the link
+- Stop working
+N: Báo trước khi đổi tên.

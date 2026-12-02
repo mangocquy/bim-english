@@ -1,0 +1,26 @@
+# Hung asks Ms Lim why the fire door is not on the schedule. Listen, then answer 3 questions.
+Hung: Ms Lim, the fire door on Level 2 is not showing in the door schedule. Do you know why? | Ms Lim, cửa chống cháy ở Level 2 không hiện trong bảng thống kê cửa. Chị biết lý do không?
+Ms Lim: It is probably because the fire rating parameter is empty. The schedule filter only shows doors with a rating. | Có lẽ vì thông số chịu lửa còn trống. Bộ lọc của bảng chỉ hiện các cửa có chỉ số chịu lửa.
+Hung: I see. What rating should I enter? | Tôi hiểu. Tôi cần nhập chỉ số nào?
+Ms Lim: Sixty minutes. It is a stair lobby door, so it must be a one-hour door. | Sáu mươi phút. Đó là cửa sảnh thang nên phải là cửa một giờ.
+
+Q: What is missing from the schedule?
+* The fire door on Level 2
+- The window on Level 5
+- The wall on Level 1
+- The lift on the roof
+N: Cửa chống cháy Level 2 không hiện.
+
+Q: Why is the door not showing?
+- It was deleted
+* The fire rating is empty
+- It is on the wrong level
+- It is too small
+N: Thông số chịu lửa còn trống.
+
+Q: What rating should Hung enter?
+- 30 minutes
+* 60 minutes
+- 90 minutes
+- 120 minutes
+N: Cửa sảnh thang là cửa một giờ, tức 60 phút.

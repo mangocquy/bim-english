@@ -1,0 +1,26 @@
+# Priya explains where the project folder is. Listen, then answer 3 questions.
+Hung: Priya, where can I find the structural drawings for Block A? | Priya, tôi tìm bản vẽ kết cấu Block A ở đâu?
+Priya: Go to the project folder, then Structure, then Block A. The newest file is at the top. | Vào thư mục dự án, rồi Structure, rồi Block A. File mới nhất ở trên cùng.
+Hung: I cannot see the Structure folder. Maybe I do not have permission. | Tôi không thấy thư mục Structure. Có lẽ tôi chưa có quyền.
+Priya: I will ask the BIM manager to give you access. | Tôi sẽ nhờ BIM manager cấp quyền cho bạn.
+
+Q: What is Hung looking for?
+* Structural drawings for Block A
+- The lunch menu
+- A new template
+- The client's email
+N: Bản vẽ kết cấu Block A.
+
+Q: Where is the newest file?
+* At the top
+- At the bottom
+- In the bin
+- On paper
+N: Ở trên cùng.
+
+Q: Why can't Hung see the folder?
+* He may not have permission
+- The folder is deleted
+- The folder is empty
+- It is on the roof
+N: Có thể chưa có quyền.

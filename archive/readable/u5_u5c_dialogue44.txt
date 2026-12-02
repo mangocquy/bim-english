@@ -1,0 +1,26 @@
+# Hung and Wei Ming agree a naming convention for models. Listen, then answer 3 questions.
+Hung: Wei Ming, the consultants name their files in different ways. Can we ask them to follow one convention? | Wei Ming, các tư vấn đặt tên file khác nhau. Ta có thể yêu cầu họ theo một quy ước không?
+Wei Ming: Yes. We use project code, originator, discipline, level and type, separated by hyphens. | Được. Ta dùng mã dự án, đơn vị lập, bộ môn, tầng và loại, ngăn cách bằng dấu gạch nối.
+Hung: Should the revision be in the file name too? | Revision có nằm trong tên file không?
+Wei Ming: Yes, at the end. It makes it easy to sort the files and avoid using the wrong version. | Có, ở cuối. Như vậy dễ sắp xếp file và tránh dùng nhầm phiên bản.
+
+Q: What is the problem?
+* Consultants name files differently
+- Files are too small
+- Files are lost
+- Files are blue
+N: Mỗi tư vấn đặt tên một kiểu.
+
+Q: What separates the parts of the name?
+* Hyphens
+- Commas
+- Spaces
+- Stars
+N: Dấu gạch nối.
+
+Q: Why put the revision in the name?
+* To avoid using the wrong version
+- To make it longer
+- For fun
+- For the printer
+N: Tránh dùng nhầm phiên bản.

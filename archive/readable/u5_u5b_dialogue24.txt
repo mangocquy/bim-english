@@ -1,0 +1,26 @@
+# Ms Lim and Hung clarify the slab edge detail. Listen, then answer 3 questions.
+Ms Lim: Hung, the slab edge detail at the balcony is not clear. How thick is the upstand? | Hung, chi tiết mép sàn ở ban công chưa rõ. Gờ chắn dày bao nhiêu?
+Hung: It is one hundred and fifty millimetres thick and two hundred millimetres high, with a drip groove underneath. | Dày một trăm năm mươi milimét, cao hai trăm milimét, có rãnh nhỏ giọt bên dưới.
+Ms Lim: The contractor needs to know the slope of the top. Please add that to the detail. | Nhà thầu cần biết độ dốc mặt trên. Hãy thêm vào chi tiết.
+Hung: I will use one in fifty, falling away from the door, and send the updated detail this afternoon. | Tôi dùng độ dốc một trên năm mươi, dốc ra xa cửa, và gửi chi tiết cập nhật chiều nay.
+
+Q: What is unclear in the detail?
+* The upstand at the balcony
+- The roof colour
+- The lift size
+- The door handle
+N: Gờ chắn ở ban công.
+
+Q: What is under the upstand?
+* A drip groove
+- A pipe
+- A window
+- A beam
+N: Rãnh nhỏ giọt.
+
+Q: Which slope will Hung use?
+* One in fifty
+- One in five
+- One in five hundred
+- No slope
+N: Độ dốc 1:50.

@@ -1,0 +1,30 @@
+# Voice message from Mr Tan about the meeting schedule. Listen, then answer 4 questions.
+Mr Tan: Hi everyone, Tan here. A quick change to the schedule. Tomorrow's coordination meeting is moved from ten a.m. to two p.m., Singapore time, because the client has another call. That is one p.m. in Vietnam. Please send your updates by noon and join the same link. | Chào mọi người, Tan đây. Lịch có thay đổi nhỏ. Họp phối hợp ngày mai dời từ 10 giờ sáng sang 2 giờ chiều giờ Singapore vì chủ đầu tư có cuộc gọi khác. Tức là 1 giờ chiều ở Việt Nam. Hãy gửi cập nhật trước trưa và vào cùng đường link.
+
+Q: What is the new meeting time in Singapore?
+- 10 a.m.
+- 12 noon
+* 2 p.m.
+- 1 p.m.
+N: 2 giờ chiều giờ Singapore.
+
+Q: What is the time in Vietnam?
+* 1 p.m.
+- 2 p.m.
+- 3 p.m.
+- 10 a.m.
+N: 1 giờ chiều ở Việt Nam.
+
+Q: Why was the meeting moved?
+* The client has another call
+- The room is full
+- It is a holiday
+- The model is not ready
+N: Chủ đầu tư có cuộc gọi khác.
+
+Q: What should the team send by noon?
+- The invoices
+* Their updates
+- The old drawings
+- Nothing
+N: Gửi cập nhật trước trưa.

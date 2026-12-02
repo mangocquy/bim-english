@@ -1,0 +1,33 @@
+# Email discussion: Priya and Mr Tan plan how to reply to a late request for information from the contractor. Listen, then answer 4 questions.
+Priya: Mr Tan, the contractor sent a request for information about the facade support, but the drawing they refer to was superseded last month. Shall I just send them the new one? | Mr Tan, nhà thầu gửi yêu cầu thông tin về giá đỡ mặt dựng, nhưng bản vẽ họ nêu đã bị thay thế từ tháng trước. Em chỉ gửi bản mới cho họ nhé?
+Mr Tan: Not only that. Please explain clearly that the previous revision should not be used, and ask them to confirm in writing that all their work follows Revision D. | Không chỉ vậy. Hãy giải thích rõ rằng bản trước không được dùng, và yêu cầu họ xác nhận bằng văn bản rằng mọi việc của họ theo Revision D.
+Priya: Understood. Should I also copy the project manager, in case there is any delay or additional cost because of the old drawing? | Em hiểu. Em có nên cc quản lý dự án, phòng khi có chậm trễ hoặc chi phí phát sinh do bản vẽ cũ không?
+Mr Tan: Yes, and please keep the tone polite and factual. If they claim extra time, we will need this email as a record of what was sent and when. | Có, và hãy giữ giọng lịch sự và khách quan. Nếu họ đòi thêm thời gian, ta sẽ cần email này làm bằng chứng về việc đã gửi gì và khi nào.
+
+Q: What was the contractor's request about?
+* The facade support
+- The lift
+- The car park
+- The salary
+N: Về giá đỡ mặt dựng.
+
+Q: What is wrong with the drawing the contractor used?
+- It is too small
+* It was superseded
+- It has no scale
+- It is in colour
+N: Bản vẽ đã bị thay thế.
+
+Q: What should the contractor confirm in writing?
+- The price
+* That the work follows Revision D
+- The holiday
+- The delivery date
+N: Xác nhận làm theo Revision D.
+
+Q: Why does Mr Tan want a record?
+- To save time
+* In case they claim extra time
+- To print it
+- To thank them
+N: Phòng khi họ đòi thêm thời gian.

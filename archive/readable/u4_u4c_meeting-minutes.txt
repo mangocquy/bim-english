@@ -1,0 +1,88 @@
+The MEP team will reroute the ducts by Tuesday. | Nhóm MEP sẽ đổi tuyến ống gió trước thứ Ba.
+Hung will send the section by Thursday noon. | Hùng sẽ gửi mặt cắt trước trưa thứ Năm.
+Priya will send the survey file to Hung. | Priya sẽ gửi file khảo sát cho Hùng.
+The next meeting is on Wednesday morning. | Cuộc họp tiếp theo vào sáng thứ Tư.
+Please purge unused families and run the health check. | Vui lòng xóa family không dùng và chạy kiểm tra mô hình.
+We agreed to hold the next issue if the warnings stay high. | Chúng tôi thống nhất tạm dừng đợt phát hành tiếp theo nếu số cảnh báo còn cao.
+The meeting started at ten a.m. | Cuộc họp bắt đầu lúc mười giờ sáng.
+The following points were discussed. | Các nội dung sau đã được thảo luận.
+The architect will update the floor plans by Friday. | Kiến trúc sư sẽ cập nhật mặt bằng trước thứ Sáu.
+Action: structural team to confirm the beam sizes. | Việc cần làm: nhóm kết cấu xác nhận kích thước dầm.
+It was agreed to proceed with Option B. | Đã thống nhất chọn phương án B.
+The item is still pending. | Hạng mục này vẫn đang chờ xử lý.
+The client requested a revised layout. | Chủ đầu tư yêu cầu bố cục chỉnh sửa.
+No objections were raised. | Không có ý kiến phản đối nào.
+The deadline was moved to next Tuesday. | Hạn chót được dời sang thứ Ba tuần sau.
+The next coordination meeting is on Monday. | Cuộc họp phối hợp tiếp theo vào thứ Hai.
+Open items will be reviewed at the next meeting. | Các việc còn tồn đọng sẽ được xem lại ở cuộc họp sau.
+The meeting ended at eleven thirty. | Cuộc họp kết thúc lúc mười một giờ ba mươi.
+Minutes of the coordination meeting | Biên bản họp phối hợp
+Date and time: Monday, ten o'clock | Ngày giờ: thứ Hai, mười giờ
+Attendees: Mr Tan, Ms Lim and Hung | Người tham dự: ông Tan, cô Lim và Hùng
+Apologies were received from the structural engineer. | Kỹ sư kết cấu có gửi lời xin vắng mặt.
+The previous minutes were approved. | Biên bản trước đã được thông qua.
+The purpose of the meeting was to review the model. | Mục đích cuộc họp là xem xét mô hình.
+The team reviewed the clash report. | Nhóm đã xem xét báo cáo va chạm.
+Mr Tan reported that forty clashes remain. | Ông Tan báo cáo còn bốn mươi va chạm.
+Ms Lim raised a concern about the ceiling height. | Cô Lim nêu lo ngại về chiều cao trần.
+It was noted that the shaft is too small. | Đã ghi nhận rằng hộp kỹ thuật quá nhỏ.
+It was decided to move the pipe. | Đã quyết định dời ống.
+It was agreed that MEP will reroute the duct. | Đã thống nhất MEP sẽ đổi tuyến ống gió.
+The client approved the revised layout. | Chủ đầu tư đã duyệt bố cục chỉnh sửa.
+The client rejected the first option. | Chủ đầu tư đã bác phương án đầu.
+No decision was made on the façade. | Chưa có quyết định về mặt đứng.
+The item was deferred to the next meeting. | Hạng mục được dời sang cuộc họp sau.
+Action: Hung to update the floor plans. | Việc cần làm: Hùng cập nhật mặt bằng.
+Action: MEP to submit the revised drawings. | Việc cần làm: MEP nộp bản vẽ chỉnh sửa.
+By whom: Architect. By when: Friday. | Ai làm: Kiến trúc. Khi nào: thứ Sáu.
+Responsible party: structural team | Bên chịu trách nhiệm: nhóm kết cấu
+Target date: the end of the month | Ngày dự kiến: cuối tháng
+Status: completed | Tình trạng: đã hoàn thành
+Status: in progress | Tình trạng: đang thực hiện
+Status: not started | Tình trạng: chưa bắt đầu
+Status: on hold | Tình trạng: tạm dừng
+Status: overdue | Tình trạng: quá hạn
+The action is now closed. | Việc này đã được đóng.
+This item remains open. | Hạng mục này vẫn còn mở.
+New items were raised during the meeting. | Một số hạng mục mới được nêu trong cuộc họp.
+The model will be updated before the next issue. | Mô hình sẽ được cập nhật trước đợt phát hành sau.
+The drawings will be issued on Friday. | Bản vẽ sẽ được phát hành vào thứ Sáu.
+The next issue is scheduled for the end of May. | Đợt phát hành tiếp theo dự kiến vào cuối tháng Năm.
+Any other business | Các vấn đề khác
+There was no other business. | Không có vấn đề nào khác.
+The date of the next meeting is Monday. | Ngày họp tiếp theo là thứ Hai.
+The meeting will take place online. | Cuộc họp sẽ diễn ra trực tuyến.
+The meeting was closed at noon. | Cuộc họp kết thúc lúc trưa.
+Minutes prepared by Hung | Biên bản do Hùng soạn
+Please advise of any corrections within two days. | Vui lòng báo mọi chỉnh sửa trong vòng hai ngày.
+If we do not hear from you, we will assume the minutes are correct. | Nếu không nhận được phản hồi, chúng tôi xem như biên bản đúng.
+Distribution: all attendees and the client | Phân phối: tất cả người dự và chủ đầu tư
+Attachments: markup and clash report | Đính kèm: bản đánh dấu và báo cáo va chạm
+Meeting held on the twelfth of March. | Cuộc họp tổ chức ngày 12 tháng 3.
+Location: online meeting. | Địa điểm: họp trực tuyến.
+Chair: Mr Tan. | Chủ trì: Mr Tan.
+Apologies: Priya. | Vắng có phép: Priya.
+Minutes taken by Hung. | Biên bản do Hùng ghi.
+Agenda item one: model status. | Mục chương trình một: tình trạng mô hình.
+Discussion: the clashes on Level 3 remain open. | Thảo luận: các va chạm ở Level 3 vẫn còn mở.
+Decision: the beam will be lowered. | Quyết định: dầm sẽ được hạ thấp.
+Action: update the structural model. | Việc cần làm: cập nhật mô hình kết cấu.
+Action by: structural engineer. | Người thực hiện: kỹ sư kết cấu.
+Deadline: end of the week. | Hạn: cuối tuần.
+Status: completed. | Trạng thái: đã hoàn thành.
+Status: overdue. | Trạng thái: quá hạn.
+Carried forward from the last meeting. | Chuyển từ cuộc họp trước.
+For information only. | Chỉ để biết.
+For approval. | Để duyệt.
+Any other business: none. | Vấn đề khác: không có.
+The meeting closed at four o'clock. | Cuộc họp kết thúc lúc bốn giờ.
+Next meeting: to be confirmed. | Cuộc họp tiếp theo: sẽ xác nhận sau.
+Please inform us of any corrections to these minutes. | Vui lòng báo cho chúng tôi nếu có chỉnh sửa biên bản này.
+We regret to inform you that the revised drawings will be issued two days later than previously agreed. | Chúng tôi rất tiếc báo rằng bản vẽ sửa đổi sẽ được phát hành chậm hơn hai ngày so với thỏa thuận trước đó.
+Further to our meeting, please find attached the updated coordination report for your review and comments. | Tiếp theo cuộc họp của ta, xin gửi kèm báo cáo phối hợp đã cập nhật để quý vị xem và góp ý.
+We would be grateful if you could confirm the revised slab levels in writing by Friday. | Chúng tôi sẽ rất biết ơn nếu quý vị xác nhận cao độ sàn đã sửa bằng văn bản trước thứ Sáu.
+Please be advised that the previous revision has been superseded and should no longer be used for construction. | Xin lưu ý rằng revision trước đã bị thay thế và không được dùng để thi công nữa.
+In accordance with the BIM execution plan, all models must be uploaded to the common data environment by noon. | Theo kế hoạch thực hiện BIM, mọi mô hình phải được tải lên môi trường dữ liệu chung trước trưa.
+We apologise for the inconvenience and would like to confirm that the error has been corrected in Revision D. | Chúng tôi xin lỗi vì sự bất tiện và xin xác nhận lỗi đã được sửa trong Revision D.
+With reference to your request for information, the attached section shows the beam depth and the clearance below it. | Liên quan yêu cầu thông tin của quý vị, mặt cắt đính kèm thể hiện chiều sâu dầm và khoảng thông thủy bên dưới.
+We would like to draw your attention to the fact that the proposed change may affect the approved fire strategy. | Chúng tôi muốn lưu ý quý vị rằng thay đổi đề xuất có thể ảnh hưởng đến phương án phòng cháy đã được duyệt.

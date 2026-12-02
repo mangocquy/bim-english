@@ -1,0 +1,26 @@
+# Priya presents a clash summary to the whole team. Listen, then answer 3 questions.
+Priya: Good morning everyone. This week we found one hundred and twenty clashes, and we closed ninety. | Chào buổi sáng mọi người. Tuần này ta phát hiện một trăm hai mươi va chạm và đã đóng chín mươi.
+Mr Tan: What are the main causes? | Nguyên nhân chính là gì?
+Priya: Most come from late changes in the ceiling layout, and from services without enough space above the corridor. | Phần lớn đến từ thay đổi muộn bố trí trần và hệ thống kỹ thuật không đủ không gian trên hành lang.
+Mr Tan: Thank you. Let's hold a short workshop on Thursday to agree the final ceiling zones. | Cảm ơn. Hãy họp ngắn vào thứ Năm để thống nhất các vùng trần cuối cùng.
+
+Q: How many clashes were closed?
+* Ninety
+- Twelve
+- One hundred and twenty
+- Nine
+N: Chín mươi.
+
+Q: What is a main cause?
+* Late changes in the ceiling layout
+- Wrong weather
+- Missing people
+- A holiday
+N: Thay đổi muộn bố trí trần.
+
+Q: When is the workshop?
+* On Thursday
+- On Sunday
+- Next year
+- Tonight
+N: Thứ Năm.

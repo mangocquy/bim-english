@@ -1,0 +1,26 @@
+# Ms Lim reviews authority comments on the fire submission. Listen, then answer 3 questions.
+Ms Lim: Mr Tan, the authority returned our fire submission with six comments. Three are about the travel distance. | Mr Tan, cơ quan chức năng trả lại hồ sơ PCCC với sáu nhận xét. Ba cái về khoảng cách thoát nạn.
+Mr Tan: Please list the comments in a table, with our response and the drawing we will revise. | Hãy liệt kê các nhận xét trong bảng, kèm phản hồi của ta và bản vẽ sẽ sửa.
+Ms Lim: For two of them, we need to add an extra exit, which changes the layout on Level 1. | Với hai cái, ta cần thêm lối thoát, việc này đổi bố trí ở Level 1.
+Mr Tan: Then let's call a meeting with the fire consultant tomorrow, before we resubmit. | Vậy ngày mai họp với tư vấn PCCC trước khi nộp lại.
+
+Q: How many comments did the authority return?
+* Six
+- Three
+- Sixteen
+- None
+N: Sáu nhận xét.
+
+Q: What are three of them about?
+* Travel distance
+- Door colour
+- Parking
+- Carpet
+N: Khoảng cách thoát nạn.
+
+Q: What will they do before resubmitting?
+* Meet the fire consultant
+- Wait a year
+- Change the site
+- Cancel
+N: Họp với tư vấn PCCC.

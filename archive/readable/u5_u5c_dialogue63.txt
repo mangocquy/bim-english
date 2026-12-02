@@ -1,0 +1,33 @@
+# Programme meeting: Ms Lim and Hung talk about recovering time after a delay in the architectural package. Listen, then answer 4 questions.
+Ms Lim: Hung, we have lost five days because the client changed the layout of the offices. If we do nothing, the package will be late for the Singapore review. | Hung, ta mất năm ngày vì chủ đầu tư đổi bố cục văn phòng. Nếu không làm gì, bộ hồ sơ sẽ trễ buổi duyệt ở Singapore.
+Hung: I can work with Priya to update the floor plans first, and leave the interior details until after the review, provided that Singapore agrees to this order. | Tôi có thể làm cùng Priya cập nhật mặt bằng trước, để chi tiết nội thất sau buổi duyệt, với điều kiện Singapore đồng ý thứ tự này.
+Ms Lim: That is a reasonable plan. I will email them today and explain which parts will be complete and which will follow a week later. | Đó là kế hoạch hợp lý. Tôi sẽ gửi email cho họ hôm nay và giải thích phần nào sẽ hoàn thành và phần nào sẽ theo sau một tuần.
+Hung: Please also tell them that any further layout change after tomorrow will affect the date again, so they understand the risk. | Xin chị cũng báo họ rằng bất kỳ thay đổi bố cục nào sau ngày mai sẽ lại ảnh hưởng đến thời hạn, để họ hiểu rủi ro.
+
+Q: Why did the team lose five days?
+* The client changed the layout
+- The computer broke
+- A holiday
+- The model was lost
+N: Chủ đầu tư đổi bố cục.
+
+Q: What will Hung and Priya update first?
+* The floor plans
+- The interior details
+- The landscape
+- The contract
+N: Mặt bằng trước.
+
+Q: What condition does Hung mention?
+* Singapore must agree to the order
+- The client must pay
+- The weather must be good
+- The lift must work
+N: Singapore phải đồng ý.
+
+Q: What does Hung want Singapore to understand?
+* More changes will delay the date again
+- Everything is finished
+- The project is cancelled
+- Lunch is ready
+N: Thay đổi thêm sẽ lại làm trễ.

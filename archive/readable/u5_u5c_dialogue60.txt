@@ -1,0 +1,33 @@
+# Model review: Ms Lim and Priya discuss why the model file has become too heavy. Listen, then answer 4 questions.
+Ms Lim: Priya, the central model is now six hundred megabytes and it takes ten minutes to open. If we continue like this, the team will lose a lot of time every day. | Priya, mô hình trung tâm giờ nặng 600 MB và mở mất mười phút. Nếu tiếp tục thế này, nhóm sẽ mất rất nhiều thời gian mỗi ngày.
+Priya: I checked the model health report. There are about two hundred warnings and many unused families that were imported from the supplier's files. | Em đã xem báo cáo sức khỏe mô hình. Có khoảng hai trăm cảnh báo và nhiều family không dùng được nhập từ file của nhà cung cấp.
+Ms Lim: Please purge the unused families and fix the warnings, but do it after everyone has synchronised, otherwise someone might lose their changes. | Hãy xóa các family không dùng và sửa cảnh báo, nhưng làm sau khi mọi người đã đồng bộ, nếu không ai đó có thể mất thay đổi.
+Priya: I will announce it to the team and do it after six o'clock, and then I will send a new report to show the difference. | Em sẽ thông báo cho nhóm và làm sau sáu giờ chiều, rồi gửi báo cáo mới để cho thấy sự khác biệt.
+
+Q: How long does the model take to open?
+- One minute
+* Ten minutes
+- One hour
+- One second
+N: Mất mười phút.
+
+Q: Where did many unused families come from?
+* The supplier's files
+- The printer
+- The client
+- The Internet cafe
+N: Từ file của nhà cung cấp.
+
+Q: When should the purge be done?
+- Before anyone synchronises
+* After everyone has synchronised
+- During the meeting
+- Never
+N: Sau khi mọi người đã đồng bộ.
+
+Q: What will Priya send afterwards?
+* A new report
+- A holiday request
+- A bill
+- A photo
+N: Báo cáo mới.

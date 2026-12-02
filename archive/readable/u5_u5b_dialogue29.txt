@@ -1,0 +1,26 @@
+# Hung asks Mr Tan about duplicate marks. Listen, then answer 3 questions.
+Hung: Mr Tan, the model check shows many duplicate mark warnings in the door schedule. | Mr Tan, kiểm tra mô hình báo nhiều cảnh báo trùng mark trong bảng cửa.
+Mr Tan: That happens when you copy a door and the mark is copied too. Each door needs a unique mark. | Việc đó xảy ra khi bạn sao chép cửa và mark cũng bị sao chép. Mỗi cửa cần mark riêng.
+Hung: Is there a fast way to fix it? | Có cách nhanh để sửa không?
+Mr Tan: Sort the schedule by mark, find the duplicates, and change them one by one. Then run the check again. | Sắp xếp bảng theo mark, tìm số trùng và đổi từng cái. Sau đó chạy kiểm tra lại.
+
+Q: What does the model check show?
+* Duplicate mark warnings
+- Missing walls
+- A broken lift
+- A wrong colour
+N: Cảnh báo trùng mark.
+
+Q: Why does this happen?
+* The mark is copied with the door
+- The door is too big
+- The wall is thin
+- The level is wrong
+N: Mark bị sao chép cùng cửa.
+
+Q: What should Hung do after fixing?
+* Run the check again
+- Delete the schedule
+- Print it
+- Close the model
+N: Chạy kiểm tra lại.

@@ -1,0 +1,26 @@
+# Hung and Ms Lim answer a client comment. Listen, then answer 3 questions.
+Ms Lim: Hung, the client commented that the corridor looks too narrow in the 3D view. | Hung, chủ đầu tư nhận xét hành lang trông quá hẹp trong view 3D.
+Hung: It is one point five metres wide, which meets the code. But the walls are dark, so it looks smaller. | Nó rộng một mét rưỡi, đúng quy chuẩn. Nhưng tường tối nên trông nhỏ hơn.
+Ms Lim: Let's reply politely and explain. We can also suggest a lighter colour. | Hãy trả lời lịch sự và giải thích. Ta cũng có thể gợi ý màu sáng hơn.
+Hung: I will draft the reply and add a comparison picture. | Tôi sẽ soạn thư trả lời và thêm ảnh so sánh.
+
+Q: What did the client say?
+* The corridor looks too narrow
+- The roof is too high
+- The lift is slow
+- The price is low
+N: Hành lang trông quá hẹp.
+
+Q: How wide is the corridor in this project?
+* 1.5 metres
+- 1.0 metre
+- 2.5 metres
+- 3 metres
+N: Rộng 1,5 m.
+
+Q: Why does it look smaller?
+* The walls are dark
+- The floor is wet
+- The lights are off
+- The doors are open
+N: Tường tối.

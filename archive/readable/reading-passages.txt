@@ -1,0 +1,1086 @@
+## [junior · area 1] Reading a drawing
+Every drawing has a title block in the bottom right corner. It shows the project name, the drawing title, the drawing number and the scale. The revision letter tells you which version you are looking at. Before you start work, always check that you have the latest revision.
+(vi) Mỗi bản vẽ có khung tên ở góc dưới bên phải, cho biết tên dự án, tên bản vẽ, số hiệu, tỷ lệ và chữ revision. Luôn kiểm tra bạn đang dùng bản mới nhất.
+
+Q: The title block is in the top left corner.
+- True
+* False
+- Not given
+N: Khung tên ở góc dưới bên phải.
+Q: What does the revision letter show?
+* The version of the drawing
+- The price
+- The weather
+- The author's age
+N: Chữ revision cho biết phiên bản.
+Q: In the text, 'scale' is the ratio between the drawing and the real size. What is 'scale'?
+* Tỷ lệ
+- Cân
+- Vảy
+- Thang
+N: Scale = tỷ lệ bản vẽ.
+Q: What is the main idea of the text?
+* How to read the information on a drawing
+- How to draw a building
+- How to print a drawing
+- How to buy a drawing
+N: Cách đọc thông tin trên bản vẽ.
+
+## [junior · area 1] A simple wall
+A wall has a thickness, a height and a length. In the drawing we show the thickness on the plan and the height on the section. The wall in this room is two hundred millimetres thick and three metres high. The door is in the middle of the wall.
+(vi) Tường có độ dày, chiều cao và chiều dài. Độ dày thể hiện trên mặt bằng, chiều cao trên mặt cắt. Tường phòng này dày 200 mm, cao 3 m, cửa ở giữa.
+
+Q: The wall is two hundred millimetres thick.
+* True
+- False
+- Not given
+N: Dày 200 mm.
+Q: The window is on the left of the wall.
+- True
+- False
+* Not given
+N: Bài không nói về cửa sổ.
+Q: Where do we show the height of the wall?
+* On the section
+- On the plan only
+- On the title block
+- In the email
+N: Chiều cao thể hiện trên mặt cắt.
+Q: What is the text about?
+* The size of a wall
+- The colour of a door
+- The price of a room
+- The age of a building
+N: Kích thước của một bức tường.
+
+## [junior · area 2] Working in Revit
+In Revit, you work in a model, not only in drawings. When you move a wall in the plan, the section changes too. Each person works in a local copy of the central model. At the end of the day, you must sync with central, so your team can see your changes.
+(vi) Trong Revit bạn làm việc trong mô hình. Mỗi người làm trên bản sao cục bộ của mô hình trung tâm và phải đồng bộ cuối ngày để nhóm thấy thay đổi.
+
+Q: When you move a wall in the plan, the section changes too.
+* True
+- False
+- Not given
+N: Mô hình liên kết nên mặt cắt đổi theo.
+Q: You work directly in the central model.
+- True
+* False
+- Not given
+N: Bạn làm trên bản sao cục bộ.
+Q: In the text, 'sync' means to...
+* update the central model with your work
+- stop working
+- delete the model
+- print a drawing
+N: Sync = đồng bộ.
+Q: What must you do at the end of the day?
+* Sync with central
+- Delete your files
+- Print the plan
+- Close the office
+N: Đồng bộ với trung tâm.
+
+## [junior · area 2] Team rules
+Our team has three simple rules. First, name every file in the same way. Second, do not work in another person's workset without asking. Third, write a short comment every time you save to central. These rules help us find problems quickly.
+(vi) Nhóm có ba quy tắc: đặt tên file giống nhau, không làm trong workset của người khác khi chưa hỏi, và ghi chú ngắn mỗi lần lưu lên trung tâm.
+
+Q: There are four team rules.
+- True
+* False
+- Not given
+N: Có ba quy tắc.
+Q: You must write a comment when you save to central.
+* True
+- False
+- Not given
+N: Phải ghi chú khi lưu.
+Q: Why do we have these rules?
+* To find problems quickly
+- To make the work longer
+- To save paper
+- To avoid meetings
+N: Để tìm vấn đề nhanh.
+Q: 'Workset' in the text is a...
+* group of elements in the model
+- type of door
+- kind of email
+- meeting room
+N: Workset = nhóm đối tượng trong mô hình.
+
+## [junior · area 3] Before the meeting
+Tomorrow we have a meeting with Singapore at ten o'clock. Please send your questions by five o'clock today. In the meeting, speak slowly and clearly. If you do not understand, say: 'Sorry, could you repeat that, please?' Nobody will be angry.
+(vi) Mai họp với Singapore lúc 10 giờ. Gửi câu hỏi trước 5 giờ chiều nay. Khi họp nói chậm, rõ. Nếu không hiểu hãy nói: 'Sorry, could you repeat that, please?'
+
+Q: The meeting is at ten o'clock.
+* True
+- False
+- Not given
+N: Họp lúc 10 giờ.
+Q: The meeting is with the Hanoi office.
+- True
+* False
+- Not given
+N: Họp với Singapore.
+Q: What should you say if you do not understand?
+* Could you repeat that, please?
+- Be quiet
+- I will leave
+- Send me a drawing
+N: Nhờ nhắc lại.
+Q: What is the main advice?
+* Prepare questions and speak clearly
+- Do not go to the meeting
+- Write a long email
+- Work at night
+N: Chuẩn bị câu hỏi và nói rõ ràng.
+
+## [junior · area 3] A polite request
+In English, a request sounds friendlier with 'could' and 'please'. We say 'Could you send me the file, please?' instead of 'Send me the file.' We also say 'thank you' at the end. Small words make a big difference when we work with other offices.
+(vi) Yêu cầu nghe lịch sự hơn với 'could' và 'please'. Những từ nhỏ tạo khác biệt lớn khi làm việc với văn phòng khác.
+
+Q: 'Could you send me the file, please?' is a polite request.
+* True
+- False
+- Not given
+N: Đây là câu lịch sự.
+Q: The text says you should never say thank you.
+- True
+* False
+- Not given
+N: Văn bản khuyên nên nói thank you.
+Q: 'Request' in the text means...
+* asking someone to do something
+- a kind of drawing
+- a meeting room
+- a deadline
+N: Request = yêu cầu.
+Q: What is the main idea?
+* Polite words are important
+- Files are heavy
+- Emails are long
+- Offices are far
+N: Từ lịch sự rất quan trọng.
+
+## [junior · area 4] A short email
+A good email is short and clear. Start with 'Dear' and the name. Write the reason in the first sentence, for example: 'I am writing about the door schedule.' Use the next lines for details. End with 'Kind regards' and your name.
+(vi) Email tốt ngắn và rõ. Mở đầu bằng 'Dear', nêu lý do ở câu đầu, chi tiết ở các dòng sau, kết thúc bằng 'Kind regards' và tên.
+
+Q: A good email should be very long.
+- True
+* False
+- Not given
+N: Email tốt ngắn và rõ.
+Q: The reason for the email goes in the first sentence.
+* True
+- False
+- Not given
+N: Nêu lý do ở câu đầu.
+Q: How should the email end?
+* Kind regards and your name
+- With a drawing
+- With a question mark
+- With no name
+N: Kind regards và tên.
+Q: 'Details' in the text means...
+* more information
+- a small door
+- a person
+- a place
+N: Details = chi tiết.
+
+## [junior · area 4] What is an RFI?
+RFI means Request For Information. We write an RFI when something is not clear in the drawings. For example, the drawing shows two different door sizes. In the RFI, write the question, the drawing number and the date you need the answer.
+(vi) RFI là Request For Information, viết khi bản vẽ chưa rõ. Cần ghi câu hỏi, số bản vẽ và ngày cần trả lời.
+
+Q: RFI means Request For Information.
+* True
+- False
+- Not given
+N: Đúng.
+Q: You should write the colour of your pen in the RFI.
+- True
+* False
+- Not given
+N: Không cần.
+Q: When do we write an RFI?
+* When something in the drawings is not clear
+- When we go home
+- When we have lunch
+- When the client pays
+N: Khi bản vẽ chưa rõ.
+Q: What does the text explain?
+* What an RFI is and what it contains
+- How to draw a door
+- How to use a lift
+- How to book a room
+N: RFI là gì và gồm gì.
+
+## [junior · area 5] A morning call
+Every morning at nine o'clock, the team has a short call. Each person says what they did yesterday and what they will do today. If there is a problem, they say it at once. The call is only ten minutes, so everyone must be ready.
+(vi) Mỗi sáng 9 giờ nhóm họp nhanh 10 phút: hôm qua làm gì, hôm nay làm gì, có vấn đề thì nói ngay.
+
+Q: The call is at nine o'clock every morning.
+* True
+- False
+- Not given
+N: Mỗi sáng 9 giờ.
+Q: The call takes one hour.
+- True
+* False
+- Not given
+N: Chỉ 10 phút.
+Q: What do people say in the call?
+* What they did and what they will do
+- Their holiday plans
+- Their salary
+- Their age
+N: Việc đã làm và sắp làm.
+Q: 'Problem' in the text means...
+* something difficult that needs a solution
+- a nice picture
+- a coffee
+- a model
+N: Problem = vấn đề.
+
+## [junior · area 5] A clash on Level 3
+On Level 3, a duct and a beam are in the same place. This is called a clash. Hung found it in the model and told Priya. They decided to move the duct down by one hundred millimetres. Priya will update the model and send a new picture to the team.
+(vi) Ở Level 3, ống gió và dầm trùng vị trí (va chạm). Hung phát hiện, hai người quyết định hạ ống gió 100 mm; Priya cập nhật mô hình.
+
+Q: Hung found the clash.
+* True
+- False
+- Not given
+N: Hung phát hiện.
+Q: They decided to move the beam.
+- True
+* False
+- Not given
+N: Họ dời ống gió, không phải dầm.
+Q: Who will update the model?
+* Priya
+- Hung
+- The client
+- Nobody
+N: Priya.
+Q: What is the text about?
+* How a clash was solved
+- A new building
+- A holiday
+- A birthday party
+N: Cách xử lý một va chạm.
+
+## [junior · area 1] A clash in the model
+On Level 3, a duct and a beam are in the same place. We call this a (1) _______. The engineer will (2) _______ the duct down and (3) _______ the model today.
+(vi) Ở Level 3, ống gió và dầm trùng vị trí. Ta gọi đó là va chạm (clash). Kỹ sư sẽ hạ ống gió xuống và cập nhật mô hình trong hôm nay.
+
+Q: Blank (1): choose the best word.
+* clash
+- crash
+- clean
+- clock
+N: Clash = va chạm giữa hai hạng mục trong mô hình.
+Q: Blank (2): choose the best word.
+- make
+* move
+- meet
+- mark
+N: Move the duct down = hạ ống gió xuống.
+Q: Blank (3): choose the best word.
+- upset
+- unplug
+* update
+- unfold
+N: Update the model = cập nhật mô hình.
+
+## [senior · area 1] Slab edge detail
+The slab edge on the balcony needs a clear detail. The upstand is one hundred and fifty millimetres thick and two hundred millimetres high, with a drip groove underneath. The top surface falls away from the door at one in fifty, so rainwater does not enter the room. The contractor must follow this detail exactly.
+(vi) Chi tiết mép sàn ban công: gờ chắn dày 150 mm, cao 200 mm, có rãnh nhỏ giọt; mặt trên dốc 1:50 ra xa cửa để nước mưa không vào phòng.
+
+Q: The upstand is two hundred millimetres thick.
+- True
+* False
+- Not given
+N: Dày 150 mm, cao 200 mm.
+Q: The drip groove is under the upstand.
+* True
+- False
+- Not given
+N: Rãnh nằm bên dưới.
+Q: Why does the surface fall away from the door?
+* So rainwater does not enter the room
+- To save concrete
+- To make it look modern
+- To hide the pipe
+N: Để nước mưa không vào phòng.
+Q: 'Falls' in this text means...
+* slopes downwards
+- breaks
+- drops by accident
+- becomes cheaper
+N: Falls = dốc xuống.
+Q: What is the main purpose of the text?
+* To explain a construction detail
+- To advertise a product
+- To describe a meeting
+- To report a delay
+N: Giải thích một chi tiết thi công.
+
+## [senior · area 1] Door swing and corridor width
+The storeroom door on Level 3 opens into the corridor and hits the lift door. The corridor is only one point two metres wide. Making the door open outwards would block the escape route. A sliding door needs no swing space, so it is the better option, although it costs more.
+(vi) Cửa kho ở Level 3 mở ra hành lang và va vào cửa thang máy; hành lang chỉ rộng 1,2 m. Cửa trượt không cần khoảng quay nên tốt hơn dù đắt hơn.
+
+Q: The corridor is one point two metres wide.
+* True
+- False
+- Not given
+N: Rộng 1,2 m.
+Q: A sliding door is cheaper than a normal door.
+- True
+* False
+- Not given
+N: Cửa trượt đắt hơn.
+Q: Why is a sliding door the better option?
+* It needs no swing space
+- It is cheaper
+- It is heavier
+- It is easier to paint
+N: Không cần khoảng quay.
+Q: 'Block' in the text means...
+* stop access to
+- build
+- paint
+- measure
+N: Block = chặn.
+Q: What does the text recommend?
+* Use a sliding door
+- Remove the door
+- Widen the lift
+- Close the corridor
+N: Dùng cửa trượt.
+
+## [senior · area 1] Floor-to-floor height
+The floor-to-floor height is the distance from one finished floor to the next. In this building it is three point six metres. From this we subtract the slab thickness, the services zone and the ceiling to find the clear height. A low clear height is often the reason for a clash between services and the structure.
+(vi) Chiều cao tầng là khoảng cách giữa hai sàn hoàn thiện, ở đây 3,6 m. Trừ đi chiều dày sàn, vùng kỹ thuật và trần để ra chiều cao thông thủy.
+
+Q: The floor-to-floor height is three point six metres.
+* True
+- False
+- Not given
+N: 3,6 m.
+Q: The clear height is bigger than the floor-to-floor height.
+- True
+* False
+- Not given
+N: Nhỏ hơn.
+Q: What can a low clear height cause?
+* Clashes between services and structure
+- A lower price
+- Bigger windows
+- Fewer doors
+N: Va chạm giữa kỹ thuật và kết cấu.
+Q: What is the text explaining?
+* How clear height is found
+- How to draw a floor plan
+- How to order materials
+- How to pour a slab
+N: Cách tính chiều cao thông thủy.
+
+## [senior · area 2] Worksets and ownership
+In a workshared model, each element belongs to a workset. Only one person can own an element at a time. If you need to change it, send an editing request to the owner. The owner can accept it after they sync. Do not ask anyone to give you the password for the central file, because it is not needed.
+(vi) Trong mô hình chia sẻ, mỗi đối tượng thuộc một workset và chỉ một người sở hữu. Muốn sửa phải gửi yêu cầu chỉnh sửa cho chủ sở hữu.
+
+Q: Two people can own the same element at once.
+- True
+* False
+- Not given
+N: Chỉ một người.
+Q: You should send an editing request to the owner.
+* True
+- False
+- Not given
+N: Đúng.
+Q: When can the owner accept a request?
+* After they sync
+- Before they open the model
+- On Monday only
+- Never
+N: Sau khi đồng bộ.
+Q: 'Owner' in the text is...
+* the person who has editing rights
+- the client
+- the contractor
+- the file
+N: Owner = người đang có quyền sửa.
+Q: What is the topic?
+* Who can edit elements in a shared model
+- How to print worksets
+- How to draw walls
+- How to name files
+N: Ai được sửa đối tượng.
+
+## [senior · area 2] Naming convention
+The team agreed a naming rule for files: project code, originator, discipline, level and type, separated by hyphens. The revision goes at the end. This makes it easy to sort files and avoids the wrong version being used. Last month, two people worked on different versions of the same drawing, and it took a day to fix.
+(vi) Nhóm thống nhất quy tắc đặt tên file: mã dự án, đơn vị lập, bộ môn, tầng, loại, ngăn cách bằng dấu gạch nối; revision ở cuối.
+
+Q: The revision goes at the beginning of the file name.
+- True
+* False
+- Not given
+N: Ở cuối.
+Q: A mistake with versions cost the team a day.
+* True
+- False
+- Not given
+N: Mất một ngày.
+Q: Why use a naming rule?
+* To sort files and avoid wrong versions
+- To make names longer
+- To please the client
+- To save disk space
+N: Để sắp xếp và tránh nhầm phiên bản.
+Q: 'Separated' in the text means...
+* divided
+- joined
+- deleted
+- copied
+N: Separated = tách ra.
+Q: What is the main idea?
+* A naming rule prevents confusion
+- Files should be small
+- Hyphens are bad
+- Versions are not important
+N: Quy tắc đặt tên tránh nhầm lẫn.
+
+## [senior · area 2] Sharing models
+We share our model with consultants through the shared platform, not by email. Before upload, purge unused families and check the warnings. Never move the model origin. If a consultant's model is in the wrong place, ask them to export it again with the correct coordinates instead of moving it by hand.
+(vi) Chia sẻ mô hình qua nền tảng chung, không qua email. Trước khi tải lên: dọn family, kiểm tra cảnh báo, không dời gốc tọa độ.
+
+Q: We send models to consultants by email.
+- True
+* False
+- Not given
+N: Dùng nền tảng chung.
+Q: You should move a wrongly placed model by hand.
+- True
+* False
+- Not given
+N: Nên nhờ xuất lại.
+Q: What should you do before uploading?
+* Purge unused families and check warnings
+- Change the origin
+- Delete the levels
+- Rename the project
+N: Dọn family, kiểm tra cảnh báo.
+Q: What is the text about?
+* Rules for sharing models
+- Designing a lobby
+- Writing minutes
+- Booking a room
+N: Quy tắc chia sẻ mô hình.
+
+## [senior · area 3] Disagreeing politely
+In meetings with Singapore, we often need to disagree. A direct 'No, that is wrong' can sound rude. Instead, say 'I see your point, but I am worried about the ceiling height.' Then offer an alternative, such as 'Could we move the duct instead?' This keeps the discussion friendly and shows you want to solve the problem.
+(vi) Khi bất đồng, đừng nói thẳng 'No, wrong'. Hãy ghi nhận ý kiến rồi nêu lo ngại và đề xuất phương án khác.
+
+Q: The text says a direct 'No' is always best.
+- True
+* False
+- Not given
+N: Nói thẳng có thể bị coi là thiếu lịch sự.
+Q: You should offer an alternative after disagreeing.
+* True
+- False
+- Not given
+N: Nên đề xuất phương án.
+Q: What does 'I see your point, but...' do?
+* It shows respect before disagreeing
+- It ends the meeting
+- It asks for money
+- It repeats the question
+N: Thể hiện sự tôn trọng.
+Q: 'Alternative' in the text means...
+* another option
+- a mistake
+- a drawing
+- a delay
+N: Alternative = phương án khác.
+Q: What is the main message?
+* Disagree politely and offer solutions
+- Avoid all meetings
+- Agree with everything
+- Speak very fast
+N: Bất đồng lịch sự và đề xuất giải pháp.
+
+## [senior · area 3] Asking for clarification
+If you do not catch a number on a call, it is better to check than to guess. You can say 'Sorry, did you say fifteen or fifty?' or repeat the number back: 'So the opening is one hundred and fifty millimetres, right?' Repeating figures avoids expensive mistakes on site.
+(vi) Nếu không nghe rõ con số, hãy hỏi lại hoặc nhắc lại để xác nhận. Việc này tránh sai sót đắt đỏ ngoài công trường.
+
+Q: It is better to guess a number than to ask again.
+- True
+* False
+- Not given
+N: Nên hỏi lại.
+Q: Repeating the figure back helps avoid mistakes.
+* True
+- False
+- Not given
+N: Đúng.
+Q: Which sentence checks a number?
+* Did you say fifteen or fifty?
+- Please send the drawing.
+- I will call you tomorrow.
+- Thank you for the email.
+N: Hỏi lại số.
+Q: What is the text about?
+* Checking figures on a call
+- Writing emails
+- Printing drawings
+- Holiday plans
+N: Xác nhận con số khi gọi.
+
+## [senior · area 4] Meeting minutes
+Meeting minutes record decisions and actions, not every word that was said. Each action needs a name and a date, for example: 'Hung to update the door schedule by Friday.' If nobody is responsible, write 'to be assigned'. Send the minutes the same day, so that people can correct any mistakes quickly.
+(vi) Biên bản ghi quyết định và việc cần làm, mỗi việc cần tên người và ngày. Gửi biên bản trong ngày để mọi người sửa nhanh.
+
+Q: Minutes should record every word of the meeting.
+- True
+* False
+- Not given
+N: Chỉ ghi quyết định và việc cần làm.
+Q: Each action needs a name and a date.
+* True
+- False
+- Not given
+N: Đúng.
+Q: When should minutes be sent?
+* The same day
+- Next month
+- Never
+- After the project ends
+N: Trong ngày.
+Q: 'Record' in the text means...
+* write down
+- delete
+- paint
+- buy
+N: Record = ghi lại.
+Q: What is the purpose of the text?
+* To explain how to write minutes
+- To describe a building
+- To report a clash
+- To invite staff
+N: Hướng dẫn viết biên bản.
+
+## [senior · area 4] Replying to a client comment
+When a client sends a comment, reply politely and explain clearly. For example, if they say the corridor looks narrow, confirm the real width and explain that it meets the code. Add a picture if it helps, and suggest a solution such as a lighter wall colour. Do not argue; show the facts.
+(vi) Khi chủ đầu tư góp ý, hãy trả lời lịch sự, giải thích rõ, kèm hình nếu cần và đề xuất giải pháp. Đừng tranh cãi, hãy đưa ra dữ kiện.
+
+Q: The text suggests arguing with the client.
+- True
+* False
+- Not given
+N: Không nên tranh cãi.
+Q: A picture can help the explanation.
+* True
+- False
+- Not given
+N: Đúng.
+Q: What solution does the text mention?
+* A lighter wall colour
+- A new site
+- A bigger lift
+- A longer deadline
+N: Màu tường sáng hơn.
+Q: What is the main idea?
+* Reply to clients politely with facts
+- Ignore client comments
+- Change the design at once
+- Send long reports
+N: Trả lời khách lịch sự với dữ kiện.
+
+## [senior · area 5] A coordination workshop
+Every Thursday the team holds a short workshop to solve clashes. The coordinator shows the clashes on screen, and each discipline explains what can move. Decisions are written in the issue tracker the same day. This week the biggest problem is the ceiling space above the corridor on Level 6, where pipes and a cable tray compete for room.
+(vi) Mỗi thứ Năm nhóm họp xử lý va chạm; mỗi bộ môn nói điều gì có thể dời, quyết định ghi vào công cụ theo dõi. Tuần này vấn đề lớn nhất là trần hành lang Level 6.
+
+Q: The workshop is held every Thursday.
+* True
+- False
+- Not given
+N: Mỗi thứ Năm.
+Q: Decisions are written the next week.
+- True
+* False
+- Not given
+N: Ghi trong cùng ngày.
+Q: What is this week's biggest problem?
+* Ceiling space above the corridor
+- The lift
+- The roof
+- The car park
+N: Không gian trần hành lang.
+Q: 'Compete' in the text means...
+* try to use the same space
+- play a game
+- work together
+- become cheaper
+N: Compete ở đây = tranh nhau cùng một chỗ.
+Q: What is the text about?
+* A regular meeting to solve clashes
+- A holiday plan
+- A new software
+- A site visit
+N: Buổi họp định kỳ xử lý va chạm.
+
+## [senior · area 5] Reporting a delay
+If your work will be late, tell the coordinator early. Say what is late, why it is late and when you expect to finish. For example: 'The structural model is two weeks late because we are short of staff.' Early information gives the team time to change the plan.
+(vi) Nếu việc bị trễ, hãy báo sớm: việc gì trễ, vì sao, khi nào xong. Báo sớm giúp nhóm đổi kế hoạch.
+
+Q: You should wait until the deadline to report a delay.
+- True
+* False
+- Not given
+N: Nên báo sớm.
+Q: The report should say when you expect to finish.
+* True
+- False
+- Not given
+N: Đúng.
+Q: Why report early?
+* It gives the team time to change the plan
+- It looks nice
+- It saves paper
+- It makes the delay shorter
+N: Để nhóm có thời gian đổi kế hoạch.
+Q: What is the main advice?
+* Report delays early and clearly
+- Hide the delay
+- Work faster
+- Change the deadline
+N: Báo trễ sớm và rõ ràng.
+
+## [senior · area 2] Coordinating the models
+Every week, each discipline (1) _______ its Revit model to the shared platform. The BIM coordinator then (2) _______ the models together and runs a clash check. Each clash is given a number and (3) _______ to the person responsible. That person must (4) _______ the issue and reply within three working days. This way, problems are solved before they reach the site.
+(vi) Mỗi tuần, từng bộ môn tải mô hình Revit lên nền tảng chung. Điều phối BIM ghép các mô hình, chạy kiểm tra va chạm, giao từng va chạm cho người phụ trách để xử lý trong ba ngày làm việc.
+
+Q: Blank (1): choose the best word.
+- downloads
+- prints
+* uploads
+- deletes
+N: Upload to the platform = tải lên nền tảng.
+Q: Blank (2): choose the best word.
+- cancels
+* combines
+- copies
+- paints
+N: Combine the models = ghép các mô hình lại.
+Q: Blank (3): choose the best word.
+- advised
+* assigned
+- absent
+- assumed
+N: Be assigned to = được giao cho.
+Q: Blank (4): choose the best word.
+* resolve
+- resign
+- reserve
+- replace
+N: Resolve the issue = giải quyết vấn đề.
+
+## [coor · area 1] Gross and net area
+Gross floor area includes everything inside the outer face of the walls, such as corridors, stairs and shafts. Net area counts only the usable space inside the rooms. A tenant normally pays rent by the net area, so a design with a high ratio of net to gross area is more efficient. The client has asked us to improve this ratio without reducing the number of apartments.
+(vi) Diện tích sàn gồm mọi thứ trong mặt ngoài tường; diện tích thông thủy chỉ tính phần sử dụng. Chủ đầu tư muốn cải thiện tỷ lệ này mà không giảm số căn hộ.
+
+Q: Net area includes the corridors and shafts.
+- True
+* False
+- Not given
+N: Net chỉ tính phần sử dụng.
+Q: The client wants fewer apartments.
+- True
+* False
+- Not given
+N: Không giảm số căn hộ.
+Q: Why is a high net-to-gross ratio good?
+* The design is more efficient
+- The building is taller
+- The walls are thicker
+- The cost is hidden
+N: Thiết kế hiệu quả hơn.
+Q: 'Ratio' in the text means...
+* the relationship between two quantities
+- a rule
+- a drawing
+- a discount
+N: Ratio = tỷ lệ.
+Q: What is the main idea?
+* Two ways to measure area and why the ratio matters
+- How to calculate rent
+- How to draw stairs
+- How to name rooms
+N: Hai cách tính diện tích và vì sao tỷ lệ quan trọng.
+
+## [coor · area 1] Tolerances on site
+No building is built exactly to the dimension on the drawing. A tolerance defines the acceptable difference, for example plus or minus ten millimetres for a column position. If the difference is larger, the contractor must submit a proposal for correction. Setting realistic tolerances in the specification avoids many disputes, because both sides know the limit in advance.
+(vi) Không công trình nào xây đúng tuyệt đối. Dung sai quy định sai lệch chấp nhận được; vượt dung sai nhà thầu phải đề xuất sửa chữa.
+
+Q: A tolerance is the acceptable difference from the drawing.
+* True
+- False
+- Not given
+N: Đúng.
+Q: The text says tolerances cause more disputes.
+- True
+* False
+- Not given
+N: Giúp tránh tranh chấp.
+Q: What must the contractor do if the difference is larger?
+* Submit a proposal for correction
+- Ignore it
+- Change the drawing
+- Stop the project
+N: Đề xuất sửa chữa.
+Q: 'Disputes' in the text means...
+* disagreements
+- drawings
+- payments
+- meetings
+N: Disputes = tranh chấp.
+Q: Why are tolerances written in the specification?
+* So both sides know the limit in advance
+- To make drawings longer
+- To raise the price
+- To delay the work
+N: Để hai bên biết giới hạn trước.
+
+## [coor · area 2] Level of detail
+LOD describes how much detail a model element has. At LOD 200, a wall is a generic object with approximate size. At LOD 300, it has accurate size, position and layers. Tender documents usually need LOD 300 for the structure, while LOD 200 is enough for early design. Higher detail means a heavier model and more work, so we only add it when it has a purpose.
+(vi) LOD là mức chi tiết của đối tượng. LOD 200 xấp xỉ; LOD 300 chính xác kích thước, vị trí, lớp. Chỉ thêm chi tiết khi có mục đích.
+
+Q: LOD 300 is more accurate than LOD 200.
+* True
+- False
+- Not given
+N: Đúng.
+Q: The text says more detail is always better.
+- True
+* False
+- Not given
+N: Chỉ thêm khi có mục đích.
+Q: Which LOD do tender documents usually need for the structure?
+* LOD 300
+- LOD 100
+- LOD 50
+- LOD 0
+N: LOD 300.
+Q: 'Generic' in the text means...
+* not specific
+- very expensive
+- damaged
+- new
+N: Generic = chung chung.
+Q: What is the main point?
+* Choose the level of detail that matches the purpose
+- Always use the lowest LOD
+- Never use LOD
+- Detail has no cost
+N: Chọn mức chi tiết phù hợp mục đích.
+
+## [coor · area 2] Federated model
+A federated model combines the separate models of each discipline without merging them into one file. Because each team keeps its own file, responsibilities stay clear and the file size stays manageable. Before a model joins the federation, it passes a quality gate: correct coordinates, correct levels, a limited number of warnings and a proper file name. A model that fails is returned to its author with a short report.
+(vi) Mô hình tổng hợp ghép các mô hình bộ môn mà không gộp thành một file. Trước khi tham gia phải qua cổng chất lượng; không đạt sẽ trả lại tác giả kèm báo cáo.
+
+Q: A federated model merges everything into one file.
+- True
+* False
+- Not given
+N: Không gộp thành một file.
+Q: A failing model is returned to its author.
+* True
+- False
+- Not given
+N: Đúng.
+Q: What is one advantage of keeping separate files?
+* Responsibilities stay clear
+- The model is smaller in price
+- Fewer people are needed
+- No checks are needed
+N: Trách nhiệm rõ ràng.
+Q: 'Quality gate' in the text is...
+* a check before a model is accepted
+- a door in the building
+- a kind of drawing
+- a meeting room
+N: Cổng kiểm soát chất lượng.
+Q: What does the text describe?
+* How models are combined and checked
+- How to design a gate
+- How to write minutes
+- How to price a project
+N: Cách ghép và kiểm tra mô hình.
+
+## [coor · area 2] Clash detection tolerances
+A clash test can produce hundreds of results, but not all are real problems. A two-millimetre overlap between a pipe and a hanger does not matter on site. For this reason we set a tolerance: ten millimetres for hard clashes and fifty millimetres for clearance checks. The tolerance must be written in the report, otherwise nobody can compare this report with the next one.
+(vi) Kiểm tra va chạm cho nhiều kết quả nhưng không phải đều là vấn đề thật. Ta đặt dung sai: 10 mm cho va chạm cứng, 50 mm cho khoảng hở, và ghi trong báo cáo.
+
+Q: Every clash result is a real problem.
+- True
+* False
+- Not given
+N: Không phải.
+Q: The tolerance for hard clashes is ten millimetres.
+* True
+- False
+- Not given
+N: 10 mm.
+Q: Why write the tolerance in the report?
+* To compare reports later
+- To make the report longer
+- To please the contractor
+- To save time in meetings
+N: Để so sánh các báo cáo.
+Q: 'Clearance' in the text means...
+* free space around an element
+- a discount
+- permission
+- a tool
+N: Clearance = khoảng hở.
+Q: What is the text about?
+* Setting sensible limits in clash tests
+- Buying software
+- Training staff
+- Naming levels
+N: Đặt giới hạn hợp lý khi kiểm tra va chạm.
+
+## [coor · area 3] Negotiating a deadline
+When a client adds work, you can ask for more time politely. Explain the cause and the effect: 'The two extra floors mean we need two more weeks to update the model.' Offer a compromise, such as delivering the main drawings first. A calm, specific request is more likely to succeed than a general complaint.
+(vi) Khi chủ đầu tư thêm việc, hãy xin thêm thời gian lịch sự: nêu nguyên nhân và hệ quả, đề xuất thỏa hiệp. Yêu cầu cụ thể dễ được chấp nhận hơn than phiền chung chung.
+
+Q: The text suggests complaining in general terms.
+- True
+* False
+- Not given
+N: Nên nêu cụ thể.
+Q: Delivering the main drawings first is a possible compromise.
+* True
+- False
+- Not given
+N: Đúng.
+Q: What should you explain first?
+* The cause and the effect
+- Your holiday
+- The price
+- The weather
+N: Nguyên nhân và hệ quả.
+Q: 'Compromise' in the text means...
+* an agreement where both sides give something
+- a mistake
+- a delay
+- a meeting
+N: Compromise = thỏa hiệp.
+Q: What is the main advice?
+* Make a calm, specific request with a compromise
+- Refuse the extra work
+- Work overtime silently
+- Change the client
+N: Yêu cầu cụ thể, bình tĩnh, kèm thỏa hiệp.
+
+## [coor · area 3] Presenting a clash summary
+A good clash summary has three parts: the numbers, the causes and the next steps. For example, 'We found one hundred and twenty clashes and closed ninety. Most come from late changes to the ceiling layout.' Finish by proposing a clear action, such as a workshop on Thursday. Keep it under two minutes, because the team needs time to discuss.
+(vi) Bản tóm tắt va chạm gồm: số liệu, nguyên nhân, bước tiếp theo. Kết thúc bằng hành động rõ ràng và giữ dưới hai phút.
+
+Q: A clash summary should take more than ten minutes.
+- True
+* False
+- Not given
+N: Dưới hai phút.
+Q: The example says ninety clashes were closed.
+* True
+- False
+- Not given
+N: Đóng 90.
+Q: How should the summary finish?
+* With a clear proposed action
+- With a joke
+- With a question about lunch
+- With no conclusion
+N: Đề xuất hành động rõ ràng.
+Q: What is the text about?
+* How to structure a short clash summary
+- How to find clashes
+- How to fix pipes
+- How to hire staff
+N: Cách cấu trúc bản tóm tắt.
+
+## [coor · area 4] Variations and additional services
+A variation is a change to the agreed scope. When a client asks for extra work, such as shop drawings, we should record it in writing before we start. The email should describe the change, the effect on cost and time, and ask for approval. Starting work without approval is risky, because the client may later refuse to pay for it.
+(vi) Phát sinh là thay đổi phạm vi đã thỏa thuận. Phải ghi nhận bằng văn bản về chi phí, thời gian và xin duyệt trước khi làm.
+
+Q: Work can start before the client approves a variation.
+- True
+* False
+- Not given
+N: Cần duyệt trước.
+Q: The email should mention cost and time.
+* True
+- False
+- Not given
+N: Đúng.
+Q: Why is it risky to start without approval?
+* The client may refuse to pay
+- The model becomes heavy
+- The drawings get lost
+- The deadline moves
+N: Khách có thể từ chối thanh toán.
+Q: 'Scope' in the text means...
+* the extent of the work
+- a telescope
+- a drawing
+- a deadline
+N: Scope = phạm vi.
+Q: What is the main idea?
+* Record changes in writing and get approval
+- Never accept extra work
+- Change drawings secretly
+- Send fewer emails
+N: Ghi nhận thay đổi bằng văn bản và xin duyệt.
+
+## [coor · area 4] Writing a non-conformance report
+A non-conformance report describes work that does not meet the drawings or the specification. It should state where the problem is, what was found, what was required and include photos and measurements. For instance, a column that is two hundred millimetres out of position is outside the tolerance. The contractor is then asked to propose a correction within an agreed time, often three days.
+(vi) Báo cáo không phù hợp mô tả công việc không đạt yêu cầu: vị trí, hiện trạng, yêu cầu, kèm ảnh và số đo. Nhà thầu phải đề xuất sửa trong thời hạn thỏa thuận.
+
+Q: A non-conformance report should include photos and measurements.
+* True
+- False
+- Not given
+N: Đúng.
+Q: The contractor has one month to respond.
+- True
+- False
+* Not given
+N: Bài nói thường là ba ngày.
+Q: In the example, how far out is the column?
+* Two hundred millimetres
+- Twenty millimetres
+- Two metres
+- Two millimetres
+N: 200 mm.
+Q: 'Outside the tolerance' means...
+* more different than is allowed
+- very close to the drawing
+- in the car park
+- painted wrongly
+N: Vượt dung sai.
+Q: What is the purpose of the text?
+* To explain what a non-conformance report contains
+- To describe a column
+- To teach drawing
+- To advertise services
+N: Giải thích nội dung báo cáo.
+
+## [coor · area 5] Lessons learned
+At the end of a project, the team meets to review what went well and what did not. Each person writes three examples of each. Typical problems are late consultant data and too many revisions in the final month. The team then converts the lessons into actions, for example a rule that data must arrive two weeks before issue, and records them in the BIM standards.
+(vi) Cuối dự án, nhóm rà soát điều tốt và chưa tốt, biến bài học thành hành động và ghi vào tiêu chuẩn BIM.
+
+Q: Each person writes three examples of each.
+* True
+- False
+- Not given
+N: Đúng.
+Q: Lessons are kept only in a personal notebook.
+- True
+* False
+- Not given
+N: Ghi vào tiêu chuẩn BIM.
+Q: Which problem is mentioned?
+* Late consultant data
+- A broken lift
+- A missing client
+- Bad weather
+N: Dữ liệu tư vấn trễ.
+Q: 'Convert' in the text means...
+* change into
+- delete
+- copy
+- measure
+N: Convert = chuyển thành.
+Q: What is the main idea?
+* Use experience to improve future projects
+- Finish projects faster
+- Hire more staff
+- Avoid reviews
+N: Dùng kinh nghiệm cải thiện dự án sau.
+
+## [coor · area 5] Data security
+A BIM project holds the client's confidential information, so access must be controlled. Only the project team has accounts, each person logs in individually, and backups are made every night. Files are shared through the platform, not by email, and the consultants' access is removed when the project ends. These simple rules protect both the client and our company.
+(vi) Dự án BIM chứa thông tin mật của khách: chỉ nhóm dự án có tài khoản, sao lưu mỗi đêm, chia sẻ qua nền tảng, thu hồi quyền khi kết thúc.
+
+Q: Backups are made every night.
+* True
+- False
+- Not given
+N: Đúng.
+Q: Consultants keep access after the project ends.
+- True
+* False
+- Not given
+N: Bị thu hồi.
+Q: How are files shared?
+* Through the platform
+- By email only
+- By USB only
+- In printed form
+N: Qua nền tảng.
+Q: 'Confidential' in the text means...
+* secret and private
+- very large
+- expensive
+- old
+N: Confidential = bảo mật.
+Q: What is the text about?
+* Protecting project data
+- Designing a server
+- Writing a contract
+- Training users
+N: Bảo vệ dữ liệu dự án.
+
+## [coor · area 3] Preparing the coordination meeting
+Before every coordination meeting, the coordinator (1) _______ a short agenda to all disciplines. The agenda lists the open clashes, ordered by priority. Each discipline must (2) _______ its model at least one day before the meeting. During the meeting, the coordinator shares the screen and (3) _______ each clash in turn. If two disciplines cannot agree, they must (4) _______ the issue to the project manager. Every decision is recorded in the minutes with a name and a (5) _______. The minutes are sent the same day, so nobody can (6) _______ what was agreed. This simple routine keeps the team on schedule and avoids expensive changes on site.
+(vi) Trước mỗi buổi họp điều phối, điều phối viên gửi chương trình ngắn; các bộ môn cập nhật mô hình trước một ngày; trong họp xem lần lượt từng va chạm; bất đồng thì chuyển lên quản lý dự án; mọi quyết định ghi vào biên bản với tên người và hạn.
+
+Q: Blank (1): choose the best word.
+- spends
+* sends
+- sets
+- seats
+N: Send an agenda = gửi chương trình họp.
+Q: Blank (2): choose the best word.
+- unpack
+- unfold
+- unlock
+* update
+N: Update the model = cập nhật mô hình.
+Q: Blank (3): choose the best word.
+* reviews
+- reveals
+- reviles
+- rewinds
+N: Review each clash = xem xét từng va chạm.
+Q: Blank (4): choose the best word.
+* escalate
+- escape
+- estimate
+- establish
+N: Escalate the issue to... = chuyển vấn đề lên cấp trên.
+Q: Blank (5): choose the best word.
+- decline
+- delivery
+- deadlock
+* deadline
+N: Name and deadline = người phụ trách và hạn hoàn thành.
+Q: Blank (6): choose the best word.
+- disperse
+- dismiss
+* dispute
+- disguise
+N: Dispute what was agreed = tranh cãi về điều đã thống nhất.

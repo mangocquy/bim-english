@@ -1,0 +1,33 @@
+# Coordination call: Mr Tan and Hung discuss a variation order that changes the slab level. Listen, then answer 4 questions.
+Mr Tan: Hung, the client has asked to lower the slab at the lobby by two hundred millimetres. If we agree, the structural drawings must be revised and issued as a variation. | Hung, chủ đầu tư yêu cầu hạ sàn sảnh xuống 200 mm. Nếu ta đồng ý, bản vẽ kết cấu phải được sửa và phát hành như một phát sinh.
+Hung: I understand, but I am concerned about the cost. The beams around the lobby would also change, and that could delay the work on site by two weeks. | Tôi hiểu, nhưng tôi lo về chi phí. Các dầm quanh sảnh cũng sẽ đổi, và việc đó có thể làm chậm công trường hai tuần.
+Mr Tan: Then please prepare a short comparison showing the cost and the time for both options. I will present it to the client on Thursday before we decide. | Vậy hãy chuẩn bị bản so sánh ngắn về chi phí và thời gian của cả hai phương án. Tôi sẽ trình chủ đầu tư vào thứ Năm trước khi quyết định.
+Hung: Of course. If the engineer confirms the beam sizes by tomorrow, I can send you the comparison before noon on Wednesday. | Được ạ. Nếu kỹ sư xác nhận kích thước dầm vào ngày mai, tôi có thể gửi bản so sánh trước trưa thứ Tư.
+
+Q: What does the client want to change?
+- The roof height
+* The slab level at the lobby
+- The window size
+- The car park layout
+N: Khách muốn hạ sàn sảnh.
+
+Q: By how much would the slab be lowered?
+- 20 millimetres
+* 200 millimetres
+- 2 metres
+- 500 millimetres
+N: Hạ 200 mm.
+
+Q: What is Hung worried about?
+- The colour
+* The cost and delay
+- The model size
+- The weather
+N: Hung lo chi phí và chậm trễ.
+
+Q: When will Mr Tan present the comparison to the client?
+- On Wednesday
+* On Thursday
+- On Friday
+- Next month
+N: Trình khách vào thứ Năm.

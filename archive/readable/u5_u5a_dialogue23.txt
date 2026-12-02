@@ -1,0 +1,26 @@
+# Mr Tan reviews a section drawing with Priya. Listen, then answer 3 questions.
+Mr Tan: Priya, in your section the slab thickness is shown as one hundred and fifty. The structure says two hundred. | Priya, trong mặt cắt của em chiều dày sàn là một trăm năm mươi. Kết cấu ghi hai trăm.
+Priya: Oh, I used the default floor type. I will change it to the structural floor type. | Ôi, em dùng loại sàn mặc định. Em sẽ đổi sang loại sàn kết cấu.
+Mr Tan: Also, the hatch for concrete is missing, so the section is hard to read. | Ngoài ra, hatch cho bê tông bị thiếu nên mặt cắt khó đọc.
+Priya: I will fix both and send the sheet again after lunch. | Em sẽ sửa cả hai và gửi lại tờ sau bữa trưa.
+
+Q: What is the correct slab thickness?
+* 200 mm
+- 150 mm
+- 250 mm
+- 100 mm
+N: Kết cấu ghi 200 mm.
+
+Q: Why was the thickness wrong?
+* The default floor type was used
+- The client changed it
+- The printer failed
+- The model was lost
+N: Dùng loại sàn mặc định.
+
+Q: What else is missing?
+* The concrete hatch
+- The door
+- The roof
+- The title
+N: Thiếu hatch bê tông.

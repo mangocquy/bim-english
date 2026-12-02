@@ -1,0 +1,26 @@
+# Wei Ming and Hung discuss a weekend deadline. Listen, then answer 3 questions.
+Wei Ming: Hung, the client moved the deadline to Saturday noon. Can your team support? | Hung, khách dời hạn sang trưa thứ Bảy. Nhóm bạn hỗ trợ được không?
+Hung: We can work on Saturday morning, but only four people can come. | Chúng tôi làm được sáng thứ Bảy nhưng chỉ bốn người đến được.
+Wei Ming: Four is enough if we divide the sheets clearly. I will send the list tonight. | Bốn người là đủ nếu chia tờ rõ ràng. Tối nay tôi sẽ gửi danh sách.
+Hung: Good. We will also take a day off next week to compensate. | Tốt. Chúng tôi cũng sẽ nghỉ bù một ngày vào tuần sau.
+
+Q: When is the new deadline?
+* Saturday noon
+- Monday morning
+- Friday night
+- Sunday evening
+N: Hạn mới là trưa thứ Bảy.
+
+Q: How many people can come on Saturday?
+* Four
+- Twelve
+- One
+- None
+N: Bốn người.
+
+Q: How will the team compensate?
+* Take a day off next week
+- Work on Sunday
+- Get a bonus
+- Do nothing
+N: Nghỉ bù một ngày tuần sau.

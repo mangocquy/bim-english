@@ -1,0 +1,33 @@
+# Site coordination: Wei Ming and Priya discuss a request from the contractor to relocate a shaft. Listen, then answer 4 questions.
+Wei Ming: Priya, the contractor wants to move the riser shaft one metre to the east because their crane cannot reach the current position. How would that affect our layout? | Priya, nhà thầu muốn dời hộp kỹ thuật sang phía đông một mét vì cần trục của họ không với tới vị trí hiện tại. Việc đó ảnh hưởng thế nào đến mặt bằng của ta?
+Priya: It would reduce the width of the corridor to one point four metres, which is below the minimum, unless we also move the lift lobby wall. | Nó sẽ làm hành lang hẹp còn 1,4 m, thấp hơn mức tối thiểu, trừ khi ta cũng dời tường sảnh thang.
+Wei Ming: In that case, we cannot accept the change as it is. Let us propose an alternative where the crane is placed on the other side of the building. | Vậy thì ta không thể chấp nhận thay đổi như vậy. Hãy đề xuất phương án khác là đặt cần trục ở phía bên kia tòa nhà.
+Priya: I will prepare a sketch of both options and send it to the contractor, together with a note explaining the corridor width requirement. | Em sẽ chuẩn bị bản phác của cả hai phương án và gửi nhà thầu, kèm ghi chú giải thích yêu cầu về bề rộng hành lang.
+
+Q: What does the contractor want to move?
+* The riser shaft
+- The lift
+- The stair
+- The roof
+N: Hộp kỹ thuật.
+
+Q: Why does the contractor want to move it?
+- It is ugly
+* Their crane cannot reach it
+- It is expensive
+- It is too small
+N: Cần trục không với tới.
+
+Q: What would the corridor width become?
+- 1.2 metres
+* 1.4 metres
+- 2.0 metres
+- 3.0 metres
+N: Còn 1,4 m.
+
+Q: What will Priya send to the contractor?
+- A bill
+* A sketch of both options
+- A photo
+- A contract
+N: Bản phác của cả hai phương án.

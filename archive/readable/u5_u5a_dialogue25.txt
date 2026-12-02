@@ -1,0 +1,26 @@
+# Wei Ming asks Priya to print a plan. Listen, then answer 3 questions.
+Wei Ming: Priya, could you print the Level 2 plan for me? I need it for a meeting. | Priya, bạn in mặt bằng Level 2 giúp tôi được không? Tôi cần cho cuộc họp.
+Priya: Sure. Which size do you need, A3 or A1? | Được. Anh cần khổ nào, A3 hay A1?
+Wei Ming: A3 is fine. Please print two copies, in colour. | A3 là được. In hai bản, in màu.
+Priya: Okay. It will be ready in ten minutes, at the printer near the window. | Vâng. Mười phút nữa sẽ xong, ở máy in gần cửa sổ.
+
+Q: Which plan does Wei Ming need?
+* Level 2
+- Level 12
+- The roof
+- The basement
+N: Mặt bằng Level 2.
+
+Q: How many copies does he want?
+* Two
+- One
+- Ten
+- None
+N: Hai bản.
+
+Q: When will the print be ready?
+* In ten minutes
+- Tomorrow
+- Next week
+- In an hour
+N: Mười phút nữa.

@@ -1,0 +1,26 @@
+# Hung links an IFC model from the consultant. Listen, then answer 3 questions.
+Hung: Ms Lim, the MEP consultant sent an IFC file. How should I bring it into Revit? | Ms Lim, tư vấn MEP gửi file IFC. Tôi đưa vào Revit thế nào?
+Ms Lim: Use link IFC, not open. Then check that the origin matches our project. | Dùng link IFC chứ đừng mở. Sau đó kiểm tra gốc tọa độ khớp dự án của ta.
+Hung: It is about three metres off to the east. | Nó lệch khoảng ba mét về hướng đông.
+Ms Lim: Then do not move it by hand. Ask the consultant to export again with the right coordinates. | Vậy đừng dời bằng tay. Nhờ tư vấn xuất lại với tọa độ đúng.
+
+Q: What file did the consultant send?
+* An IFC file
+- A photo
+- A PDF letter
+- A spreadsheet
+N: File IFC.
+
+Q: What is wrong with the model position?
+* About three metres off to the east
+- It is upside down
+- It is too small
+- It is missing
+N: Lệch ba mét về phía đông.
+
+Q: What should Hung do?
+* Ask for a new export with correct coordinates
+- Move it by hand
+- Delete it
+- Ignore it
+N: Yêu cầu xuất lại với tọa độ đúng.
