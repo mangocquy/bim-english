@@ -2526,6 +2526,26 @@ function libDelete(row){
   var lib=Object.assign({},myDoc().lib||{});lib[row.key]=Object.assign({},libMap[row.key]||{},{del:true,at:Date.now()});
   return saveContrib(cap.uid,{lib:lib});
 }
+/* quick pickers in each Library row: red = department, blue = class. Edit is only for the content itself. */
+function quickPick(r,can){
+  var RED='color:#b42318;border:1.5px solid #b42318;background:rgba(180,35,24,.08)',BLUE='color:#1d4ed8;border:1.5px solid #1d4ed8;background:rgba(29,78,216,.08)';
+  var base='font:inherit;font-size:13px;font-weight:600;padding:3px 8px;border-radius:6px;margin:6px 8px 0 0;max-width:100%;';
+  var wrap=h('span',{style:'display:inline-flex;flex-wrap:wrap'});
+  if(!can||r.hide){
+    wrap.append(h('span',{style:base+RED},deptName(r.dept)),h('span',{style:base+BLUE},TIERS[r.cls]||r.cls));return wrap;
+  }
+  var mine=myDepts();
+  var ds=h('select',{'aria-label':T('Department'),style:base+RED+';cursor:pointer'},[['all',T('General')]].concat(cfg.depts.map(function(d){return [d.id,d.name];})).map(function(o){
+    return h('option',{value:o[0],selected:o[0]===r.dept,disabled:o[0]!==r.dept&&mine.indexOf(o[0])<0},o[1]);}));
+  var cs=h('select',{'aria-label':T('Class'),style:base+BLUE+';cursor:pointer'},[['junior','Junior'],['senior','Senior'],['coor','Coor']].map(function(o){return h('option',{value:o[0],selected:o[0]===r.cls},o[1]);}));
+  function apply(f,sel,old){
+    sel.disabled=true;
+    libSave(r,f).then(function(){libUI.msg=T('Saved.');render();}).catch(function(){sel.disabled=false;sel.value=old;libUI.msg=T('Could not save. Try again.');render();});
+  }
+  ds.addEventListener('change',function(){apply({dept:ds.value},ds,r.dept);});
+  cs.addEventListener('change',function(){apply({cls:cs.value},cs,r.cls);});
+  wrap.append(ds,cs);return wrap;
+}
 function libSpeak(r){
   var e=r.e||{},b=r.base;stopAll();
   if(r.type==='it')say(e.en||b[0]);
@@ -2639,7 +2659,7 @@ function renderLibrary(){
     }else acts.push(h('span',{class:'note',style:'margin:0;padding:0;border:0'},T('View only')));
     list.append(h('div',{class:'crow',style:'align-items:flex-start'},
       h('button',{type:'button',class:'spk sm','aria-label':T('Listen'),html:SPK_SVG,on:{click:function(){libSpeak(r);}}}),
-      h('span',{style:'flex:1;min-width:0'},h('b',null,r.title),h('br'),h('span',{style:'color:var(--muted);font-size:13px'},(r.sub?r.sub+' · ':'')+r.level+' · '+(TIERS[r.cls]||r.cls)+' · '+deptName(r.dept)+(r.lesson?' · '+r.lesson:''))),
+      h('span',{style:'flex:1;min-width:0'},h('b',null,r.title),h('br'),h('span',{style:'color:var(--muted);font-size:13px'},(r.sub?r.sub+' · ':'')+r.level+(r.lesson?' · '+r.lesson:'')),h('br'),quickPick(r,can)),
       h('span',{style:'display:flex;gap:12px;white-space:nowrap'},acts)));
     if(libUI.open===r.key&&can)list.append(libEditor(r));
   });
