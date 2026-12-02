@@ -1343,7 +1343,7 @@ function glossRow(it){
 /* ---------- word pictures: staff upload them, everyone sees them while hovering a word ---------- */
 var IMGS={},IMGDATA={},IMG_MAXLEN=420000;
 function imgKeyOf(en){return String(en||'').toLowerCase().trim();}
-function loadImgList(){
+function loadImgList(){VI2EN=null;
   if(!GAS.active)return;
   gasCall('imgList',{}).then(function(j){if(j&&j.ok){IMGS=j.imgs||{};if(view==='gloss'||view==='lib')render();}}).catch(function(){});
 }
@@ -1378,7 +1378,7 @@ function attachImgHover(el,en){
   function show(){
     if(!IMGS[key])return;on=true;
     getImg(key).then(function(d){
-      if(!d||!on)return;var p=popEl();p.onload=function(){placeImg(el);};p.src=d;p.style.display='block';placeImg(el);
+      if(!d||!on)return;var p=popEl();p.style.maxWidth='min(420px,70vw)';p.style.maxHeight='min(420px,60vh)';p.onload=function(){placeImg(el);};p.src=d;p.style.display='block';placeImg(el);
     });
   }
   function off(){on=false;hideImg();}
@@ -1386,6 +1386,27 @@ function attachImgHover(el,en){
   el.addEventListener('touchstart',function(){show();},{passive:true});
   document.addEventListener('touchstart',function(e){if(on&&!el.contains(e.target))off();},{passive:true});
   return el;
+}
+var VI2EN=null;
+function optImgKey(o){
+  var k=imgKeyOf(o);if(IMGS[k])return k;
+  if(!VI2EN){VI2EN={};allItems().forEach(function(i){if(i.kind==='vocab'&&!VI2EN[i.vi])VI2EN[i.vi]=i.en;});}
+  var e=VI2EN[o];return e&&IMGS[imgKeyOf(e)]?imgKeyOf(e):'';
+}
+/* answer options: hovering one shows its picture in the free space beside the options */
+function attachOptImg(b,wrap,key){
+  var on=false;
+  function show(){
+    on=true;getImg(key).then(function(d){
+      if(!d||!on)return;var p=popEl(),r=wrap.getBoundingClientRect(),vw=window.innerWidth,vh=window.innerHeight,x=r.right+18,room=vw-x-12;
+      p.onload=function(){if(room<220){placeImg(b);}};
+      if(room>=220){p.style.maxWidth=Math.min(560,room)+'px';p.style.maxHeight=Math.min(560,vh-100)+'px';p.src=d;p.style.display='block';p.style.left=x+'px';p.style.top=Math.max(70,r.top-6)+'px';}
+      else{p.style.maxWidth='min(420px,70vw)';p.style.maxHeight='min(300px,40vh)';p.src=d;p.style.display='block';placeImg(b);}
+    });
+  }
+  function off(){on=false;hideImg();}
+  b.addEventListener('mouseenter',show);b.addEventListener('mouseleave',off);b.addEventListener('focus',show);b.addEventListener('blur',off);
+  b.addEventListener('touchstart',show,{passive:true});
 }
 function resizeJpeg(file){
   return new Promise(function(res,rej){
@@ -1782,6 +1803,7 @@ function buildWrite(body,ex){
   body.append(ta,cnt,h('p',{class:'note'},T('Practice task: it is not scored automatically. After you press Check, compare your text with the model answer.')));
 }
 function buildChoice(body,ex){
+  hideImg();
   if(ex.type==='listen'){
     body.append(h('div',{style:'display:flex;gap:14px;align-items:center;margin:0 0 20px'},
       h('button',{type:'button',class:'spk big','aria-label':T('Listen'),html:SPK_SVG,on:{click:function(){say(ex.say);}}}),
@@ -1791,6 +1813,7 @@ function buildChoice(body,ex){
   var wrap=h('div',{class:'opts',role:'group','aria-label':T('Answer')});
   ex.options.forEach(function(o,i){
     var b=h('button',{type:'button',class:'opt','aria-pressed':false,on:{click:function(){choose(i);if(hasVoice()&&!/[\u00C0-\u1EF9]/.test(o))say(o);}}},h('kbd',null,String(i+1)),h('span',null,o));
+    var ik=optImgKey(o);if(ik)attachOptImg(b,wrap,ik);
     wrap.append(b);
   });
   body.append(wrap);
@@ -3165,7 +3188,7 @@ function gasMenu(){
   document.body.append(sh);
 }
 
-if(location.hash==='#bimdebug'){window.__bim={unitsRaw:function(){return UNITS_RAW;},img:{IMGS:function(){return IMGS},attach:attachImgHover,tools:imgTools,resize:resizeJpeg,pop:function(){return imgPop},get:getImg,call:function(f){gasCall=f}},skillPoolRef:function(){return skillPool;},makeWebSpeech:makeWebSpeech,unitsApplied:function(){return UNITS;},preloadVoices:preloadVoices,assignVoices:assignVoices,slotVoice:slotVoice,voicesReset:function(){VOICES_READY=false;},libDelete:libDelete,libRows:libRows,libSave:libSave,renderLibrary:renderLibrary,libUI:libUI,libMapRef:function(){return libMap;},rebuildUnits:rebuildUnits,READ:function(){return READ_BANK;},WRITE:function(){return WRITE_BANK;},migrateDepts:migrateDepts,canEditDept:canEditDept,isTeacher:isTeacher,myDepts:myDepts,roleName:roleName,renderEditor:renderEditor,contribRef:function(){return contrib;},recompute:recompute,canEditContent:canEditContent,applyMyRole:applyMyRole,setRoles:function(m){rolesMap=m;},getRoles:function(){return rolesMap;},cap:cap,cfgRef:function(){return cfg;},renderAdmin:renderAdmin,viewEl:viewEl,saveCfgStub:function(f){saveCfg=f;},setGas:function(f){gasCall=f;},GAS:GAS,loadAudio:gasLoadAudio,pack:function(){return AUDIO_PACK;},h:h,startExam:(typeof startExam==='function'?startExam:null),sfx:sfx,SFX:SFX,startLesson:startLesson,buildLesson:buildLesson,buildExam:buildExam,UNITS:function(){return UNITS;},S:function(){return S;},allItems:allItems,L:function(){return L;},EX:function(){return EX;},skillPool:skillPool,itemTier:itemTier,TIER_OF:TIER_OF,EX_TIER:EX_TIER,startSkill:startSkill,say:say,sayWait:sayWait,stopAll:stopAll,PIPER:PIPER,cap:cap,REPORTS:REPORTS,renderReports:renderReports,renderExamQ:(typeof renderExamQ==='function'?renderExamQ:null)};}
+if(location.hash==='#bimdebug'){window.__bim={buildChoice:buildChoice,unitsRaw:function(){return UNITS_RAW;},img:{IMGS:function(){return IMGS},attach:attachImgHover,tools:imgTools,resize:resizeJpeg,pop:function(){return imgPop},get:getImg,call:function(f){gasCall=f}},skillPoolRef:function(){return skillPool;},makeWebSpeech:makeWebSpeech,unitsApplied:function(){return UNITS;},preloadVoices:preloadVoices,assignVoices:assignVoices,slotVoice:slotVoice,voicesReset:function(){VOICES_READY=false;},libDelete:libDelete,libRows:libRows,libSave:libSave,renderLibrary:renderLibrary,libUI:libUI,libMapRef:function(){return libMap;},rebuildUnits:rebuildUnits,READ:function(){return READ_BANK;},WRITE:function(){return WRITE_BANK;},migrateDepts:migrateDepts,canEditDept:canEditDept,isTeacher:isTeacher,myDepts:myDepts,roleName:roleName,renderEditor:renderEditor,contribRef:function(){return contrib;},recompute:recompute,canEditContent:canEditContent,applyMyRole:applyMyRole,setRoles:function(m){rolesMap=m;},getRoles:function(){return rolesMap;},cap:cap,cfgRef:function(){return cfg;},renderAdmin:renderAdmin,viewEl:viewEl,saveCfgStub:function(f){saveCfg=f;},setGas:function(f){gasCall=f;},GAS:GAS,loadAudio:gasLoadAudio,pack:function(){return AUDIO_PACK;},h:h,startExam:(typeof startExam==='function'?startExam:null),sfx:sfx,SFX:SFX,startLesson:startLesson,buildLesson:buildLesson,buildExam:buildExam,UNITS:function(){return UNITS;},S:function(){return S;},allItems:allItems,L:function(){return L;},EX:function(){return EX;},skillPool:skillPool,itemTier:itemTier,TIER_OF:TIER_OF,EX_TIER:EX_TIER,startSkill:startSkill,say:say,sayWait:sayWait,stopAll:stopAll,PIPER:PIPER,cap:cap,REPORTS:REPORTS,renderReports:renderReports,renderExamQ:(typeof renderExamQ==='function'?renderExamQ:null)};}
 render();
 (function(){var c=document.getElementById('chipWho');if(c)c.addEventListener('click',function(){if(GAS.active)gasMenu();else if(!inCloud())gasOpenLogin();});})();
 gasBoot().then(function(){initCloud();if(!inCloud()&&location.hash!=='#bimdebug')gasOpenLogin(true);if(GAS.active)gasLoadAudio(curCls()).then(function(ok){if(ok&&typeof render==='function'){try{render();}catch(e){}}});});
