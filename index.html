@@ -1203,9 +1203,6 @@ function render(){
   var pct=Math.min(100,Math.round(S.dayXp/GOAL*100));
   var bar=h('div',{class:'bar',role:'progressbar','aria-valuenow':pct,'aria-valuemin':0,'aria-valuemax':100},h('i',{style:'width:'+pct+'%'}));
   viewEl.append(h('div',{class:'goal'},h('span',null,T('Today\'s goal')),bar,h('span',{style:'font-family:var(--mono)'},Math.min(S.dayXp,GOAL)+'/'+GOAL+' XP')));
-  var due=dueItems().length;
-  viewEl.append(h('div',{class:'review'},h('div',null,h('b',null,T('Review')),h('span',null,due?(due+T(' items to review today')):T('Nothing to review yet. Questions you get wrong will appear here.'))),
-    h('button',{type:'button',class:'go',disabled:!due,on:{click:startReview}},T('Review now'))));
   var nextFound=false;
   UNITS.forEach(function(u){
     var row=h('div',{class:'lessons four'}),role0=curCls();
