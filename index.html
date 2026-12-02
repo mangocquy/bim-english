@@ -3132,7 +3132,7 @@ function renderAdmin(){
 }
 
 /* ---------- own backend: sign-up and login without Claude (Google Apps Script + Google Sheet) ---------- */
-var GAS_URL_EMBED=''/*GAS_URL*/;
+var GAS_URL_EMBED='https://script.google.com/macros/s/AKfycbzL9OU62krVRpujZxcBGY_oy3A-dEdk9_3pa8W-RyhRuG32TsCtQzv3qNtyaEmBrZG3GA/exec'/*GAS_URL*/;
 var GAS={url:'',tok:'',me:null,active:false,caps:{}};
 try{GAS.url=localStorage.getItem('bim-gas-url')||GAS_URL_EMBED;GAS.tok=localStorage.getItem('bim-gas-token')||'';}catch(e){GAS.url=GAS_URL_EMBED;}
 if(!GAS.url)GAS.url=GAS_URL_EMBED;
