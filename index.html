@@ -2426,7 +2426,7 @@ function renderAdmin(){
   });
   paintHits();
   /* add a moderator by email: active at once if the person already has an account, otherwise when they first sign in */
-  var em=h('input',{type:'email',class:'inp',placeholder:T('Email of the new HOD'),'aria-label':T('Email of the new HOD'),style:'flex:1;min-width:200px'}),emMsg=h('p',{class:'heard'},'');
+  var dlH=h('datalist',{id:'dlHodEmails'}),em=h('input',{type:'email',list:'dlHodEmails',autocomplete:'off',class:'inp',placeholder:T('Email of the new HOD'),'aria-label':T('Email of the new HOD'),style:'flex:1;min-width:200px'}),emMsg=h('p',{class:'heard'},'');
   var emDept=h('select',{class:'inp','aria-label':T('Department of the HOD')},cfg.depts.map(function(d){return h('option',{value:d.id},d.name);}));
   var pendList=h('div');
   Object.keys(cfg.pend||{}).forEach(function(e){
@@ -2453,10 +2453,10 @@ function renderAdmin(){
     cfg.depts.length?null:h('p',{class:'note'},T('Create a department first, then choose a department for each HOD.')),
     ml.childNodes.length?ml:h('p',{class:'note'},T('There is no HOD yet.')),
     h('p',{class:'note',style:'margin-top:12px'},T('An HOD can add and change words, phrases and lessons for their own department and for General content. Add by email and choose the department:')),
-    h('div',{style:'display:flex;gap:10px;flex-wrap:wrap;align-items:center'},em,emDept,addBtn),emMsg,pendList,
+    h('div',{style:'display:flex;gap:10px;flex-wrap:wrap;align-items:center'},em,dlH,emDept,addBtn),emMsg,pendList,
     h('p',{class:'note',style:'margin-top:12px'},T('Or search colleagues who already have an account:')),sq,hits));
   // moderators = English teachers (edit lessons in every department)
-  var tl=h('div'),tm=h('p',{class:'heard'},''),te=h('input',{type:'email',class:'inp',placeholder:T('Email of the English teacher'),'aria-label':T('Email of the English teacher'),style:'flex:1;min-width:200px'});
+  var tl=h('div'),tm=h('p',{class:'heard'},''),dlT=h('datalist',{id:'dlTeachEmails'}),te=h('input',{type:'email',list:'dlTeachEmails',autocomplete:'off',class:'inp',placeholder:T('Email of the English teacher'),'aria-label':T('Email of the English teacher'),style:'flex:1;min-width:200px'});
   Object.keys(cfg.teach||{}).forEach(function(uid){tl.append(h('div',{class:'crow'},h('span',null,nm(uid)),h('button',{type:'button',class:'link',on:{click:function(){var t2=Object.assign({},cfg.teach);delete t2[uid];saveCfg({depts:cfg.depts,mods:cfg.mods,teach:t2});}}},T('Remove moderator role'))));});
   Object.keys(cfg.pendT||{}).forEach(function(e){tl.append(h('div',{class:'crow'},h('span',null,e+' · '+T('waiting for first sign-in')),h('button',{type:'button',class:'link',on:{click:function(){var p3=Object.assign({},cfg.pendT);delete p3[e];saveCfg({depts:cfg.depts,mods:cfg.mods,pendT:p3});}}},T('Remove'))));});
   var tadd=h('button',{type:'button',class:'go',style:'padding:10px 18px',on:{click:function(){
@@ -2477,7 +2477,9 @@ function renderAdmin(){
   }}},T('Add moderator'));
   userNames(Object.keys(cfg.teach||{})).then(function(c){if(c&&view==='admin')render();});
   viewEl.append(h('section',{class:'adm'},h('div',{class:'prompt'},T('Moderator (English teacher)')),h('p',{class:'note'},T('A moderator edits the lessons of every department. Add by email:')),
-    h('div',{style:'display:flex;gap:10px;flex-wrap:wrap;align-items:center'},te,tadd),tm,tl.childNodes.length?tl:h('p',{class:'note'},T('There is no moderator yet.'))));
+    h('div',{style:'display:flex;gap:10px;flex-wrap:wrap;align-items:center'},te,dlT,tadd),tm,tl.childNodes.length?tl:h('p',{class:'note'},T('There is no moderator yet.'))));
+  function fillEmails(){[dlH,dlT].forEach(function(dl){dl.textContent='';acctUsers.forEach(function(u){dl.append(h('option',{value:u.email},u.name));});});}
+  fillEmails();
   // accounts: choose the class of each account
   var acList=h('div'),acMsg=h('p',{class:'heard'},''),acQ=h('input',{type:'search',class:'inp',placeholder:T('Search accounts...'),'aria-label':T('Search accounts...'),value:acctQ,style:'width:100%;box-sizing:border-box;margin:8px 0'});
   function paintAcct(){
@@ -2497,7 +2499,7 @@ function renderAdmin(){
   }
   acQ.addEventListener('input',function(){acctQ=acQ.value;paintAcct();});
   if(acctUsers.length)paintAcct();
-  if(cap.user&&cap.user.listAll&&!acctLoading){acctLoading=true;Promise.resolve(cap.user.listAll()).then(function(us){acctUsers=Array.isArray(us)?us:[];acctLoading=false;paintAcct();}).catch(function(){acctLoading=false;});}
+  if(cap.user&&cap.user.listAll&&!acctLoading){acctLoading=true;Promise.resolve(cap.user.listAll()).then(function(us){acctUsers=Array.isArray(us)?us:[];acctLoading=false;paintAcct();fillEmails();}).catch(function(){acctLoading=false;});}
   viewEl.append(h('section',{class:'adm'},h('div',{class:'prompt'},T('Accounts and classes')),
     h('p',{class:'note'},T('Every new account starts as Junior. Choose Senior or Coor for a person here.')),acQ,acList,acMsg));
   // all words
