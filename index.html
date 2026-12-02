@@ -2991,7 +2991,7 @@ function gasOpenLogin(force){
     box.textContent='';
     var title={login:T('Sign in'),register:T('Create an account'),verify:T('Confirm email'),forgot:T('Forgot password'),reset:T('Reset password')}[mode];
     box.append(h('h3',null,title));
-    var srv=h('details',{style:'margin:0 0 8px',open:!GAS.url},h('summary',{style:'cursor:pointer;color:var(--muted);font-size:14px'},T('Server')),inp(T('Server address (Apps Script)'),'url',GAS.url,'url','https://script.google.com/macros/s/.../exec'));
+    var srv=h('details',{style:'margin:0 0 8px'+(GAS.url?';display:none':''),open:!GAS.url},h('summary',{style:'cursor:pointer;color:var(--muted);font-size:14px'},T('Server')),inp(T('Server address (Apps Script)'),'url',GAS.url,'url','https://script.google.com/macros/s/.../exec'));
     box.append(srv);
     if(mode==='login'){
       box.append(inp('Email','email',email,'email'),inp(T('Password'),'password','','pw'),
