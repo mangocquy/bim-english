@@ -2509,9 +2509,11 @@ function applyLib(units){
     return o;
   });});
   moves.forEach(function(m){
-    var tu=units.filter(function(u){return unitNoOf(u)===m.to;})[0];if(!tu)return;
-    var idx=-1;tu.lessons.forEach(function(l,i){if(idx<0&&l.kind===m.kind&&lessonTier(l,i)===m.cls)idx=i;});
-    if(idx<0)return;
+    var tu=units.filter(function(u){return unitNoOf(u)===m.to;})[0],idx=-1;
+    function find(u){var k=-1;if(u)u.lessons.forEach(function(l,i){if(k<0&&l.kind!=='dialogue'&&lessonTier(l,i)===m.cls)k=i;});return k;}
+    idx=find(tu);
+    if(idx<0){tu=units.filter(function(u){return unitNoOf(u)===m.from;})[0];idx=find(tu);} /* no suitable lesson there: keep the item where it was */
+    if(idx<0||!tu)return;
     var tl=tu.lessons[idx],nk=tl.id+':'+m.item[0];
     TIER_OF[nk]=TS[m.cls];if(EX_TIER[m.ok]&&!EX_TIER[nk])EX_TIER[nk]=EX_TIER[m.ok];
     tu.lessons[idx]=Object.assign({},tl,{items:(tl.items||[]).concat([m.item])});
@@ -2572,7 +2574,7 @@ function quickPick(r,can){
   var ds=h('select',{'aria-label':T('Department'),style:base+RED+';cursor:pointer'},[['all',T('General')]].concat(cfg.depts.map(function(d){return [d.id,d.name];})).map(function(o){
     return h('option',{value:o[0],selected:o[0]===r.dept,disabled:o[0]!==r.dept&&mine.indexOf(o[0])<0},o[1]);}));
   var cs=h('select',{'aria-label':T('Class'),style:base+BLUE+';cursor:pointer'},[['junior','Junior'],['senior','Senior'],['coor','Coor']].map(function(o){return h('option',{value:o[0],selected:o[0]===r.cls},o[1]);}));
-  var kz=r.type==='it'?(r.kind==='phrase'?[3,4]:[1,2]):(r.type==='dl'?[1,2,3,4,5]:[1,2,3,4,5]);
+  var kz=r.type==='it'?[1,2,3,4]:[1,2,3,4,5];
   var GREEN='color:#047857;border:1.5px solid #047857;background:rgba(4,120,87,.08)';
   var zs=h('select',{'aria-label':T('Area'),style:base+GREEN+';cursor:pointer'},[1,2,3,4,5].map(function(n){return h('option',{value:String(n),selected:n===r.zone,disabled:n!==r.zone&&kz.indexOf(n)<0},zoneName(n));}));
   function apply(f,sel,old){
@@ -3030,7 +3032,7 @@ function gasMenu(){
   document.body.append(sh);
 }
 
-if(location.hash==='#bimdebug'){window.__bim={unitsRaw:function(){return UNITS_RAW;},makeWebSpeech:makeWebSpeech,unitsApplied:function(){return UNITS;},preloadVoices:preloadVoices,assignVoices:assignVoices,slotVoice:slotVoice,voicesReset:function(){VOICES_READY=false;},libDelete:libDelete,libRows:libRows,libSave:libSave,renderLibrary:renderLibrary,libUI:libUI,libMapRef:function(){return libMap;},rebuildUnits:rebuildUnits,READ:function(){return READ_BANK;},WRITE:function(){return WRITE_BANK;},migrateDepts:migrateDepts,canEditDept:canEditDept,isTeacher:isTeacher,myDepts:myDepts,roleName:roleName,renderEditor:renderEditor,contribRef:function(){return contrib;},recompute:recompute,canEditContent:canEditContent,applyMyRole:applyMyRole,setRoles:function(m){rolesMap=m;},getRoles:function(){return rolesMap;},cap:cap,cfgRef:function(){return cfg;},renderAdmin:renderAdmin,viewEl:viewEl,saveCfgStub:function(f){saveCfg=f;},setGas:function(f){gasCall=f;},GAS:GAS,loadAudio:gasLoadAudio,pack:function(){return AUDIO_PACK;},h:h,startExam:(typeof startExam==='function'?startExam:null),sfx:sfx,SFX:SFX,startLesson:startLesson,buildLesson:buildLesson,buildExam:buildExam,UNITS:function(){return UNITS;},S:function(){return S;},allItems:allItems,L:function(){return L;},EX:function(){return EX;},skillPool:skillPool,itemTier:itemTier,TIER_OF:TIER_OF,EX_TIER:EX_TIER,startSkill:startSkill,say:say,sayWait:sayWait,stopAll:stopAll,PIPER:PIPER,cap:cap,REPORTS:REPORTS,renderReports:renderReports,renderExamQ:(typeof renderExamQ==='function'?renderExamQ:null)};}
+if(location.hash==='#bimdebug'){window.__bim={unitsRaw:function(){return UNITS_RAW;},skillPoolRef:function(){return skillPool;},makeWebSpeech:makeWebSpeech,unitsApplied:function(){return UNITS;},preloadVoices:preloadVoices,assignVoices:assignVoices,slotVoice:slotVoice,voicesReset:function(){VOICES_READY=false;},libDelete:libDelete,libRows:libRows,libSave:libSave,renderLibrary:renderLibrary,libUI:libUI,libMapRef:function(){return libMap;},rebuildUnits:rebuildUnits,READ:function(){return READ_BANK;},WRITE:function(){return WRITE_BANK;},migrateDepts:migrateDepts,canEditDept:canEditDept,isTeacher:isTeacher,myDepts:myDepts,roleName:roleName,renderEditor:renderEditor,contribRef:function(){return contrib;},recompute:recompute,canEditContent:canEditContent,applyMyRole:applyMyRole,setRoles:function(m){rolesMap=m;},getRoles:function(){return rolesMap;},cap:cap,cfgRef:function(){return cfg;},renderAdmin:renderAdmin,viewEl:viewEl,saveCfgStub:function(f){saveCfg=f;},setGas:function(f){gasCall=f;},GAS:GAS,loadAudio:gasLoadAudio,pack:function(){return AUDIO_PACK;},h:h,startExam:(typeof startExam==='function'?startExam:null),sfx:sfx,SFX:SFX,startLesson:startLesson,buildLesson:buildLesson,buildExam:buildExam,UNITS:function(){return UNITS;},S:function(){return S;},allItems:allItems,L:function(){return L;},EX:function(){return EX;},skillPool:skillPool,itemTier:itemTier,TIER_OF:TIER_OF,EX_TIER:EX_TIER,startSkill:startSkill,say:say,sayWait:sayWait,stopAll:stopAll,PIPER:PIPER,cap:cap,REPORTS:REPORTS,renderReports:renderReports,renderExamQ:(typeof renderExamQ==='function'?renderExamQ:null)};}
 render();
 (function(){var c=document.getElementById('chipWho');if(c)c.addEventListener('click',function(){if(GAS.active)gasMenu();else if(!inCloud())gasOpenLogin();});})();
 gasBoot().then(function(){initCloud();if(!inCloud()&&location.hash!=='#bimdebug')gasOpenLogin(true);if(GAS.active)gasLoadAudio(curCls()).then(function(ok){if(ok&&typeof render==='function'){try{render();}catch(e){}}});});
