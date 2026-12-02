@@ -692,23 +692,38 @@ function subscribeBoard(){
 function makeWebSpeech(){
   var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
   if(!SR)return null;
-  var rec=null,hp=[],hf=[],hs=[];
+  var rec=null,hp=[],hf=[],hs=[],active=false,timer=null,started=false,failStart=null,lastBegin=0;
+  var SILENCE_MS=3000,FIRST_MS=6000; /* stop 3 s after the last sound; allow 6 s to begin speaking */
   function emit(list,v){list.forEach(function(f){try{f(v);}catch(e){}});}
+  function arm(ms){clearTimeout(timer);timer=setTimeout(function(){active=false;try{if(rec)rec.stop();}catch(e){}},ms);}
+  function make(){
+    rec=new SR();rec.lang='en-US';rec.interimResults=true;rec.continuous=true;
+    rec.onspeechstart=function(){if(active)arm(SILENCE_MS);};
+    rec.onresult=function(e){
+      if(active)arm(SILENCE_MS);
+      var fin='',part='';
+      for(var i=e.resultIndex;i<e.results.length;i++){var r=e.results[i];if(r.isFinal)fin+=r[0].transcript;else part+=r[0].transcript;}
+      if(part)emit(hp,{text:part});
+      if(fin)emit(hf,{text:fin});
+    };
+    rec.onerror=function(e){
+      if(e.error==='no-speech'||e.error==='aborted')return; /* onend decides whether to keep going */
+      active=false;clearTimeout(timer);emit(hs,{state:'idle',reason:e.error});
+      if(failStart){var f=failStart;failStart=null;f({code:e.error==='not-allowed'||e.error==='service-not-allowed'?'not_granted':e.error});}
+    };
+    rec.onend=function(){
+      if(active&&Date.now()-lastBegin>400){try{make();lastBegin=Date.now();rec.start();return;}catch(x){}} /* the browser ended the session early: keep listening without resetting the text */
+      clearTimeout(timer);started=false;emit(hs,{state:'idle'});
+    };
+    return rec;
+  }
   return {
     start:function(){return new Promise(function(res,rej){
-      rec=new SR();rec.lang='en-US';rec.interimResults=true;rec.continuous=false;
-      rec.onstart=function(){emit(hs,{state:'listening'});res();};
-      rec.onresult=function(e){
-        var fin='',part='';
-        for(var i=e.resultIndex;i<e.results.length;i++){var r=e.results[i];if(r.isFinal)fin+=r[0].transcript;else part+=r[0].transcript;}
-        if(part)emit(hp,{text:part});
-        if(fin)emit(hf,{text:fin});
-      };
-      rec.onerror=function(e){emit(hs,{state:'idle',reason:e.error});rej({code:e.error==='not-allowed'||e.error==='service-not-allowed'?'not_granted':e.error});};
-      rec.onend=function(){emit(hs,{state:'idle'});};
-      try{rec.start();}catch(x){rej(x);}
+      active=true;started=false;failStart=rej;make();lastBegin=Date.now();
+      rec.onstart=function(){if(!started){started=true;failStart=null;emit(hs,{state:'listening'});arm(FIRST_MS);res();}};
+      try{rec.start();}catch(x){active=false;rej(x);}
     });},
-    stop:function(){try{if(rec)rec.stop();}catch(e){}return Promise.resolve();},
+    stop:function(){active=false;clearTimeout(timer);try{if(rec)rec.stop();}catch(e){}return Promise.resolve();},
     onPartial:function(f){hp.push(f);},onFinal:function(f){hf.push(f);},onState:function(f){hs.push(f);}
   };
 }
@@ -3014,7 +3029,7 @@ function gasMenu(){
   document.body.append(sh);
 }
 
-if(location.hash==='#bimdebug'){window.__bim={unitsRaw:function(){return UNITS_RAW;},unitsApplied:function(){return UNITS;},preloadVoices:preloadVoices,assignVoices:assignVoices,slotVoice:slotVoice,voicesReset:function(){VOICES_READY=false;},libDelete:libDelete,libRows:libRows,libSave:libSave,renderLibrary:renderLibrary,libUI:libUI,libMapRef:function(){return libMap;},rebuildUnits:rebuildUnits,READ:function(){return READ_BANK;},WRITE:function(){return WRITE_BANK;},migrateDepts:migrateDepts,canEditDept:canEditDept,isTeacher:isTeacher,myDepts:myDepts,roleName:roleName,renderEditor:renderEditor,contribRef:function(){return contrib;},recompute:recompute,canEditContent:canEditContent,applyMyRole:applyMyRole,setRoles:function(m){rolesMap=m;},getRoles:function(){return rolesMap;},cap:cap,cfgRef:function(){return cfg;},renderAdmin:renderAdmin,viewEl:viewEl,saveCfgStub:function(f){saveCfg=f;},setGas:function(f){gasCall=f;},GAS:GAS,loadAudio:gasLoadAudio,pack:function(){return AUDIO_PACK;},h:h,startExam:(typeof startExam==='function'?startExam:null),sfx:sfx,SFX:SFX,startLesson:startLesson,buildLesson:buildLesson,buildExam:buildExam,UNITS:function(){return UNITS;},S:function(){return S;},allItems:allItems,L:function(){return L;},EX:function(){return EX;},skillPool:skillPool,itemTier:itemTier,TIER_OF:TIER_OF,EX_TIER:EX_TIER,startSkill:startSkill,say:say,sayWait:sayWait,stopAll:stopAll,PIPER:PIPER,cap:cap,REPORTS:REPORTS,renderReports:renderReports,renderExamQ:(typeof renderExamQ==='function'?renderExamQ:null)};}
+if(location.hash==='#bimdebug'){window.__bim={unitsRaw:function(){return UNITS_RAW;},makeWebSpeech:makeWebSpeech,unitsApplied:function(){return UNITS;},preloadVoices:preloadVoices,assignVoices:assignVoices,slotVoice:slotVoice,voicesReset:function(){VOICES_READY=false;},libDelete:libDelete,libRows:libRows,libSave:libSave,renderLibrary:renderLibrary,libUI:libUI,libMapRef:function(){return libMap;},rebuildUnits:rebuildUnits,READ:function(){return READ_BANK;},WRITE:function(){return WRITE_BANK;},migrateDepts:migrateDepts,canEditDept:canEditDept,isTeacher:isTeacher,myDepts:myDepts,roleName:roleName,renderEditor:renderEditor,contribRef:function(){return contrib;},recompute:recompute,canEditContent:canEditContent,applyMyRole:applyMyRole,setRoles:function(m){rolesMap=m;},getRoles:function(){return rolesMap;},cap:cap,cfgRef:function(){return cfg;},renderAdmin:renderAdmin,viewEl:viewEl,saveCfgStub:function(f){saveCfg=f;},setGas:function(f){gasCall=f;},GAS:GAS,loadAudio:gasLoadAudio,pack:function(){return AUDIO_PACK;},h:h,startExam:(typeof startExam==='function'?startExam:null),sfx:sfx,SFX:SFX,startLesson:startLesson,buildLesson:buildLesson,buildExam:buildExam,UNITS:function(){return UNITS;},S:function(){return S;},allItems:allItems,L:function(){return L;},EX:function(){return EX;},skillPool:skillPool,itemTier:itemTier,TIER_OF:TIER_OF,EX_TIER:EX_TIER,startSkill:startSkill,say:say,sayWait:sayWait,stopAll:stopAll,PIPER:PIPER,cap:cap,REPORTS:REPORTS,renderReports:renderReports,renderExamQ:(typeof renderExamQ==='function'?renderExamQ:null)};}
 render();
 (function(){var c=document.getElementById('chipWho');if(c)c.addEventListener('click',function(){if(GAS.active)gasMenu();else if(!inCloud())gasOpenLogin();});})();
 gasBoot().then(function(){initCloud();if(!inCloud()&&location.hash!=='#bimdebug')gasOpenLogin(true);if(GAS.active)gasLoadAudio(curCls()).then(function(ok){if(ok&&typeof render==='function'){try{render();}catch(e){}}});});
