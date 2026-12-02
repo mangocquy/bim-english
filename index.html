@@ -96,9 +96,8 @@ main{flex:1;padding-bottom:64px}
 /* lesson overlay */
 #lesson{position:fixed;inset:0;z-index:20;background-color:var(--paper);display:none;flex-direction:column}
 #lesson.on{display:flex}
-.skmv{position:absolute;top:14px;right:16px;display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)}
+.skmv{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted);margin:0 0 0 auto}
 .skmv select{padding:6px 8px;border:1.5px solid var(--ink);border-radius:8px;background:var(--card);font:inherit;color:var(--ink)}
-@media (max-width:1100px){.skmv{position:static;margin:0 auto;max-width:720px;width:100%;padding:0 16px;box-sizing:border-box;justify-content:flex-end}}
 .ltop{display:flex;align-items:center;gap:14px;padding:14px 16px;max-width:720px;width:100%;margin:0 auto}
 .x{width:40px;height:40px;border:1.5px solid var(--ink);border-radius:50%;background:var(--card);font-size:20px;line-height:1}
 .stage{flex:1;overflow:auto;padding:8px 16px 24px;max-width:720px;width:100%;margin:0 auto}
@@ -1760,7 +1759,6 @@ function frame(body,footer){
       h('div',{class:'bar',role:'progressbar','aria-valuenow':pct,'aria-valuemin':0,'aria-valuemax':100},h('i',{style:'width:'+pct+'%'})),
       (L.queue[0]&&!L.queue[0].info)?flagBtn(function(){return L.queue[0]?repFromEx(L.queue[0]):null;}):null,
       h('button',{type:'button',class:'x',id:'sfxBtn','aria-label':SFX.on?T('Turn off sounds'):T('Turn on sounds'),'aria-pressed':String(SFX.on),on:{click:function(e){sfxToggle(e.currentTarget);}}},SFX.on?'🔊':'🔇')),
-    skMover(L.queue[0]),
     h('div',{class:'stage'},body),footer);
 }
 function renderEx(){
@@ -1772,7 +1770,8 @@ function renderEx(){
   var skipable=!ex.info&&ex.type!=='dscript'&&ex.type!=='dlisten';
   var skipBtn=skipable?h('button',{type:'button',class:'skipbtn',id:'skip',on:{click:onSkip}},T('Skip')):null;
   var foot=h('div',{class:'foot',id:'foot'},h('div',{class:'in'},fb,go,skipBtn));
-  body.append(h('div',{class:'prompt'},(ex.skill?SK[ex.skill]+' · ':'')+ex.prompt));
+  var prEl=h('div',{class:'prompt'},(ex.skill?SK[ex.skill]+' · ':'')+ex.prompt),mvEl=skMover(ex);
+  body.append(mvEl?h('div',{style:'display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap'},prEl,mvEl):prEl);
   if(ex.type==='mcq'||ex.type==='listen'||ex.type==='dq')buildChoice(body,ex);
   else if(ex.type==='dict'||ex.type==='type')buildTyped(body,ex);
   else if(ex.type==='wr')buildWrite(body,ex);
