@@ -759,6 +759,34 @@ function sgVoice(g){
   for(var i=0;i<vs.length;i++)if(re.test(vs[i].name))return vs[i];
   return vs[0];
 }
+function inVoices(){try{return speechSynthesis.getVoices().filter(function(v){return /^en[-_]IN/i.test(v.lang);});}catch(e){return [];}}
+/* four online voices: Singapore female/male, India female/male. Each dialogue gives its speakers different ones. */
+function slotVoice(slot){
+  var vs=slot.slice(0,2)==='sg'?sgVoices():inVoices();if(!vs.length)return null;
+  var re=slot.charAt(2)==='m'?/wayne|prabhat|male/i:/luna|neerja|female/i;
+  for(var i=0;i<vs.length;i++)if(re.test(vs[i].name))return vs[i];
+  return vs[0];
+}
+var VOICE_PREF={'Mr Tan':'sgm','Ms Lim':'sgf','Priya':'inf','Wei Ming':'inm','Hung':'inm'};
+var DLG_VOICE={};
+function assignVoices(lines){
+  var avail=['sgf','sgm','inf','inm'].filter(function(sl,i,a){var v=slotVoice(sl);return v&&a.slice(0,i).every(function(o){return slotVoice(o)!==v;});});
+  var map={},used={};
+  (lines||[]).forEach(function(ln){
+    var w=ln.who;if(!w||map[w]||w==='Learner')return;
+    var g=(SPEAKERS[w]||{g:'f'}).g,pref=VOICE_PREF[w],pick=null;
+    var free=avail.filter(function(sl){return !used[sl];});
+    if(pref&&free.indexOf(pref)>=0)pick=pref;
+    if(!pick)pick=free.filter(function(sl){return sl.charAt(2)===g;})[0]||avail.filter(function(sl){return sl.charAt(2)===g;})[0]||free[0]||avail[0]||null;
+    if(pick){map[w]=pick;used[pick]=1;}
+  });
+  return map;
+}
+function speakerVoice(who){
+  if(!who)return null;var sl=DLG_VOICE[who]||VOICE_PREF[who];
+  var v=sl&&slotVoice(sl);if(v)return v;
+  var g=SPEAKERS[who]?SPEAKERS[who].g:'f';return sgVoice(g);
+}
 function sysVoice(){
   if(S.voice==='sg'||S.voice==='auto'||!S.voice){var sv=sgVoice('f');if(sv)return sv;}
   var vs=enVoices();
@@ -875,7 +903,7 @@ function preloadVoices(){
     try{speechSynthesis.speak(u);}catch(e){fin=true;then(false);}
   }
   function go(){
-    var vs=[sgVoice('f'),sgVoice('m')].filter(function(v,i,a){return v&&a.indexOf(v)===i;});
+    var vs=['sgf','sgm','inf','inm'].map(slotVoice).filter(function(v,i,a){return v&&a.indexOf(v)===i;});
     if(!sgVoices().length){
       if(tries++<12){setTimeout(go,500);return;}
       VOICES_BUSY=false;VOICES_READY=true;
@@ -898,7 +926,7 @@ function saySystemWait(text,rate,who){
       if(!('speechSynthesis' in window)){res();return;}
       var u=new SpeechSynthesisUtterance(text),v=sysVoice(),sp=who?SPEAKERS[who]:null;
       var auto=(S.voice==='auto'||!S.voice),sgv=null;
-      if(S.voice==='sg'||auto)sgv=sgVoice(sp?sp.g:'f');
+      if(S.voice==='sg'||auto)sgv=who?speakerVoice(who):sgVoice('f');
       if(sgv)v=sgv;
       else if(sp&&!(S.voice&&String(S.voice).indexOf('sys:')===0)){var vs=enVoices();if(vs.length)v=vs[sp.idx%Math.min(vs.length,4)];}
       if(v){u.voice=v;u.lang=v.lang;}else u.lang='en-US';
@@ -935,7 +963,7 @@ function sayWait(text,rate,isPre,who){
 }
 // Plays a whole dialogue turn by turn; onLine(i) reports the current speaker, onLine(-1) the end.
 function playDialogue(d,rate,onLine,from){
-  stopAll();var my=gapId,i=from||0;
+  stopAll();var my=gapId,i=from||0;DLG_VOICE=assignVoices(d.lines);
   function step(){
     if(my!==gapId)return Promise.resolve();
     if(i>=d.lines.length){if(onLine)onLine(-1);return Promise.resolve();}
@@ -2929,7 +2957,7 @@ function gasMenu(){
   document.body.append(sh);
 }
 
-if(location.hash==='#bimdebug'){window.__bim={preloadVoices:preloadVoices,voicesReset:function(){VOICES_READY=false;},libDelete:libDelete,libRows:libRows,libSave:libSave,renderLibrary:renderLibrary,libUI:libUI,libMapRef:function(){return libMap;},rebuildUnits:rebuildUnits,READ:function(){return READ_BANK;},WRITE:function(){return WRITE_BANK;},migrateDepts:migrateDepts,canEditDept:canEditDept,isTeacher:isTeacher,myDepts:myDepts,roleName:roleName,renderEditor:renderEditor,contribRef:function(){return contrib;},recompute:recompute,canEditContent:canEditContent,applyMyRole:applyMyRole,setRoles:function(m){rolesMap=m;},getRoles:function(){return rolesMap;},cap:cap,cfgRef:function(){return cfg;},renderAdmin:renderAdmin,viewEl:viewEl,saveCfgStub:function(f){saveCfg=f;},setGas:function(f){gasCall=f;},GAS:GAS,loadAudio:gasLoadAudio,pack:function(){return AUDIO_PACK;},h:h,startExam:(typeof startExam==='function'?startExam:null),sfx:sfx,SFX:SFX,startLesson:startLesson,buildLesson:buildLesson,buildExam:buildExam,UNITS:function(){return UNITS;},S:function(){return S;},allItems:allItems,L:function(){return L;},EX:function(){return EX;},skillPool:skillPool,itemTier:itemTier,TIER_OF:TIER_OF,EX_TIER:EX_TIER,startSkill:startSkill,say:say,sayWait:sayWait,stopAll:stopAll,PIPER:PIPER,cap:cap,REPORTS:REPORTS,renderReports:renderReports,renderExamQ:(typeof renderExamQ==='function'?renderExamQ:null)};}
+if(location.hash==='#bimdebug'){window.__bim={preloadVoices:preloadVoices,assignVoices:assignVoices,slotVoice:slotVoice,voicesReset:function(){VOICES_READY=false;},libDelete:libDelete,libRows:libRows,libSave:libSave,renderLibrary:renderLibrary,libUI:libUI,libMapRef:function(){return libMap;},rebuildUnits:rebuildUnits,READ:function(){return READ_BANK;},WRITE:function(){return WRITE_BANK;},migrateDepts:migrateDepts,canEditDept:canEditDept,isTeacher:isTeacher,myDepts:myDepts,roleName:roleName,renderEditor:renderEditor,contribRef:function(){return contrib;},recompute:recompute,canEditContent:canEditContent,applyMyRole:applyMyRole,setRoles:function(m){rolesMap=m;},getRoles:function(){return rolesMap;},cap:cap,cfgRef:function(){return cfg;},renderAdmin:renderAdmin,viewEl:viewEl,saveCfgStub:function(f){saveCfg=f;},setGas:function(f){gasCall=f;},GAS:GAS,loadAudio:gasLoadAudio,pack:function(){return AUDIO_PACK;},h:h,startExam:(typeof startExam==='function'?startExam:null),sfx:sfx,SFX:SFX,startLesson:startLesson,buildLesson:buildLesson,buildExam:buildExam,UNITS:function(){return UNITS;},S:function(){return S;},allItems:allItems,L:function(){return L;},EX:function(){return EX;},skillPool:skillPool,itemTier:itemTier,TIER_OF:TIER_OF,EX_TIER:EX_TIER,startSkill:startSkill,say:say,sayWait:sayWait,stopAll:stopAll,PIPER:PIPER,cap:cap,REPORTS:REPORTS,renderReports:renderReports,renderExamQ:(typeof renderExamQ==='function'?renderExamQ:null)};}
 render();
 (function(){var c=document.getElementById('chipWho');if(c)c.addEventListener('click',function(){if(GAS.active)gasMenu();else if(!inCloud())gasOpenLogin();});})();
 gasBoot().then(function(){initCloud();if(!inCloud()&&location.hash!=='#bimdebug')gasOpenLogin(true);if(GAS.active)gasLoadAudio(curCls()).then(function(ok){if(ok&&typeof render==='function'){try{render();}catch(e){}}});});
