@@ -531,7 +531,7 @@ function applyMyRole(){
   gasLoadAudio(r).then(function(ok){if(ok)try{render();}catch(e){}});
 }
 var DEFAULT_DEPTS=[{id:'arch',name:'Arch'},{id:'cns',name:'CnS & Prefab'},{id:'mep',name:'MEP HVAC'}];
-var cfg={depts:[],mods:{},pend:{},teach:{},pendT:{},seeded:false,admin:''},contrib={docs:{}},legacy=[],shared={items:[],ready:false},nameCache={};
+var cfg={depts:[],mods:{},pend:{},teach:{},pendT:{},seeded:false,deptsV:0,admin:''},contrib={docs:{}},legacy=[],shared={items:[],ready:false},nameCache={};
 function deptName(id){if(!id||id==='all')return T('General');for(var i=0;i<cfg.depts.length;i++)if(cfg.depts[i].id===id)return cfg.depts[i].name;return T('Other');}
 function myDepts(){
   if(cap.owner||isTeacher())return ['all'].concat(cfg.depts.map(function(d){return d.id;}));
@@ -582,7 +582,7 @@ function subscribeShared(){
   if(!cap.db)return;
   try{
     cap.db.collection('config').onSnapshot(function(snap){
-      snapDocs(snap).forEach(function(d){if((d.id||'')==='roles'){var o2=typeof d.data==='function'?d.data():d;rolesMap=(o2&&o2.roles&&typeof o2.roles==='object')?o2.roles:{};}if((d.id||'')==='main'){var o=typeof d.data==='function'?d.data():d;cfg={depts:Array.isArray(o.depts)?o.depts:[],mods:(o.mods&&typeof o.mods==='object')?o.mods:{},pend:(o.pend&&typeof o.pend==='object')?o.pend:{},teach:(o.teach&&typeof o.teach==='object')?o.teach:{},pendT:(o.pendT&&typeof o.pendT==='object')?o.pendT:{},seeded:!!o.seeded,admin:o.admin||''};}});
+      snapDocs(snap).forEach(function(d){if((d.id||'')==='roles'){var o2=typeof d.data==='function'?d.data():d;rolesMap=(o2&&o2.roles&&typeof o2.roles==='object')?o2.roles:{};}if((d.id||'')==='main'){var o=typeof d.data==='function'?d.data():d;cfg={depts:Array.isArray(o.depts)?o.depts:[],mods:(o.mods&&typeof o.mods==='object')?o.mods:{},pend:(o.pend&&typeof o.pend==='object')?o.pend:{},teach:(o.teach&&typeof o.teach==='object')?o.teach:{},pendT:(o.pendT&&typeof o.pendT==='object')?o.pendT:{},seeded:!!o.seeded,deptsV:o.deptsV||0,admin:o.admin||''};}});
       cfgLoaded=true;ensureAdmin();applyMyRole();recompute();
     },function(){});
     cap.db.collection('contrib').onSnapshot(function(snap){
@@ -592,13 +592,23 @@ function subscribeShared(){
     readDoc('shared/words').then(function(d){legacy=(d&&Array.isArray(d.items))?d.items:[];recompute();}).catch(function(){});
   }catch(e){}
 }
+/* make sure the three fixed departments exist; an earlier hand-made "C&S" becomes "CnS & Prefab" and keeps its HODs */
+function migrateDepts(){
+  var out=cfg.depts.slice(),keys={arch:['arch','archi','architecture'],cns:['cs','cns','cnsprefab','csprefab'],mep:['mep','mephvac']};
+  DEFAULT_DEPTS.forEach(function(dd){
+    var idx=-1;out.forEach(function(d,i){if(idx<0&&(d.id===dd.id||keys[dd.id].indexOf(String(d.name||'').toLowerCase().replace(/[^a-z]/g,''))>=0))idx=i;});
+    if(idx<0)out.push({id:dd.id,name:dd.name});
+    else if(out[idx].name!==dd.name)out[idx]=Object.assign({},out[idx],{name:dd.name});
+  });
+  return out;
+}
 function ensureAdmin(){
   if(!(cap.owner&&cap.uid&&cfgLoaded))return;
-  var seed=!cfg.seeded&&!cfg.depts.length;
-  if(cfg.admin!==cap.uid||seed)saveCfg({depts:seed?DEFAULT_DEPTS.slice():cfg.depts,mods:cfg.mods}).catch(function(){});
+  var mig=cfg.deptsV!==2;
+  if(cfg.admin!==cap.uid||mig)saveCfg({depts:mig?migrateDepts():cfg.depts,mods:cfg.mods}).catch(function(){});
 }
 function saveCfg(next){
-  var m={depts:next.depts,mods:next.mods,pend:next.pend!==undefined?next.pend:(cfg.pend||{}),teach:next.teach!==undefined?next.teach:(cfg.teach||{}),pendT:next.pendT!==undefined?next.pendT:(cfg.pendT||{}),seeded:true,admin:cap.uid};
+  var m={depts:next.depts,mods:next.mods,pend:next.pend!==undefined?next.pend:(cfg.pend||{}),teach:next.teach!==undefined?next.teach:(cfg.teach||{}),pendT:next.pendT!==undefined?next.pendT:(cfg.pendT||{}),seeded:true,deptsV:2,admin:cap.uid};
   return Promise.resolve(cap.db.doc('config/main').set(Object.assign({at:Date.now()},m))).then(function(){cfg=m;recompute();});
 }
 function saveContrib(uid,patch){
@@ -2675,7 +2685,7 @@ function gasMenu(){
   document.body.append(sh);
 }
 
-if(location.hash==='#bimdebug'){window.__bim={canEditDept:canEditDept,isTeacher:isTeacher,myDepts:myDepts,roleName:roleName,renderEditor:renderEditor,contribRef:function(){return contrib;},recompute:recompute,canEditContent:canEditContent,applyMyRole:applyMyRole,setRoles:function(m){rolesMap=m;},getRoles:function(){return rolesMap;},cap:cap,cfgRef:function(){return cfg;},renderAdmin:renderAdmin,viewEl:viewEl,saveCfgStub:function(f){saveCfg=f;},setGas:function(f){gasCall=f;},GAS:GAS,loadAudio:gasLoadAudio,pack:function(){return AUDIO_PACK;},h:h,startExam:(typeof startExam==='function'?startExam:null),sfx:sfx,SFX:SFX,startLesson:startLesson,buildLesson:buildLesson,buildExam:buildExam,UNITS:function(){return UNITS;},S:function(){return S;},allItems:allItems,L:function(){return L;},EX:function(){return EX;},skillPool:skillPool,itemTier:itemTier,TIER_OF:TIER_OF,EX_TIER:EX_TIER,startSkill:startSkill,say:say,sayWait:sayWait,stopAll:stopAll,PIPER:PIPER,cap:cap,REPORTS:REPORTS,renderReports:renderReports,renderExamQ:(typeof renderExamQ==='function'?renderExamQ:null)};}
+if(location.hash==='#bimdebug'){window.__bim={migrateDepts:migrateDepts,canEditDept:canEditDept,isTeacher:isTeacher,myDepts:myDepts,roleName:roleName,renderEditor:renderEditor,contribRef:function(){return contrib;},recompute:recompute,canEditContent:canEditContent,applyMyRole:applyMyRole,setRoles:function(m){rolesMap=m;},getRoles:function(){return rolesMap;},cap:cap,cfgRef:function(){return cfg;},renderAdmin:renderAdmin,viewEl:viewEl,saveCfgStub:function(f){saveCfg=f;},setGas:function(f){gasCall=f;},GAS:GAS,loadAudio:gasLoadAudio,pack:function(){return AUDIO_PACK;},h:h,startExam:(typeof startExam==='function'?startExam:null),sfx:sfx,SFX:SFX,startLesson:startLesson,buildLesson:buildLesson,buildExam:buildExam,UNITS:function(){return UNITS;},S:function(){return S;},allItems:allItems,L:function(){return L;},EX:function(){return EX;},skillPool:skillPool,itemTier:itemTier,TIER_OF:TIER_OF,EX_TIER:EX_TIER,startSkill:startSkill,say:say,sayWait:sayWait,stopAll:stopAll,PIPER:PIPER,cap:cap,REPORTS:REPORTS,renderReports:renderReports,renderExamQ:(typeof renderExamQ==='function'?renderExamQ:null)};}
 render();
 (function(){var c=document.getElementById('chipWho');if(c)c.addEventListener('click',function(){if(GAS.active)gasMenu();else if(!inCloud())gasOpenLogin();});})();
 gasBoot().then(function(){initCloud();if(!inCloud()&&location.hash!=='#bimdebug')gasOpenLogin(true);if(GAS.active)gasLoadAudio(curCls()).then(function(ok){if(ok&&typeof render==='function'){try{render();}catch(e){}}});});
