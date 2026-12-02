@@ -2508,7 +2508,8 @@ function appReload(){
 }
 function gasCall(action,payload){
   var body=Object.assign({action:action,token:GAS.tok},payload||{});
-  return fetch(GAS.url,{method:'POST',body:JSON.stringify(body),redirect:'follow'}).then(function(r){return r.json();}).then(function(j){
+  var ctl=(typeof AbortController==='function')?new AbortController():null,tmo=ctl?setTimeout(function(){try{ctl.abort();}catch(e){}},action==='audioPut'?180000:45000):0;
+  return fetch(GAS.url,{method:'POST',body:JSON.stringify(body),redirect:'follow',signal:ctl?ctl.signal:undefined}).then(function(r){clearTimeout(tmo);return r.json();},function(e){clearTimeout(tmo);throw e;}).then(function(j){
     if(j&&j.code==='auth'&&GAS.active&&action!=='login'){gasLogout();}
     return j;
   });
@@ -2654,7 +2655,7 @@ function gasOpenLogin(force){
         h('div',{class:'row'},h('button',{type:'button',class:'go',on:{click:function(){go('reset',{email:email,code:val('code'),password:box.querySelector('[data-k=pw]').value},function(){mode='login';msg=T('Password changed. Please sign in.');paint();});}}},T('Change password'))));
     }
     box.append(h('p',{class:'heard',role:'status',style:'margin:10px 0 0'},msg),
-      force?null:h('div',{class:'row'},h('button',{type:'button',class:'ghostbtn',on:{click:function(){sh.remove();}}},T('Close'))));
+      h('div',{class:'row',style:force?'display:none':''},h('button',{type:'button',class:'ghostbtn',on:{click:function(){sh.remove();}}},T('Close'))));
     if(u){var a=box.querySelector('[data-k=url]'),b=box.querySelector('[data-k=email]'),c=box.querySelector('[data-k=name]');if(a)a.value=u.u;if(b)b.value=u.e;if(c)c.value=u.n;}
   }
   function setUrl(){var v=val('url');if(v){GAS.url=v;try{localStorage.setItem('bim-gas-url',v);}catch(e){}}}
