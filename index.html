@@ -1331,7 +1331,7 @@ function glossPass(it){
   if(glossF==='miss'&&!S.review[it.k])return false;
   return true;
 }
-var glossPage=0,GLOSS_PAGE=30;
+var glossPage=0,GLOSS_PAGE=10;
 function paintGloss(){
   var list=glossListEl;if(!list)return;
   list.textContent='';
@@ -2527,7 +2527,7 @@ function applyLib(units){
   return units;
 }
 var libUI={skill:'words',level:'',cls:'',dept:'',q:'',page:0,deleted:false,open:null,msg:''};
-var LIB_PAGE=30;
+var LIB_PAGE=10;
 var TRASH_MS=7*24*3600*1000;
 function zoneName(n){var u=UNITS_RAW.filter(function(x){return unitNoOf(x)===n;})[0];return u?u.title:'Area '+n;}
 function unitNoOf(u){var m=/^u(\d)$/.exec(u.id||'');return m?+m[1]:0;}
