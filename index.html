@@ -2608,9 +2608,11 @@ function libEditor(row){
   else{f.prompt=inp(e.prompt!==undefined?e.prompt:b.prompt,'',3);f.vi=inp(e.vi!==undefined?e.vi:(b.vi||''),'',2);f.model=inp(e.model!==undefined?e.model:(b.model||''),'',4);f.keys=inp((e.keys||b.keys||[]).join(', '));f.min=inp(String(e.min||b.min||10));
     box.append(field(T('Writing task'),f.prompt),field(T('Vietnamese'),f.vi),field(T('Model answer'),f.model),field(T('Words to look for (comma separated)'),f.keys),field(T('Minimum words'),f.min));}
   var csel=h('select',{class:'inp'},[['junior','Junior'],['senior','Senior'],['coor','Coor']].map(function(c){return h('option',{value:c[0],selected:c[0]===row.cls},c[1]);}));
-  box.append(field(T('Class'),csel),field(T('Department'),dsel));
+  var zkz=row.type==='it'?[1,2,3,4]:[1,2,3,4,5];
+  var zsel=h('select',{class:'inp'},[1,2,3,4,5].map(function(n){return h('option',{value:String(n),selected:n===row.zone,disabled:n!==row.zone&&zkz.indexOf(n)<0},zoneName(n));}));
+  box.append(field(T('Class'),csel),field(T('Area'),zsel),field(T('Department'),dsel));
   var save=h('button',{type:'button',class:'go',style:'padding:8px 16px',on:{click:function(){
-    var out={dept:dsel.value,cls:csel.value};
+    var out={dept:dsel.value,cls:csel.value,zone:+zsel.value};
     if(row.type==='it'){
       if(!f.en.value.trim()||!f.vi.value.trim()){msg.textContent=T('English and Vietnamese are required.');return;}
       out.en=f.en.value.trim();out.vi=f.vi.value.trim();out.ex=f.ex.value.trim();
