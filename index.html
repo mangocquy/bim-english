@@ -820,7 +820,7 @@ function piperUrl(text,g){
     return PIPER.urls[k];
   });
 }
-function piperOn(text){return PIPER.st===2&&(S.voice==='auto'||!S.voice)&&!(HAS_PACK&&AUDIO_PACK[text]);}
+function piperOn(text){return PIPER.st===2&&!sgVoices().length&&(S.voice==='auto'||!S.voice)&&!(HAS_PACK&&AUDIO_PACK[text]);}
 function piperPlay(text,rate,g){
   var my=gapId;
   return piperUrl(text,g).then(function(u){
@@ -836,6 +836,7 @@ function say(text,rate){
   gapId++;fireStop();
   var t=pronounce(text),r=(rate||1)*(S.rate||1);
   if(HAS_PACK&&(S.voice==='auto'||!S.voice)&&playPack(text,r))return Promise.resolve();
+  if((S.voice==='auto'||!S.voice)&&sgVoices().length){saySystem(t,r);return Promise.resolve();}
   if(S.voice==='auto'||!S.voice){
     if(PIPER.st===0)piperInit();
     if(piperOn(text)){stopAll();piperPlay(t,r,'f').catch(function(){PIPER.st=-1;saySystem(t,r);});return Promise.resolve();}
@@ -879,6 +880,7 @@ function sayWait(text,rate,isPre,who){
       catch(e){res();}
     });
   }
+  if((S.voice==='auto'||!S.voice)&&sgVoices().length)return saySystemWait(t,r,who);
   if(S.voice==='auto'||!S.voice){
     if(PIPER.st===0)piperInit();
     var pg=who&&SPEAKERS[who]?(SPEAKERS[who].v||SPEAKERS[who].g):'f';
