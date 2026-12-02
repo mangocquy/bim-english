@@ -1393,20 +1393,30 @@ function optImgKey(o){
   if(!VI2EN){VI2EN={};allItems().forEach(function(i){if(i.kind==='vocab'&&!VI2EN[i.vi])VI2EN[i.vi]=i.en;});}
   var e=VI2EN[o];return e&&IMGS[imgKeyOf(e)]?imgKeyOf(e):'';
 }
-/* answer options: hovering one shows its picture in the free space beside the options */
+/* answer options: the picture follows the mouse while it is over an option, and goes when it leaves */
 function attachOptImg(b,wrap,key){
-  var on=false;
-  function show(){
-    on=true;getImg(key).then(function(d){
-      if(!d||!on)return;var p=popEl(),r=wrap.getBoundingClientRect(),vw=window.innerWidth,vh=window.innerHeight,x=r.right+18,room=vw-x-12;
-      p.onload=function(){if(room<220){placeImg(b);}};
-      if(room>=220){p.style.maxWidth=Math.min(560,room)+'px';p.style.maxHeight=Math.min(560,vh-100)+'px';p.src=d;p.style.display='block';p.style.left=x+'px';p.style.top=Math.max(70,r.top-6)+'px';}
-      else{p.style.maxWidth='min(420px,70vw)';p.style.maxHeight='min(300px,40vh)';p.src=d;p.style.display='block';placeImg(b);}
+  var on=false,cx=0,cy=0;
+  function put(){
+    var p=popEl();if(!on||p.style.display==='none')return;
+    var w=p.offsetWidth||300,hh=p.offsetHeight||300,vw=window.innerWidth,vh=window.innerHeight,x=cx+24,y=cy+24;
+    if(x+w>vw-8)x=Math.max(8,cx-w-24);
+    if(y+hh>vh-8)y=Math.max(8,vh-hh-8);
+    p.style.left=x+'px';p.style.top=y+'px';
+  }
+  function show(ev){
+    on=true;if(ev&&ev.clientX!=null){cx=ev.clientX;cy=ev.clientY;}
+    else{var r=b.getBoundingClientRect();cx=r.left+r.width/2;cy=r.top+r.height/2;}
+    getImg(key).then(function(d){
+      if(!d||!on)return;var p=popEl();p.style.maxWidth='min(380px,60vw)';p.style.maxHeight='min(380px,50vh)';
+      p.onload=put;p.src=d;p.style.display='block';put();
     });
   }
   function off(){on=false;hideImg();}
-  b.addEventListener('mouseenter',show);b.addEventListener('mouseleave',off);b.addEventListener('focus',show);b.addEventListener('blur',off);
-  b.addEventListener('touchstart',show,{passive:true});
+  b.addEventListener('mouseenter',show);
+  b.addEventListener('mousemove',function(ev){cx=ev.clientX;cy=ev.clientY;put();});
+  b.addEventListener('mouseleave',off);b.addEventListener('focus',function(){show(null);});b.addEventListener('blur',off);
+  b.addEventListener('click',off);
+  b.addEventListener('touchstart',function(ev){var t=ev.touches[0];show({clientX:t.clientX,clientY:t.clientY-120});},{passive:true});
 }
 function resizeJpeg(file){
   return new Promise(function(res,rej){
