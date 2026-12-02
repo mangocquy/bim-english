@@ -1387,15 +1387,44 @@ function attachImgHover(el,en){
   document.addEventListener('touchstart',function(e){if(on&&!el.contains(e.target))off();},{passive:true});
   return el;
 }
-var VI2EN=null;
-function optImgKey(o){
-  var k=imgKeyOf(o);if(IMGS[k])return k;
-  if(!VI2EN){VI2EN={};allItems().forEach(function(i){if(i.kind==='vocab'&&!VI2EN[i.vi])VI2EN[i.vi]=i.en;});}
-  var e=VI2EN[o];return e&&IMGS[imgKeyOf(e)]?imgKeyOf(e):'';
+var VI2EN=null,EN2IT=null;
+function vocMaps(){
+  if(VI2EN)return;VI2EN={};EN2IT={};
+  allItems().forEach(function(i){if(i.kind!=='vocab')return;if(!VI2EN[i.vi])VI2EN[i.vi]=i.en;var k=imgKeyOf(i.en);if(!EN2IT[k])EN2IT[k]=i;});
+}
+/* the English word an answer option stands for (the option itself, or the word its Vietnamese meaning belongs to) */
+function optWord(o){vocMaps();return EN2IT[imgKeyOf(o)]?o:(VI2EN[o]||'');}
+function optImgKey(o){var w=optWord(o);return w?imgKeyOf(w):'';}
+function uploadImg(key,file){
+  return resizeJpeg(file).then(function(d){return gasCall('imgPut',{key:key,data:d}).then(function(j){
+    if(!j||!j.ok)throw new Error((j&&j.error)||'fail');
+    IMGS[key]=j.ts;IMGDATA[key]={ts:j.ts,data:d};idbSet('img_'+key,IMGDATA[key]);return d;});});
+}
+/* small upload button inside an answer option, for people who may edit that word */
+function optUpload(b,o){
+  if(!GAS.active||!canEditContent())return;
+  var w=optWord(o);if(!w)return;
+  var it=EN2IT[imgKeyOf(w)],d=(libMap['it|'+it.k]||{}).dept||baseDept['it|'+it.k]||'all';
+  if(!canEditDept(d))return;
+  var key=imgKeyOf(w),file=h('input',{type:'file',accept:'image/*',style:'display:none','aria-hidden':'true',tabindex:'-1'});
+  var btn=h('span',{role:'button',tabindex:'-1',title:IMGS[key]?T('Change picture'):T('Add picture'),'aria-label':T('Add picture')+': '+w,
+    style:'position:absolute;right:10px;top:50%;transform:translateY(-50%);width:30px;height:30px;border:1.5px solid var(--ink);border-radius:8px;background:var(--card);display:grid;place-items:center;cursor:pointer',
+    html:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M21 16l-5-5-8 8"/></svg>'});
+  function stop(e){e.stopPropagation();}
+  btn.addEventListener('click',function(e){e.stopPropagation();e.preventDefault();hideImg();file.click();});
+  file.addEventListener('click',stop);
+  file.addEventListener('change',function(){
+    var f=file.files&&file.files[0];if(!f)return;
+    btn.style.opacity='.5';toast(T('Uploading...'));
+    uploadImg(key,f).then(function(){btn.style.opacity='';btn.title=T('Change picture');toast(T('Picture saved.'));})
+      .catch(function(){btn.style.opacity='';toast(T('Could not upload the picture.'));});
+    file.value='';
+  });
+  b.style.position='relative';b.append(btn,file);
 }
 /* answer options: the picture follows the mouse while it is over an option, and goes when it leaves */
-function attachOptImg(b,wrap,key){
-  var on=false,cx=0,cy=0;
+function attachOptImg(b,wrap,o){
+  var on=false,cx=0,cy=0,key='';
   function put(){
     var p=popEl();if(!on||p.style.display==='none')return;
     var w=p.offsetWidth||300,hh=p.offsetHeight||300,vw=window.innerWidth,vh=window.innerHeight,x=cx+24,y=cy+24;
@@ -1404,6 +1433,7 @@ function attachOptImg(b,wrap,key){
     p.style.left=x+'px';p.style.top=y+'px';
   }
   function show(ev){
+    key=optImgKey(o);if(!key||!IMGS[key])return;
     on=true;if(ev&&ev.clientX!=null){cx=ev.clientX;cy=ev.clientY;}
     else{var r=b.getBoundingClientRect();cx=r.left+r.width/2;cy=r.top+r.height/2;}
     getImg(key).then(function(d){
@@ -1422,7 +1452,7 @@ function resizeJpeg(file){
   return new Promise(function(res,rej){
     var url=URL.createObjectURL(file),im=new Image();
     im.onload=function(){
-      var sc=Math.min(1,800/Math.max(im.width,im.height)),w=Math.max(1,Math.round(im.width*sc)),hh=Math.max(1,Math.round(im.height*sc));
+      var sc=Math.min(1,600/Math.max(im.width,im.height)),w=Math.max(1,Math.round(im.width*sc)),hh=Math.max(1,Math.round(im.height*sc));
       var cv=document.createElement('canvas');cv.width=w;cv.height=hh;var cx=cv.getContext('2d');
       cx.fillStyle='#fff';cx.fillRect(0,0,w,hh);cx.drawImage(im,0,0,w,hh);
       var q=0.85,d=cv.toDataURL('image/jpeg',q);
@@ -1823,7 +1853,7 @@ function buildChoice(body,ex){
   var wrap=h('div',{class:'opts',role:'group','aria-label':T('Answer')});
   ex.options.forEach(function(o,i){
     var b=h('button',{type:'button',class:'opt','aria-pressed':false,on:{click:function(){choose(i);if(hasVoice()&&!/[\u00C0-\u1EF9]/.test(o))say(o);}}},h('kbd',null,String(i+1)),h('span',null,o));
-    var ik=optImgKey(o);if(ik)attachOptImg(b,wrap,ik);
+    attachOptImg(b,wrap,o);optUpload(b,o);
     wrap.append(b);
   });
   body.append(wrap);
