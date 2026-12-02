@@ -1820,6 +1820,7 @@ function renderEx(){
   frame(body,foot);
   if(ex.type==='listen')setTimeout(function(){say(ex.say);},250);
   if(ex.gap)setTimeout(function(){sayGap(ex.gap);},250);
+  if(ex.reveal&&hasVoice()&&PIPER.st>=1){try{piperUrl(pronounce(ex.reveal),'f').catch(function(){});}catch(e){}}
 }
 function stemEl(ex){
   var cls='stem'+(ex.long?' long':'')+(ex.blank?' blank':'');
@@ -1924,7 +1925,7 @@ function buildChoice(body,ex){
   if(ex.type==='dq'){var sc=h('div',{id:'dqscript',hidden:true,style:'margin-top:16px'});buildDScript(sc,ex);body.append(sc);}
   var wrap=h('div',{class:'opts',role:'group','aria-label':T('Answer')});
   ex.options.forEach(function(o,i){
-    var b=h('button',{type:'button',class:'opt','aria-pressed':false,on:{click:function(){choose(i);if(hasVoice()&&!/[\u00C0-\u1EF9]/.test(o))say(o);}}},h('kbd',null,String(i+1)),h('span',null,o));
+    var b=h('button',{type:'button',class:'opt','aria-pressed':false,on:{click:function(){choose(i);if(hasVoice()&&!/[\u00C0-\u1EF9]/.test(o))say(ex.blank&&ex.stem&&ex.stem.indexOf('_____')>=0?ex.stem.replace('_____',o):o);}}},h('kbd',null,String(i+1)),h('span',null,o));
     attachOptImg(b,wrap,o);optUpload(b,o);
     wrap.append(b);
   });
