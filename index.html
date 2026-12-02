@@ -2406,25 +2406,6 @@ function renderAdmin(){
       h('button',{type:'button',class:'link',on:{click:function(){var mods=Object.assign({},cfg.mods);delete mods[uid];saveCfg({depts:cfg.depts,mods:mods});}}},T('Remove HOD role')));
     ml.append(row);
   });
-  var sq=h('input',{type:'search',class:'inp',placeholder:T('Search for a colleague to grant the HOD role'),'aria-label':T('Find people'),value:modQ,style:'width:100%'});
-  var hits=h('div');
-  function paintHits(){
-    hits.textContent='';
-    modHits.forEach(function(x){
-      if(!x||!x.id||cfg.mods[x.id]||x.id===cap.uid)return;
-      hits.append(h('div',{class:'crow'},h('span',null,x.name||T('User ')+String(x.id).slice(0,4)),h('button',{type:'button',class:'link',on:{click:function(){
-        nameCache[x.id]=x.name||'';var mods=Object.assign({},cfg.mods);mods[x.id]=[];modHits=[];modQ='';saveCfg({depts:cfg.depts,mods:mods});}}},T('Grant HOD role'))));
-    });
-  }
-  var timer=null;
-  sq.addEventListener('input',function(){
-    modQ=sq.value;clearTimeout(timer);
-    timer=setTimeout(function(){
-      if(!cap.user||!cap.user.search)return;
-      Promise.resolve(cap.user.search(modQ)).then(function(r){modHits=Array.isArray(r)?r.slice(0,8):[];paintHits();}).catch(function(){});
-    },250);
-  });
-  paintHits();
   /* add a moderator by email: active at once if the person already has an account, otherwise when they first sign in */
   var dlH=h('datalist',{id:'dlHodEmails'}),em=h('input',{type:'email',list:'dlHodEmails',autocomplete:'off',class:'inp',placeholder:T('Email of the new HOD'),'aria-label':T('Email of the new HOD'),style:'flex:1;min-width:200px'}),emMsg=h('p',{class:'heard'},'');
   var emDept=h('select',{class:'inp','aria-label':T('Department of the HOD')},cfg.depts.map(function(d){return h('option',{value:d.id},d.name);}));
@@ -2454,7 +2435,7 @@ function renderAdmin(){
     ml.childNodes.length?ml:h('p',{class:'note'},T('There is no HOD yet.')),
     h('p',{class:'note',style:'margin-top:12px'},T('An HOD can add and change words, phrases and lessons for their own department and for General content. Add by email and choose the department:')),
     h('div',{style:'display:flex;gap:10px;flex-wrap:wrap;align-items:center'},em,dlH,emDept,addBtn),emMsg,pendList,
-    h('p',{class:'note',style:'margin-top:12px'},T('Or search colleagues who already have an account:')),sq,hits));
+    ));
   // moderators = English teachers (edit lessons in every department)
   var tl=h('div'),tm=h('p',{class:'heard'},''),dlT=h('datalist',{id:'dlTeachEmails'}),te=h('input',{type:'email',list:'dlTeachEmails',autocomplete:'off',class:'inp',placeholder:T('Email of the English teacher'),'aria-label':T('Email of the English teacher'),style:'flex:1;min-width:200px'});
   Object.keys(cfg.teach||{}).forEach(function(uid){tl.append(h('div',{class:'crow'},h('span',null,nm(uid)),h('button',{type:'button',class:'link',on:{click:function(){var t2=Object.assign({},cfg.teach);delete t2[uid];saveCfg({depts:cfg.depts,mods:cfg.mods,teach:t2});}}},T('Remove moderator role'))));});
