@@ -2383,17 +2383,11 @@ function renderAdmin(){
     viewEl.append(h('section',{class:'adm'},h('div',{class:'prompt'},T('Pre-recorded voices')),h('p',{class:'note'},T('Each class has its own voice files, split into parts. Choose the class and part, then the matching file voice_<class>_<part>.txt (for example voice_coor_2.txt for Coor, part 2). Upload every part of a class; each upload replaces the old one. Staff download only the voices of their own class, once.')),h('div',{style:'display:flex;gap:10px;margin:8px 0;flex-wrap:wrap;align-items:center'},asel,af,ab),am));
   }
   // departments
-  var di=h('input',{class:'inp',placeholder:T('Department name, e.g. MEP'),'aria-label':T('Department name'),style:'flex:1;min-width:0'});
-  var dm=h('p',{class:'heard'},'');
-  var dadd=h('button',{type:'button',class:'go',style:'padding:10px 18px',on:{click:function(){
-    var n=di.value.trim();if(!n)return;
-    if(cfg.depts.some(function(d){return d.name.toLowerCase()===n.toLowerCase();})){dm.textContent=T('The department already exists.');return;}
-    saveCfg({depts:cfg.depts.concat([{id:'d'+Date.now().toString(36),name:n}]),mods:cfg.mods}).catch(function(){dm.textContent=T('Could not save.');});}}},T('Add a department'));
   var dl=h('div');
   cfg.depts.forEach(function(d){dl.append(h('div',{class:'crow'},h('span',null,d.name+' · HOD: '+Object.keys(cfg.mods).filter(function(u){return (cfg.mods[u]||[]).indexOf(d.id)>=0;}).length+' ('+shared.items.filter(function(x){return x.dept===d.id;}).length+T(' words)')),h('button',{type:'button',class:'link','aria-label':T('Delete department ')+d.name,on:{click:function(){
     var mods={};Object.keys(cfg.mods).forEach(function(u){mods[u]=cfg.mods[u].filter(function(x){return x!==d.id;});});
     saveCfg({depts:cfg.depts.filter(function(x){return x.id!==d.id;}),mods:mods});}}},T('Delete'))));});
-  viewEl.append(h('section',{class:'adm'},h('div',{class:'prompt'},T('Department')),h('div',{style:'display:flex;gap:10px;margin:8px 0'},di,dadd),dm,dl.childNodes.length?dl:h('p',{class:'note'},T('No departments yet. "General" is always available.'))));
+  viewEl.append(h('section',{class:'adm'},h('div',{class:'prompt'},T('Department')),dl.childNodes.length?dl:h('p',{class:'note'},T('No departments yet. "General" is always available.'))));
   // moderators
   var mids=Object.keys(cfg.mods);
   var ml=h('div');
