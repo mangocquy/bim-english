@@ -714,7 +714,7 @@ function makeWebSpeech(){
 }
 function hasVoice(){return (typeof HAS_PACK!=='undefined'&&HAS_PACK)||!!cap.tts||('speechSynthesis' in window);}
 // Optional pre-recorded voice pack. make_voice_pack.py fills this object with {sentence: data-URI mp3}.
-var USE_SG_VOICE=true;/* false = ignore the recorded voice packs and speak everything with Piper */
+var USE_SG_VOICE=false;/* false = ignore the recorded voice packs and speak everything with Piper */
 var AUDIO_PACK=/*AUDIO_PACK_START*/{}/*AUDIO_PACK_END*/;
 var HAS_PACK=Object.keys(AUDIO_PACK).length>0;
 var curAudio=null;
@@ -2574,7 +2574,7 @@ function renderAdmin(){
   if(!cap.owner){viewEl.append(h('p',{class:'note'},T('This page is for the admin (app owner) only.')));return;}
   viewEl.append(h('p',{class:'note'},T('The admin manages everyone: departments, HODs, moderators (English teachers) and each person\'s class. An HOD adds and changes content for their own department and for General content. A moderator changes content in all departments.')));
   viewEl.append(renderReports());
-  if(GAS.active){
+  if(false){/* pre-recorded voice packs are retired: the app speaks with online voices */
     var am=h('p',{class:'heard',role:'status'},''),af=h('input',{type:'file',accept:'.html,.json','aria-label':T('Choose the voice file')});
     var asel=h('select',{class:'inp','aria-label':T('Class of this voice file'),style:'min-width:0'},[].concat.apply([],['junior','senior','coor'].map(function(k){return [1,2,3,4].map(function(n){return h('option',{value:n===1?k:k+'_'+n},TIERS[k]+' · '+T('part ')+n);});})));
     function showInfo(){gasCall('audioInfo',{cls:asel.value}).then(function(j){if(j&&j.ok)am.textContent=j.ts?(T('The server has voices for this class, updated ')+new Date(j.ts).toLocaleString(T('en-GB'))+'.'):T('The server has no voices for this class yet.');});}
