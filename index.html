@@ -672,6 +672,7 @@ function enVoices(){
   return vs.map(function(v){return {v:v,s:score(v)};}).sort(function(a,b){return b.s-a.s;}).map(function(x){return x.v;});
 }
 function sgVoices(){try{return speechSynthesis.getVoices().filter(function(v){return /^en[-_]SG/i.test(v.lang);});}catch(e){return [];}}
+function usVoice(g){try{var vs=speechSynthesis.getVoices().filter(function(v){return /^en[-_]US/i.test(v.lang);});if(!vs.length)return null;var re=g==='m'?/guy|david|mark|christopher|eric|male/i:/aria|jenny|zira|michelle|female/i;for(var i=0;i<vs.length;i++)if(re.test(vs[i].name))return vs[i];return vs[0];}catch(e){return null;}}
 function sgVoice(g){
   var vs=sgVoices();if(!vs.length)return null;
   var re=g==='m'?/wayne|male/i:/luna|female/i;
@@ -847,7 +848,9 @@ function saySystemWait(text,rate,who){
       if(!('speechSynthesis' in window)){res();return;}
       var u=new SpeechSynthesisUtterance(text),v=sysVoice(),sp=who?SPEAKERS[who]:null;
       var auto=(S.voice==='auto'||!S.voice),sgv=null;
-      if(S.voice==='sg'||auto)sgv=who?speakerVoice(who):sgVoice('f');
+      var lrn=!!(who&&isLearnerWho(who));
+      if(lrn){var uv=usVoice(S.gender||'f');if(uv){v=uv;sgv=null;}}
+      else if(S.voice==='sg'||auto)sgv=who?speakerVoice(who):sgVoice('f');
       if(sgv)v=sgv;
       else if(sp&&!(S.voice&&String(S.voice).indexOf('sys:')===0)){var vs=enVoices();if(vs.length)v=vs[sp.idx%Math.min(vs.length,4)];}
       if(v){u.voice=v;u.lang=v.lang;}else u.lang='en-US';
@@ -886,7 +889,8 @@ function sayWait(text,rate,isPre,who,accent){
       catch(e){res();}
     });
   }
-  if((S.voice==='auto'||!S.voice)&&sgVoices().length)return saySystemWait(t,r,who);
+  var lrn=!!(who&&isLearnerWho(who));
+  if((S.voice==='auto'||!S.voice)&&sgVoices().length&&!lrn)return saySystemWait(t,r,who);
   if(S.voice==='auto'||!S.voice){
     if(PIPER.st===0)piperInit();
     var pg=(S.gender&&isLearnerWho(who))?S.gender:(who&&SPEAKERS[who]?(SPEAKERS[who].v||SPEAKERS[who].g):'f');
