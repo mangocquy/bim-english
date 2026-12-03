@@ -8,6 +8,10 @@
 <textarea id="txt" rows="2" placeholder="Hoặc gõ câu tiếng Anh ở đây"></textarea>
 <p>Tốc độ: <input id="rate" type="range" min="0.6" max="1.2" step="0.05" value="0.9"> <span id="rv">0.9</span></p>
 
+
+<h3>C · Giọng tiếng Anh chuẩn, pha lỗi phát âm kiểu Việt (thử cái này trước)</h3>
+<p><small>App đổi chữ trước khi đọc, ví dụ the thành da, th thành t, rụng âm cuối. Giọng đọc vẫn là giọng tiếng Anh rõ ràng. Có 3 mức: nhẹ, vừa, đậm.</small></p>
+<div id="vl"></div>
 <h3>A · Giọng Piper miền Bắc (nữ) đọc tiếng Anh</h3>
 <p><small>Bộ dữ liệu gốc của giọng vais1000 là giọng nữ miền Bắc. Tải khoảng 63 MB ở lần đầu, chờ chút.</small></p>
 <div id="pip"></div>
@@ -39,4 +43,26 @@ VOICES.forEach(([id,name,main])=>{
       st.textContent='đang tạo giọng...';const wav=await cache[id].predict(text());const a=new Audio(URL.createObjectURL(wav));a.playbackRate=rate()/0.9;a.onended=()=>st.textContent='xong';await a.play();st.textContent='đang đọc...';}
     catch(e){st.textContent='';log('Lỗi với '+id+': '+(e&&e.message||e)+' · Hãy chụp màn hình dòng này gửi mình.');}};
   d.append(b);$('#pip').append(d);});
+
+/* C: respelling for English voices */
+const VOICED=['the','this','that','these','those','they','them','then','there','than','though','their'];
+function vietlish(t,lv){
+  return t.replace(/[A-Za-z']+/g,w=>{
+    let x=w.toLowerCase();const cap=w[0]!==x[0];
+    if(VOICED.includes(x))x=x.replace(/^th/,'d');
+    x=x.replace(/^th/,'t').replace(/th$/,'t').replace(/th/g,'t');
+    if(lv>=2){x=x.replace(/sh/g,'s');if(x.length>4&&/ed$/.test(x))x=x.replace(/ed$/,'');if(x.length>3&&/[^s]s$/.test(x)&&!/(us|is|as)$/.test(x))x=x.slice(0,-1);}
+    if(lv>=3){if(x.length>2&&/[aeiou][dtkpbg]$/.test(x))x=x.slice(0,-1);x=x.replace(/([aeiou])r(?![aeiou])/g,'$1');}
+    return cap?x[0].toUpperCase()+x.slice(1):x;});
+}
+const EN=[['en_US-hfc_female-medium','Nữ'],['en_US-hfc_male-medium','Nam']];
+EN.forEach(([id,name])=>{
+  const d=document.createElement('div');d.className='row main';d.innerHTML='<b></b> <small class="st"></small><div class="cv"><small></small></div>';d.querySelector('b').textContent='Giọng tiếng Anh '+name;
+  [[1,'Nhẹ'],[2,'Vừa'],[3,'Đậm']].forEach(([lv,lab])=>{const b=document.createElement('button');b.textContent='▶ '+lab;
+    b.onclick=async()=>{const st=d.querySelector('.st');log('');try{
+      const m=await getMod();if(!cache[id]){st.textContent='đang tải giọng...';await m.download(id,p=>{if(p&&p.total)st.textContent='đang tải '+Math.round(100*p.loaded/p.total)+'%';});const TS=m.TtsSession;TS._instance=null;const se=new TS({voiceId:id});await se.waitReady;TS._instance=null;cache[id]=se;}
+      const t2=vietlish(text(),lv);d.querySelector('.cv small').textContent='Chữ đã đổi: '+t2;st.textContent='đang tạo giọng...';
+      const wav=await cache[id].predict(t2);const a=new Audio(URL.createObjectURL(wav));a.playbackRate=rate()/0.9;a.onended=()=>st.textContent='xong';await a.play();st.textContent='đang đọc...';}
+      catch(e){st.textContent='';log('Lỗi với '+id+': '+(e&&e.message||e));}};d.insertBefore(b,d.querySelector('.cv'));});
+  $('#vl').append(d);});
 </script></body></html>
