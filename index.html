@@ -2934,7 +2934,7 @@ function applyLib(units){
       if(e.prompt!==undefined)o.prompt=e.prompt;if(e.vi!==undefined)o.vi=e.vi;if(e.model!==undefined)o.model=e.model;if(e.keys)o.keys=e.keys;if(e.min)o.min=e.min;if(e.zone)o.lv=e.zone;if(WB[e.cls])to=e.cls;}WB[to].push(o);});
   });
   READ_BANK.junior=RB.junior;READ_BANK.senior=RB.senior;READ_BANK.coor=RB.coor;
-  (function(){var sx=SPEAK_BASE.filter(spValid);SPEAK_BANK={junior:[],senior:[],coor:[]};
+  (function(){var sx=[];SPEAK_BASE.filter(spValid).forEach(function(x){if(x.id==='base-sp6')return;['junior','senior','coor'].forEach(function(t){sx.push(Object.assign({},x,{tier:t,id:x.id+'-'+t}));});});SPEAK_BANK={junior:[],senior:[],coor:[]};
     trustedDocs().forEach(function(t){(t.doc.speakings||[]).forEach(function(x){if(x&&x.id&&SPEAK_BANK[x.tier]&&x.title&&spValid(x))sx.push(x);});});
     sx.sort(function(a,b){return (a.at||0)-(b.at||0)||(a.id<b.id?-1:1);}).forEach(function(x){SPEAK_BANK[x.tier].push(x);});})();
   WRITE_BANK.junior=WB.junior;WRITE_BANK.senior=WB.senior;WRITE_BANK.coor=WB.coor;
