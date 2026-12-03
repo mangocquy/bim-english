@@ -869,7 +869,12 @@ function vietlish(t,lv){
     if(VL_VOICED.indexOf(x)>=0)x=x.replace(/^th/,'d');
     x=x.replace(/^th/,'t').replace(/th$/,'t').replace(/th/g,'t');
     if(lv>=2){x=x.replace(/sh/g,'s');if(x.length>4&&/ed$/.test(x))x=x.replace(/ed$/,'');if(x.length>3&&/[^s]s$/.test(x)&&!/(us|is|as)$/.test(x))x=x.slice(0,-1);}
-    if(lv>=3){if(x.length>2&&/[aeiou][dtkpbg]$/.test(x))x=x.slice(0,-1);x=x.replace(/([aeiou])r(?![aeiou])/g,'$1');}
+    if(lv>=3){
+      x=x.replace(/tion$/,'sen').replace(/sion$/,'sen').replace(/ture$/,'chu').replace(/ing$/,'in');
+      x=x.replace(/([aeiou])l$/,'$1o').replace(/([aeiou])ll$/,'$1o').replace(/z/g,'s').replace(/dg/g,'d').replace(/^j/,'d').replace(/ch$/,'t').replace(/x$/,'c');
+      x=x.replace(/([aeiou])r(?![aeiou])/g,'$1');
+      for(var k=0;k<3;k++){if(x.length>2&&/[aeiou][dtkpbgfv]$/.test(x))x=x.slice(0,-1);else if(x.length>3&&/[bcdfgklmnprstvz]{2}$/.test(x)&&!/(ng|nk)$/.test(x))x=x.slice(0,-1);else break;}
+    }
     return cap?x.charAt(0).toUpperCase()+x.slice(1):x;});
 }
 function sayWait(text,rate,isPre,who,accent){
