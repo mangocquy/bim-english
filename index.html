@@ -3371,6 +3371,18 @@ function rebuildLib(){
   trustedDocs().forEach(function(t){var lb=t.doc.lib||{};Object.keys(lb).forEach(function(k){var e=lb[k];if(!e)return;if(!m[k]||(e.at||0)>=(m[k].at||0))m[k]=e;});});
   libMap=m;
 }
+/* task lessons (Listening, Reading, Vocabulary, Speaking kinds): built-in samples plus the ones staff add. The Library overrides (class, department, title, edited content, trash) are applied here, so the Learn tab always shows what the Library holds. */
+function taskSources(){return [{sk:'L',doc:'listenings',base:LISTEN_BASE,valid:lsValid},{sk:'R',doc:'rtasks',base:RTASK_BASE,valid:lsValid},{sk:'V',doc:'vtasks',base:VTASK_BASE,valid:lsValid},{sk:'S',doc:'speakings',base:SPEAK_BASE,valid:spValid,skip:'base-sp6'}];}
+function taskRaw(src){
+  var out=[],T3=['junior','senior','coor'];
+  src.base.filter(src.valid).forEach(function(x){if(x.id===src.skip)return;T3.forEach(function(t){out.push(Object.assign({},x,{tier:t,id:x.id+'-'+t}));});});
+  trustedDocs().forEach(function(t){(t.doc[src.doc]||[]).forEach(function(x){if(x&&x.id&&x.title&&T3.indexOf(x.tier)>=0&&src.valid(x))out.push(x);});});
+  return out;
+}
+function taskMerge(x){
+  var e=libMap['tk|'+x.id];if(!e)return x;if(e.del||e.hide)return null;
+  var o=Object.assign({},x,e.c||{});if(e.cls)o.tier=e.cls;if(e.dept)o.dept=e.dept;if(e.title!==undefined)o.title=e.title;return o;
+}
 function applyLib(units){
   libInit();
   var RB={junior:[],senior:[],coor:[]},WB={junior:[],senior:[],coor:[]};
@@ -3381,18 +3393,14 @@ function applyLib(units){
       if(e.prompt!==undefined)o.prompt=e.prompt;if(e.vi!==undefined)o.vi=e.vi;if(e.model!==undefined)o.model=e.model;if(e.keys)o.keys=e.keys;if(e.min)o.min=e.min;if(e.zone)o.lv=e.zone;if(WB[e.cls])to=e.cls;}WB[to].push(o);});
   });
   READ_BANK.junior=RB.junior;READ_BANK.senior=RB.senior;READ_BANK.coor=RB.coor;
-  (function(){var sx=[];SPEAK_BASE.filter(spValid).forEach(function(x){if(x.id==='base-sp6')return;['junior','senior','coor'].forEach(function(t){sx.push(Object.assign({},x,{tier:t,id:x.id+'-'+t}));});});SPEAK_BANK={junior:[],senior:[],coor:[]};
-    trustedDocs().forEach(function(t){(t.doc.speakings||[]).forEach(function(x){if(x&&x.id&&SPEAK_BANK[x.tier]&&x.title&&spValid(x))sx.push(x);});});
-    sx.sort(function(a,b){return (a.at||0)-(b.at||0)||(a.id<b.id?-1:1);}).forEach(function(x){SPEAK_BANK[x.tier].push(x);});})();
-  (function(){var lx=[];LISTEN_BASE.filter(lsValid).forEach(function(x){['junior','senior','coor'].forEach(function(t){lx.push(Object.assign({},x,{tier:t,id:x.id+'-'+t}));});});LISTEN_BANK={junior:[],senior:[],coor:[]};
-    trustedDocs().forEach(function(t){(t.doc.listenings||[]).forEach(function(x){if(x&&x.id&&LISTEN_BANK[x.tier]&&x.title&&lsValid(x))lx.push(x);});});
-    lx.sort(function(a,b){return (a.at||0)-(b.at||0)||(a.id<b.id?-1:1);}).forEach(function(x){LISTEN_BANK[x.tier].push(x);});})();
-  (function(){var rx=[];RTASK_BASE.filter(lsValid).forEach(function(x){['junior','senior','coor'].forEach(function(t){rx.push(Object.assign({},x,{tier:t,id:x.id+'-'+t}));});});RTASK_BANK={junior:[],senior:[],coor:[]};
-    trustedDocs().forEach(function(t){(t.doc.rtasks||[]).forEach(function(x){if(x&&x.id&&RTASK_BANK[x.tier]&&x.title&&lsValid(x))rx.push(x);});});
-    rx.sort(function(a,b){return (a.at||0)-(b.at||0)||(a.id<b.id?-1:1);}).forEach(function(x){RTASK_BANK[x.tier].push(x);});})();
-  (function(){var vx=[];VTASK_BASE.filter(lsValid).forEach(function(x){['junior','senior','coor'].forEach(function(t){vx.push(Object.assign({},x,{tier:t,id:x.id+'-'+t}));});});VTASK_BANK={junior:[],senior:[],coor:[]};
-    trustedDocs().forEach(function(t){(t.doc.vtasks||[]).forEach(function(x){if(x&&x.id&&VTASK_BANK[x.tier]&&x.title&&lsValid(x))vx.push(x);});});
-    vx.sort(function(a,b){return (a.at||0)-(b.at||0)||(a.id<b.id?-1:1);}).forEach(function(x){VTASK_BANK[x.tier].push(x);});})();
+  (function(){
+    var banks={L:{junior:[],senior:[],coor:[]},R:{junior:[],senior:[],coor:[]},V:{junior:[],senior:[],coor:[]},S:{junior:[],senior:[],coor:[]}};
+    taskSources().forEach(function(src){
+      var arr=[];taskRaw(src).forEach(function(x){var o=taskMerge(x);if(o&&src.valid(o)&&banks[src.sk][o.tier])arr.push(o);});
+      arr.sort(function(a,b){return (a.at||0)-(b.at||0)||(a.id<b.id?-1:1);}).forEach(function(o){banks[src.sk][o.tier].push(o);});
+    });
+    LISTEN_BANK=banks.L;RTASK_BANK=banks.R;VTASK_BANK=banks.V;SPEAK_BANK=banks.S;
+  })();
   WRITE_BANK.junior=WB.junior;WRITE_BANK.senior=WB.senior;WRITE_BANK.coor=WB.coor;
   var moves=[],dmoves=[],TS={junior:'j',senior:'s',coor:'c'};
   units.forEach(function(u){var un=unitNoOf(u);u.lessons=u.lessons.map(function(l,li){
@@ -3463,6 +3471,12 @@ function libRows(){
     WRITE0[r].forEach(function(p,i){var key='wr|'+r+'|'+i,e=libMap[key]||{};if(libGone(e))return;
       rows.push({key:key,type:'wr',skill:'W',zone:e.zone||p.lv,level:zoneName(e.zone||p.lv),cls:e.cls||r,dept:e.dept||baseDept[key]||'all',hide:!!e.del,title:e.prompt!==undefined?e.prompt:p.prompt,sub:'',base:p,e:e,lesson:''});});
   });
+  taskSources().forEach(function(src){taskRaw(src).forEach(function(x){
+    var key='tk|'+x.id,e=libMap[key]||{};if(libGone(e))return;
+    var mg=Object.assign({},x,e.c||{}),kinds=src.sk==='S'?spKinds(mg):[mg.kind];
+    rows.push({key:key,type:'tk',skill:src.sk==='V'?'words':src.sk,zone:0,level:SK[src.sk],cls:e.cls||x.tier,dept:e.dept||x.dept||'all',hide:!!e.del,
+      title:e.title!==undefined?e.title:x.title,sub:kinds.map(function(k){return T(SP_KIND[k]||k);}).join(', '),base:mg,e:e,lesson:'',src:src});
+  });});
   return rows;
 }
 function libSave(row,fields){
@@ -3507,7 +3521,7 @@ function quickPick(r,can){
   var base='font:inherit;font-size:13px;font-weight:600;padding:3px 8px;border-radius:6px;margin:6px 8px 0 0;max-width:100%;';
   var wrap=h('span',{style:'display:inline-flex;flex-wrap:wrap'});
   if(!can||r.hide){
-    wrap.append(h('span',{style:base+RED},deptName(r.dept)),h('span',{style:base+BLUE},TIERS[r.cls]||r.cls),h('span',{style:base+'color:#047857;border:1.5px solid #047857'},zoneName(r.zone)));return wrap;
+    wrap.append(h('span',{style:base+RED},deptName(r.dept)),h('span',{style:base+BLUE},TIERS[r.cls]||r.cls));if(r.type!=='tk')wrap.append(h('span',{style:base+'color:#047857;border:1.5px solid #047857'},zoneName(r.zone)));return wrap;
   }
   var mine=myDepts();
   var ds=h('select',{'aria-label':T('Department'),style:base+RED+';cursor:pointer'},[['all',T('General')]].concat(cfg.depts.map(function(d){return [d.id,d.name];})).map(function(o){
@@ -3529,11 +3543,45 @@ function libSpeak(r){
   var e=r.e||{},b=r.base;stopAll();
   if(r.type==='it')say(e.en||b[0]);
   else if(r.type==='dl')playDialogue({lines:e.lines||b.lines},1,function(){});
+  else if(r.type==='tk'){var m=r.base||{};if(m.lines&&m.lines.length){regVoices(m.voices||{});playDialogue({lines:m.lines,voices:m.voices||{}},1,function(){});}else say((m.paras&&m.paras[0])||m.scene||m.q||r.title);}
   else if(r.type==='rd')say(e.text!==undefined?e.text:b.text);
   else say(e.prompt!==undefined?e.prompt:b.prompt);
 }
 function scriptText(lines){return (lines||[]).map(function(x){return x.who+': '+x.en+(x.vi?' | '+x.vi:'');}).join('\n');}
 function qsText(qs){return (qs||[]).map(function(q){return 'Q: '+q.q+'\n'+q.o.map(function(o,i){return (i===q.a?'* ':'- ')+o;}).join('\n')+(q.n?'\nN: '+q.n:'');}).join('\n\n');}
+var TK_KIND_FIELDS={lform:[['rows','Rows with blanks ([answer] in square brackets)','list',5]],lmcq:[['qs','Questions (* marks the correct answer)','qsMcq',10]],lmatch:[['pairs','Pairs: left | right','pairs',5],['extra','Extra options (one per line)','list',2]],lplan:[['items','Places: name | letter','pairs',4],['letters','Letters on the picture (comma separated)','csv',1]],lshort:[['qs','Questions: question | answer / other answer','qsShort',5]],ltf:[['stmts','Statements: statement | T, F or NG','stmts',5]],ldict:[['sents','Sentences to write (one per line)','list',4],['comps','Sentences with blanks ([answer])','list',4]],
+ rhead:[['paras','Text (one paragraph per line)','list',7],['headings','Correct headings (same order as the paragraphs)','list',4],['extra','Extra headings (one per line)','list',2],['vi','Vietnamese summary','text',2]],rsum:[['paras','Text (one paragraph per line)','list',7],['rows','Rows with blanks ([answer])','list',5],['vi','Vietnamese summary','text',2]],rtf:[['paras','Text (one paragraph per line)','list',7],['stmts','Statements: statement | T, F or NG','stmts',5],['vi','Vietnamese summary','text',2]],
+ vcolloc:[['pairs','Pairs: verb | item | Vietnamese (optional)','pairs',6],['extra','Extra items (one per line)','list',2]],vlabel:[['layers','Layers in order (one per line)','list',5],['dir','Direction','str'],['extra','Extra terms (one per line)','list',2]],vgap:[['rows','Lines with blanks ([answer])','list',5],['bank','Word bank (comma separated)','csv',1]],vrfi:[['scene','Situation','text',3],['terms','Key terms (comma separated)','csv',1],['need','How many terms must be used','num'],['model','Model answer','text',3]]};
+function tkSpec(m){
+  var k=m.kind,out=[];
+  if(k&&k.charAt(0)==='l'&&m.lines)out.push(['lines','Recording script (Speaker: English | Vietnamese)','lines',8]);
+  if(TK_KIND_FIELDS[k])return out.concat(TK_KIND_FIELDS[k]);
+  if(m.context!==undefined)out.push(['context','Context','str']);
+  if(m.lines)out.push(['lines','Script (Speaker: English | Vietnamese)','lines',8]);
+  if(m.q!==undefined)out.push(['q','Question','text',2]);
+  return out;
+}
+function tkSer(t,v){
+  if(v==null)return '';
+  if(t==='lines')return scriptText(v);if(t==='list')return v.join('\n');if(t==='csv')return v.join(', ');
+  if(t==='pairs')return v.map(function(p){return p.join(' | ');}).join('\n');
+  if(t==='stmts')return v.map(function(x){return x.s+' | '+x.a;}).join('\n');
+  if(t==='qsShort')return v.map(function(q){return q.q+' | '+q.a.join(' / ');}).join('\n');
+  if(t==='qsMcq')return qsText(v);
+  return String(v);
+}
+function tkParse(t,txt,old,errs,label){
+  var L=function(){return txt.split('\n').map(function(x){return x.trim();}).filter(Boolean);};
+  if(t==='lines'){var a=parseScript(txt);a.errs.forEach(function(e){errs.push(e);});return {v:a.lines,voices:a.voices};}
+  if(t==='list')return {v:L()};
+  if(t==='csv')return {v:txt.split(',').map(function(x){return x.trim();}).filter(Boolean)};
+  if(t==='pairs'){var o=[];L().forEach(function(l,i){var x=l.split('|').map(function(y){return y.trim();});if(!x[0]||!x[1])errs.push(T(label)+' '+(i+1)+T(': need two parts separated by |'));else o.push(x[2]?[x[0],x[1],x[2]]:[x[0],x[1]]);});return {v:o};}
+  if(t==='stmts'){var o2=[];L().forEach(function(l,i){var x=l.split('|').map(function(y){return y.trim();}),a2=(x[1]||'').toUpperCase();if(!x[0]||['T','F','NG'].indexOf(a2)<0)errs.push(T(label)+' '+(i+1)+T(': need "statement | T, F or NG"'));else o2.push({s:x[0],a:a2});});return {v:o2};}
+  if(t==='qsShort'){var o3=[];L().forEach(function(l,i){var x=l.split('|').map(function(y){return y.trim();}),an=(x[1]||'').split('/').map(function(y){return y.trim();}).filter(Boolean);if(!x[0]||!an.length)errs.push(T(label)+' '+(i+1)+T(': need "question | answer"'));else o3.push({q:x[0],a:an,max:(old&&old[i]&&old[i].max)||0});});return {v:o3};}
+  if(t==='qsMcq'){var q=parseQs(txt);q.errs.forEach(function(e){errs.push(e);});return {v:q.qs.map(function(x){return {q:x.q,o:x.o,a:x.a,n:x.n};})};}
+  if(t==='num')return {v:Math.max(1,parseInt(txt,10)||1)};
+  return {v:txt.trim()};
+}
 function libEditor(row,opt){
   var e=row.e,b=row.base,box=h('div',{class:'cust',style:'padding:12px;margin:6px 0 12px'}),msg=h('p',{class:'heard'},'');
   function inp(v,ph,tall){var el=tall?h('textarea',{rows:String(tall),class:'inp',style:'width:100%;box-sizing:border-box'}):h('input',{class:'inp',style:'width:100%;box-sizing:border-box'});el.value=v==null?'':v;if(ph)el.placeholder=ph;return el;}
@@ -3544,6 +3592,11 @@ function libEditor(row,opt){
     box.append(field(T('Context'),f.context),field('Script',f.script),field(T('Questions (* marks the correct answer)'),f.qs));}
   else if(row.type==='rd'){f.title=inp(e.title!==undefined?e.title:b.title);f.text=inp(e.text!==undefined?e.text:b.text,'',6);f.vi=inp(e.vi!==undefined?e.vi:(b.vi||''),'',4);f.qs=inp(qsText(e.qs||b.qs),'',10);
     box.append(field(T('Title'),f.title),field(T('Passage'),f.text),field(T('Vietnamese'),f.vi),field(T('Questions (* marks the correct answer)'),f.qs));}
+  else if(row.type==='tk'){
+    f.title=inp(row.title);box.append(field(T('Title'),f.title));
+    f.tk=tkSpec(b).map(function(sp){var el=inp(tkSer(sp[2],b[sp[0]]),'',sp[3]>1?sp[3]:0);box.append(field(T(sp[1]),el));return {sp:sp,el:el};});
+    if(b.img)box.append(h('p',{class:'note'},T('The picture of this lesson cannot be changed here. To use a different picture, create the lesson again in Edit lessons.')));
+  }
   else{f.prompt=inp(e.prompt!==undefined?e.prompt:b.prompt,'',3);f.vi=inp(e.vi!==undefined?e.vi:(b.vi||''),'',2);f.model=inp(e.model!==undefined?e.model:(b.model||''),'',4);f.keys=inp((e.keys||b.keys||[]).join(', '));f.min=inp(String(e.min||b.min||10));
     box.append(field(T('Writing task'),f.prompt),field(T('Vietnamese'),f.vi),field(T('Model answer'),f.model),field(T('Words to look for (comma separated)'),f.keys),field(T('Minimum words'),f.min));}
   var csel=h('select',{class:'inp'},[['junior','Junior'],['senior','Senior'],['coor','Coor']].map(function(c){return h('option',{value:c[0],selected:c[0]===row.cls},c[1]);}));
@@ -3564,6 +3617,15 @@ function libEditor(row,opt){
       var q2=parseQs(f.qs.value);if(q2.errs.length){msg.textContent=q2.errs.slice(0,3).join(' · ');return;}
       out.title=f.title.value.trim();out.text=f.text.value.trim();out.vi=f.vi.value.trim();
       out.qs=q2.qs.map(function(x,i){var o0=(b.qs||[])[i];return {t:(o0&&o0.t)||'mcq',q:x.q,o:x.o,a:x.a,n:x.n};});
+    }else if(row.type==='tk'){
+      if(!f.title.value.trim()){msg.textContent=T('Enter a title.');return;}
+      var errs=[],c={},voicesNew=null;
+      f.tk.forEach(function(x){var r2=tkParse(x.sp[2],x.el.value,b[x.sp[0]],errs,x.sp[1].split(':')[0].split('(')[0]);c[x.sp[0]]=r2.v;if(r2.voices)voicesNew=Object.assign({},r2.voices,b.voices||{});});
+      if(voicesNew)c.voices=voicesNew;
+      if(errs.length){msg.textContent=errs.slice(0,3).join(' · ');return;}
+      var test=Object.assign({},b,c,{title:f.title.value.trim()});
+      if(!row.src.valid(test)){msg.textContent=T('This lesson is not complete. Check the fields.');return;}
+      out.title=f.title.value.trim();out.c=c;
     }else{
       if(!f.prompt.value.trim()){msg.textContent=T('Enter the writing task.');return;}
       out.prompt=f.prompt.value.trim();out.vi=f.vi.value.trim();out.model=f.model.value.trim();
