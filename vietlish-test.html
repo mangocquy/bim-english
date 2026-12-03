@@ -1,41 +1,42 @@
 <!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Thử giọng Vietlish</title>
-<style>body{font:16px/1.5 system-ui,sans-serif;max-width:720px;margin:20px auto;padding:0 14px}button{padding:8px 14px;margin:4px 6px 4px 0;font-size:15px}textarea{width:100%;font-size:16px}.row{border:1px solid #ccd;border-radius:8px;padding:10px;margin:8px 0}.ok{color:#080}.bad{color:#b00}small{color:#555}</style></head><body>
-<h2>Thử giọng Vietlish (tiếng Anh pha giọng Việt)</h2>
-<p>Gõ câu tiếng Anh, rồi bấm nghe từng cách. Cho mình biết cách nào nghe giống giọng người Việt nói tiếng Anh nhất.</p>
-<textarea id="txt" rows="2">Could you update the model by Friday? We fixed the clash on Level 3 this morning.</textarea>
+<title>Thử giọng Vietlish miền Bắc</title>
+<style>body{font:16px/1.5 system-ui,sans-serif;max-width:720px;margin:20px auto;padding:0 14px}button{padding:10px 16px;margin:4px 6px 4px 0;font-size:16px;cursor:pointer}textarea,select{width:100%;font-size:16px;padding:6px}.row{border:1px solid #ccd;border-radius:8px;padding:10px;margin:8px 0}.main{border:2px solid #1a56db;background:#f2f6ff}.bad{color:#b00}small{color:#555}</style></head><body>
+<h2>Thử giọng Vietlish (miền Bắc)</h2>
+<p>Chọn câu hoặc gõ câu tiếng Anh, rồi bấm nghe. Cho mình biết giọng nào nghe ổn.</p>
+<select id="pick"><option>Could you update the model by Friday?</option><option>We fixed the clash on Level 3 this morning.</option><option>Sorry, could you repeat that, please?</option><option>I will send the drawings to the consultant tomorrow.</option><option value="">(gõ câu khác bên dưới)</option></select>
+<textarea id="txt" rows="2" placeholder="Hoặc gõ câu tiếng Anh ở đây"></textarea>
+<p>Tốc độ: <input id="rate" type="range" min="0.6" max="1.2" step="0.05" value="0.9"> <span id="rv">0.9</span></p>
 
-<h3>Cách 1 · Giọng tiếng Việt có sẵn trong trình duyệt đọc câu tiếng Anh</h3>
-<p><small>Miễn phí, không cần tải. Nên dùng Microsoft Edge trên Windows (có giọng Hoai My, Nam Minh).</small></p>
-<div id="sys"></div>
-
-<h3>Cách 2 · Giọng Piper tiếng Việt đọc câu tiếng Anh</h3>
-<p><small>Tải mô hình giọng (khoảng 20-65 MB, lần đầu hơi lâu). Giọng này chạy ngay trong trình duyệt, miễn phí.</small></p>
+<h3>A · Giọng Piper miền Bắc (nữ) đọc tiếng Anh</h3>
+<p><small>Bộ dữ liệu gốc của giọng vais1000 là giọng nữ miền Bắc. Tải khoảng 63 MB ở lần đầu, chờ chút.</small></p>
 <div id="pip"></div>
+
+<h3>B · Giọng tiếng Việt có sẵn trong trình duyệt</h3>
+<p><small>Dùng Microsoft Edge trên Windows. Tên giọng không cho biết Bắc hay Nam, nên bạn nghe rồi báo mình tên giọng.</small></p>
+<div id="sys"></div>
 <p id="log" class="bad"></p>
 <script type="module">
-const $=s=>document.querySelector(s),txt=()=>$('#txt').value.trim(),log=m=>{$('#log').textContent=m};
-/* cách 1 */
+const $=s=>document.querySelector(s),log=m=>{$('#log').textContent=m};
+const text=()=>$('#txt').value.trim()||$('#pick').value||$('#pick').options[0].value;
+$('#rate').oninput=e=>$('#rv').textContent=e.target.value;
+const rate=()=>parseFloat($('#rate').value);
 function loadSys(){
-  const vs=speechSynthesis.getVoices(),vi=vs.filter(v=>/^vi/i.test(v.lang)),box=$('#sys');box.textContent='';
-  if(!vi.length){box.innerHTML='<p class="bad">Trình duyệt này không có giọng tiếng Việt. Hãy mở bằng Microsoft Edge (Windows) hoặc Safari (iPhone/Mac).</p>';return;}
-  vi.forEach(v=>{
-    const d=document.createElement('div');d.className='row';d.innerHTML='<b></b> <small></small><br>';d.querySelector('b').textContent=v.name;d.querySelector('small').textContent=v.lang+(v.localService?' · trên máy':' · online');
-    [['Đọc câu tiếng Anh (lang vi-VN)','vi-VN'],['Đọc câu tiếng Anh (lang en-US)','en-US']].forEach(([lab,lang])=>{
-      const b=document.createElement('button');b.textContent='▶ '+lab;b.onclick=()=>{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(txt());u.voice=v;u.lang=lang;u.rate=.9;speechSynthesis.speak(u);};d.append(b);});
-    box.append(d);});
+  const vi=speechSynthesis.getVoices().filter(v=>/^vi/i.test(v.lang)),box=$('#sys');box.textContent='';
+  if(!vi.length){box.innerHTML='<p class="bad">Trình duyệt này không có giọng tiếng Việt. Hãy mở bằng Microsoft Edge (Windows).</p>';return;}
+  vi.forEach(v=>{const d=document.createElement('div');d.className='row';d.innerHTML='<b></b> <small></small><br>';d.querySelector('b').textContent=v.name;d.querySelector('small').textContent=v.lang+(v.localService?' · trên máy':' · online');
+    const b=document.createElement('button');b.textContent='▶ Nghe';b.onclick=()=>{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text());u.voice=v;u.lang='vi-VN';u.rate=rate();speechSynthesis.speak(u);};d.append(b);box.append(d);});
 }
 speechSynthesis.onvoiceschanged=loadSys;loadSys();
-/* cách 2 */
-const VOICES=['vi_VN-vais1000-medium','vi_VN-25hours_single-low','vi_VN-vivos-x_low'];
-let mod=null;
+const VOICES=[['vi_VN-vais1000-medium','vais1000 (nữ, miền Bắc)',true],['vi_VN-vivos-x_low','vivos (chất lượng thấp, chưa rõ vùng)',false],['vi_VN-25hours_single-low','25hours_single (chưa rõ vùng)',false]];
+let mod=null;const cache={};
 async function getMod(){if(!mod)mod=await import('https://esm.sh/@mintplex-labs/piper-tts-web@1.0.3?deps=onnxruntime-web@1.18.0');return mod;}
-VOICES.forEach(id=>{
-  const d=document.createElement('div');d.className='row';d.innerHTML='<b></b> <small class="st"></small><br>';d.querySelector('b').textContent=id;
+VOICES.forEach(([id,name,main])=>{
+  const d=document.createElement('div');d.className='row'+(main?' main':'');d.innerHTML='<b></b> <small class="st"></small><br>';d.querySelector('b').textContent=name;
   const b=document.createElement('button');b.textContent='▶ Đọc câu tiếng Anh';
-  b.onclick=async()=>{const st=d.querySelector('.st');try{st.textContent='đang tải giọng...';const m=await getMod();await m.download(id,p=>{if(p&&p.total)st.textContent='đang tải '+Math.round(100*p.loaded/p.total)+'%';});st.textContent='đang đọc...';
-      const TS=m.TtsSession;TS._instance=null;const s=new TS({voiceId:id});await s.waitReady;TS._instance=null;const wav=await s.predict(txt());const a=new Audio(URL.createObjectURL(wav));a.onended=()=>st.textContent='xong';await a.play();}
-    catch(e){st.textContent='';log('Lỗi với '+id+': '+(e&&e.message||e));}};
+  b.onclick=async()=>{const st=d.querySelector('.st');log('');try{
+      const m=await getMod();if(!cache[id]){st.textContent='đang tải giọng...';await m.download(id,p=>{if(p&&p.total)st.textContent='đang tải '+Math.round(100*p.loaded/p.total)+'%';});const TS=m.TtsSession;TS._instance=null;const s=new TS({voiceId:id});await s.waitReady;TS._instance=null;cache[id]=s;}
+      st.textContent='đang tạo giọng...';const wav=await cache[id].predict(text());const a=new Audio(URL.createObjectURL(wav));a.playbackRate=rate()/0.9;a.onended=()=>st.textContent='xong';await a.play();st.textContent='đang đọc...';}
+    catch(e){st.textContent='';log('Lỗi với '+id+': '+(e&&e.message||e)+' · Hãy chụp màn hình dòng này gửi mình.');}};
   d.append(b);$('#pip').append(d);});
 </script></body></html>
