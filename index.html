@@ -1779,7 +1779,7 @@ function frame(body,footer){
     h('div',{class:'stage'},body),footer);
 }
 function renderEx(){
-  var ex=L.queue[0];
+  stopAll();var ex=L.queue[0];
   if(!ex)return finish();
   L.answered=false;L.noXp=false;L.freeText='';L.freeSkip=false;L.freeTyped=false;L.sel=null;L.placed=[];L.spoken=null;L.skipped=false;L.skipDone=false;sink=null;
   var body=h('div'),go=h('button',{type:'button',class:'go',id:'go',disabled:!ex.info,on:{click:onGo}},(ex.type==='dscript'||ex.type==='drepeat'||ex.type==='rpresult')?'Xong':(ex.info?T('Start answering'):T('Check')));
@@ -1853,7 +1853,7 @@ function buildDRepeat(body,ex){
     function startMic(){
       if(!cap.dict)return;active=i;var txt='';
       sink={partial:function(t){res.textContent=T('Listening: ')+t;},final:function(t){txt=(txt+' '+t).trim();evalLine(txt);},state:function(st){if(mic){mic.dataset.on=(st==='listening')?'1':'0';mic.querySelector('span').textContent=(st==='listening')?T('Listening... tap to stop'):T('Tap to speak');}}};
-      try{var pr=cap.dict.start();if(pr&&pr.catch)pr.catch(function(e){if(e&&e.code==='not_granted')micWhy(res);else res.textContent=T('Could not turn on the microphone.');});}catch(e){res.textContent=T('Could not turn on the microphone.');}
+      stopAll();try{var pr=cap.dict.start();if(pr&&pr.catch)pr.catch(function(e){if(e&&e.code==='not_granted')micWhy(res);else res.textContent=T('Could not turn on the microphone.');});}catch(e){res.textContent=T('Could not turn on the microphone.');}
     }
     if(cap.dict)mic=h('button',{type:'button',class:'mic',style:'padding:6px 12px',html:MIC_SVG+T('<span>Tap to speak</span>'),on:{click:function(){if(mic.dataset.on==='1'){try{cap.dict.stop();}catch(e){}}else{stopAll();startMic();}}}});
     var manual=h('button',{type:'button',class:'link',hidden:!!cap.dict,on:{click:function(){selfN++;best[i]=1;sfx(true);mark(i);row.style.background='var(--good-bg,#e8f6ec)';res.textContent=T('Noted.');}}},T('I read it aloud'));
@@ -1997,7 +1997,7 @@ function buildSpeak(body,ex){
   var manualBtn=h('button',{type:'button',class:'mic',hidden:canMic,on:{click:function(){L.spoken={score:1,manual:true};wordsEl.style.filter='';document.getElementById('go').disabled=false;heard.textContent=T('Noted. Tap Check to continue.');}}},T('I read it aloud'));
   function start(){
     if(!cap.dict)return;
-    try{var pr=cap.dict.start();if(pr&&pr.catch)pr.catch(function(e){manualBtn.hidden=false;dictBox.hidden=false;if(e&&e.code==='not_granted'){micWhy(heard);return;}heard.textContent=(e&&e.code==='not_granted')?T('You denied the microphone permission. Use the "I read it aloud" button below.'):T('Could not turn on the microphone. Try tapping again.');});}catch(e){manualBtn.hidden=false;dictBox.hidden=false;heard.textContent=T('Could not turn on the microphone.');}
+    stopAll();try{var pr=cap.dict.start();if(pr&&pr.catch)pr.catch(function(e){manualBtn.hidden=false;dictBox.hidden=false;if(e&&e.code==='not_granted'){micWhy(heard);return;}heard.textContent=(e&&e.code==='not_granted')?T('You denied the microphone permission. Use the "I read it aloud" button below.'):T('Could not turn on the microphone. Try tapping again.');});}catch(e){manualBtn.hidden=false;dictBox.hidden=false;heard.textContent=T('Could not turn on the microphone.');}
   }
   if(canMic){
     micBtn=h('button',{type:'button',class:'mic',id:'mic',html:MIC_SVG+T('<span>Tap to speak</span>'),on:{click:function(){
@@ -2094,7 +2094,7 @@ function buildFree(body,ex){
   var micBtn=null;
   function start(){
     if(!cap.dict)return;
-    try{var pr=cap.dict.start();if(pr&&pr.catch)pr.catch(function(e){if(e&&e.code==='not_granted'){micWhy(heard);return;}heard.textContent=T('Could not turn on the microphone. You can type your answer below.');});}
+    stopAll();try{var pr=cap.dict.start();if(pr&&pr.catch)pr.catch(function(e){if(e&&e.code==='not_granted'){micWhy(heard);return;}heard.textContent=T('Could not turn on the microphone. You can type your answer below.');});}
     catch(e){heard.textContent=T('Could not turn on the microphone. You can type your answer below.');}
   }
   if(canMic)micBtn=h('button',{type:'button',class:'mic',id:'mic',html:MIC_SVG+T('<span>Tap to speak</span>'),on:{click:function(){if(micBtn.dataset.on==='1'){try{cap.dict.stop();}catch(e){}}else{heard.textContent='';start();}}}});
@@ -2110,6 +2110,7 @@ function buildFree(body,ex){
 }
 function scoreable(w){return !(/\d/.test(w)||/^[A-Z]{2,}[.,!?]?$/.test(w)||clean(w).length<2);}
 function evalSpeech(text,ex,wordsEl,heard,typed){
+  stopAll();
   var said={};clean(text).split(' ').forEach(function(w){said[w]=1;});
   var tot=0,ok=0;
   [].forEach.call(wordsEl.children,function(sp){
@@ -2174,7 +2175,7 @@ function onSkip(){
   go.textContent=T('Continue');go.disabled=false;go.focus();
 }
 function onGo(){
-  var ex=L.queue[0];
+  stopAll();var ex=L.queue[0];
   if((ex.type==='drepeat'||ex.type==='rpresult')&&!L.answered){
     var rr=ex.result?ex.result():{pass:false,pct:0,self:false},good=rr.pass;
     if(good&&!rr.self){rollDay();S.xp+=1;S.dayXp+=1;save();renderChips();}
@@ -2428,7 +2429,7 @@ function renderExamQ(){
     mic=h('button',{type:'button',class:'mic',html:MIC_SVG+T('<span>Tap to speak</span>'),on:{click:function(){
       if(mic.dataset.on==='1'){try{cap.dict.stop();}catch(e){}return;}
       if(q.tries>=2){heard.textContent=T('You used both attempts. Tap Next.');return;}
-      heard.textContent='';try{var pr=cap.dict.start();if(pr&&pr.catch)pr.catch(function(){heard.textContent=T('Could not turn on the microphone.');});}catch(e){heard.textContent=T('Could not turn on the microphone.');}}}});
+      heard.textContent='';stopAll();try{var pr=cap.dict.start();if(pr&&pr.catch)pr.catch(function(){heard.textContent=T('Could not turn on the microphone.');});}catch(e){heard.textContent=T('Could not turn on the microphone.');}}}});
     var fin='';
     sink={partial:function(t){heard.textContent=T('Listening: ')+t;},
       final:function(t){fin=(fin+' '+t).trim();var said={};clean(fin).split(' ').forEach(function(w){said[w]=1;});var tot=0,ok=0;
