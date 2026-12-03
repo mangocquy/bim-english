@@ -861,7 +861,7 @@ function saySystemWait(text,rate,who){
 }
 // Speaks one fragment and resolves when it has finished. isPre adds a comma so the voice keeps a rising, "more to come" tone.
 var VL_VOICED=['the','this','that','these','those','they','them','then','there','than','though','their'];
-function vlLevel(){return S.vl===undefined?2:S.vl;}
+function vlLevel(){return 3;}
 /* Vietlish: respell English so a standard English voice speaks it with common Vietnamese pronunciation habits (level 1 light, 2 medium, 3 strong) */
 function vietlish(t,lv){
   return t.replace(/[A-Za-z']+/g,function(w){
@@ -873,7 +873,7 @@ function vietlish(t,lv){
     return cap?x.charAt(0).toUpperCase()+x.slice(1):x;});
 }
 function sayWait(text,rate,isPre,who,accent){
-  if(accent&&who&&isLearnerWho(who)&&vlLevel()>0)text=vietlish(text,vlLevel());
+  if(who&&isLearnerWho(who))text=vietlish(text,vlLevel());
   var t=pronounce(text)+(isPre?',':''),r=(rate||1)*(S.rate||1);
   if(HAS_PACK&&(S.voice==='auto'||!S.voice)&&AUDIO_PACK[text]){
     return new Promise(function(res){
@@ -1447,12 +1447,6 @@ function genderBar(){
     h('span',{style:'font-size:14px;color:var(--muted)'},T('I am: ')),btn('m','♂ '+T('Male')),btn('f','♀ '+T('Female')),
     S.gender?null:h('span',{style:'font-size:13px;color:var(--muted)'},T('Choose, so your lines in dialogues are read with your voice.')));
 }
-function vietlishBar(){
-  var lv=vlLevel(),opts=[[0,T('Off')],[1,T('Light')],[2,T('Medium')],[3,T('Strong')]];
-  return h('div',{role:'group','aria-label':T('Vietlish accent'),style:'display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:10px 0 0'},
-    h('span',{style:'font-size:14px;color:var(--muted)'},T('Your voice in role-play (Vietlish): ')),
-    opts.map(function(o){var on=lv===o[0];return h('button',{type:'button','aria-pressed':String(on),style:'padding:6px 14px;border:2px solid var(--ink);border-radius:999px;background:'+(on?'var(--ink)':'var(--card,#fff)')+';color:'+(on?'#fff':'var(--ink)')+';font:inherit;font-weight:600;cursor:pointer',on:{click:function(){S.vl=o[0];save();render();}}},o[1]);}));
-}
 function render(){
   rollDay();renderChips();viewEl.textContent='';
   if(view==='board')return renderBoard();
@@ -1464,7 +1458,7 @@ function render(){
   if(view==='editor')return renderEditor();
   if(view==='lib')return renderLibrary();
   viewEl.append(roleBar());
-  viewEl.append(genderBar());viewEl.append(vietlishBar());
+  if(!S.gender)viewEl.append(genderBar());
   var pct=Math.min(100,Math.round(S.dayXp/GOAL*100));
   var bar=h('div',{class:'bar',role:'progressbar','aria-valuenow':pct,'aria-valuemin':0,'aria-valuemax':100},h('i',{style:'width:'+pct+'%'}));
   viewEl.append(h('div',{class:'goal'},h('span',null,T('Today\'s goal')),bar,h('span',{style:'font-family:var(--mono)'},Math.min(S.dayXp,GOAL)+'/'+GOAL+' PT')));
