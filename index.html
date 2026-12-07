@@ -1417,10 +1417,13 @@ function buildLQuiz(body,ex){
   var scriptEl=null;
   if(d.lines.length){
     if(hasVoice()){
-      body.append(h('div',{style:'display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 14px'},
-        h('button',{type:'button',class:'go',style:'width:auto;padding:0 18px',on:{click:function(){stopAll();playDialogue(d,1,null);}}},'▶ '+T('Listen')),
-        h('button',{type:'button',class:'ghostbtn',style:'width:auto;padding:0 18px',on:{click:function(){stopAll();}}},'■ '+T('Stop')),
-        h('span',{class:'note',style:'margin:0;padding:0;border:0'},T('You can listen as many times as you like.'))));
+      if(ex.exam&&ex.playsLeft==null)ex.playsLeft=2;
+      var lb=h('button',{type:'button',class:'go',style:'width:auto;padding:0 18px',on:{click:function(){if(ex.exam){if(ex.playsLeft<=0)return;ex.playsLeft--;lbPaint();}stopAll();playDialogue(d,1,null);}}}),
+        ln0=h('span',{class:'note',style:'margin:0;padding:0;border:0'});
+      function lbPaint(){if(ex.exam){lb.textContent='▶ '+T('Listen')+' ('+ex.playsLeft+T(' left')+')';lb.disabled=ex.playsLeft<=0;ln0.textContent=T('In the exam you can listen only 2 times.');}else{lb.textContent='▶ '+T('Listen');ln0.textContent=T('You can listen as many times as you like.');}}
+      lbPaint();
+      body.append(h('div',{style:'display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 14px'},lb,
+        h('button',{type:'button',class:'ghostbtn',style:'width:auto;padding:0 18px',on:{click:function(){stopAll();}}},'■ '+T('Stop')),ln0));
     }else body.append(h('p',{class:'note'},T('No voice on this device. Read the script instead.')));
   }
   if((sp.kind==='lplan'||sp.kind==='vlabel')&&sp.img){var im=h('img',{alt:T('Plan'),style:'width:100%;max-width:560px;border:1px solid #ccd;border-radius:8px;background:#fff;margin:0 0 14px;display:block'});if(String(sp.img).indexOf('data:')===0)im.src=sp.img;else getImg(sp.img).then(function(u){if(u)im.src=u;});body.append(im);}
@@ -1445,7 +1448,7 @@ function buildLQuiz(body,ex){
       var ta2=h('textarea',{rows:'4',class:'inp',style:'width:100%','aria-label':T('Your answer'),placeholder:T('Write 2-3 sentences in English.'),on:{input:function(){vals[i]=ta2.value;}}});inputs.push(ta2);row.append(ta2);
     }else if(it.t==='dict'){
       var inp2=h('input',{class:'inp',type:'text','aria-label':T('Answer ')+(i+1),autocomplete:'off',spellcheck:'false',style:'flex:1;min-width:160px',on:{input:function(){vals[i]=inp2.value;}}});inputs.push(inp2);
-      row.append(h('div',{style:'display:flex;gap:10px;align-items:center'},hasVoice()?h('button',{type:'button',class:'spk sm','aria-label':T('Listen to this sentence'),html:SPK_SVG,on:{click:function(){stopAll();sayWait(it.say,1,false);}}}):null,inp2));
+      row.append(h('div',{style:'display:flex;gap:10px;align-items:center'},hasVoice()?h('button',{type:'button',class:'spk sm','aria-label':T('Listen to this sentence'),html:SPK_SVG,on:{click:function(ev){if(ex.exam){if(it.pl==null)it.pl=2;if(it.pl<=0)return;it.pl--;if(it.pl<=0)ev.currentTarget.disabled=true;}stopAll();sayWait(it.say,1,false);}}}):null,inp2));
     }else if(it.t==='choice'){
       row.append(h('p',{style:'margin:0 0 8px;font-weight:600'},(i+1)+'. '+it.q));
       var wrap=h('div',{class:'opts'});
@@ -1458,6 +1461,7 @@ function buildLQuiz(body,ex){
     row.append(mark);it.row=row;it.mark=mark;list.append(row);
   });
   body.append(list);
+  ex.getScore=function(){var tot=0;items.forEach(function(it,i){tot+=lsScore(it,vals[i]);});return items.length?tot/items.length:0;};
   var after=h('div',{style:'margin-top:16px',hidden:true});body.append(after);
   ex.result=function(){
     checked=true;var tot=0;
@@ -2609,14 +2613,27 @@ function exMover(q){
   if(row&&canEditDept(row.dept))parts.push(h('button',{type:'button',class:'link',on:{click:function(){hideImg();skEditDialog(row);}}},T('Edit')));
   return parts.length?h('div',{class:'skmv'},parts):null;
 }
+/* the exam takes whole task lessons from the same banks as the learning parts (Library data), shown the same way; only the answers stay hidden and listening is limited to 2 plays */
+function examTasks(sk,role){
+  var bank=sk==='V'?VTASK_BANK:sk==='R'?RTASK_BANK:sk==='L'?LISTEN_BANK:null,pool=bank?(bank[role]||[]).slice():[];
+  if(!hasVoice())pool=pool.filter(function(x){return !(x.lines&&x.lines.length);});
+  if(!pool.length)return [];
+  pool=pool.map(function(x){return {x:x,v:seenOf('ls|'+x.id).n+Math.random()*1.6};}).sort(function(a,b){return a.v-b.v;}).map(function(o){return o.x;});
+  var pick=[pool[0]],other=pool.filter(function(x){return x.kind!==pool[0].kind;})[0]||pool.filter(function(x){return x!==pool[0];})[0];
+  if(other)pick.push(other);
+  markSeen(pick.map(function(x){return {k:'ls|'+x.id};}));
+  return pick.map(function(sp){var ex={type:'lquiz',info:true,skill:sk,prompt:sp.title,kindKey:sp.kind,step:0,sp:sp,items:lsItems(sp),sk:'ls|'+sp.id,exam:true};
+    return {sec:sk,kind:'task',skk:'ls|'+sp.id,stem:sp.title,tex:ex};});
+}
 function buildExam(){
   var qs=[],role=curCls(),per=EXAM_PER;
   EXAM_ORDER.forEach(function(sk){
     var specs=[];UNITS.forEach(function(u){specs=specs.concat(skillPool(u,role,sk));});
     var sc=specs.map(function(s){return {s:s,v:seenOf(s.k).n+Math.random()*1.6};}).sort(function(a,b){return a.v-b.v;}),used={},got=[];
+    var tasks=examTasks(sk,role);tasks.forEach(function(t){got.push(t);});var per2=tasks.length?Math.max(2,per-2*tasks.length):per;
     [true,false].forEach(function(strict){
       sc.forEach(function(x){
-        if(got.length>=per||got.some(function(g){return g.skk===x.s.k;})||(strict&&used[x.s.g]))return;
+        if(got.length>=per2+tasks.length||got.some(function(g){return g.skk===x.s.k;})||(strict&&used[x.s.g]))return;
         var q=examFrom(x.s.mk(),sk,x.s);if(!q)return;used[x.s.g]=1;got.push(q);
       });
     });
@@ -2659,11 +2676,14 @@ function renderExamQ(){
   var q=EX.qs[EX.i];if(!q)return finishExam();
   sink=null;
   var n=EX.qs.length,body=h('div');
-  var exPr=h('div',{class:'prompt'},secName(q.sec)+T(' · question ')+(EX.i+1)+'/'+n),exMv=exMover(q);
+  var exPr=h('div',{class:'prompt'},secName(q.sec)+T(' · question ')+(EX.i+1)+'/'+n),exMv=q.kind==='task'?null:exMover(q);
   body.append(exMv?h('div',{style:'display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap'},exPr,exMv):exPr);
-  var choice=(q.sec==='R')||(q.sec==='V')||(q.sec==='L'&&q.kind==='mcq');
+  var isTask=q.kind==='task',choice=!isTask&&((q.sec==='R')||(q.sec==='V')||(q.sec==='L'&&q.kind==='mcq'));
   var go=h('button',{type:'button',class:'go',id:'exgo',disabled:choice?EX.sel[EX.i]===undefined:false,on:{click:exNext}},EX.i===n-1?T('Submit'):T('Next'));
-  if(choice){
+  if(isTask){
+    body.append(h('p',{class:'note',style:'margin-top:0'},T(SP_KIND[q.tex.kindKey])+' · '+T('Answers are shown after you submit the exam.')));
+    buildLQuiz(body,q.tex);
+  }else if(choice){
     var qbox=h('div'),ctx=null;
     var fillQ=function(){
       qbox.textContent='';
@@ -2772,6 +2792,7 @@ function finishExam(){
   var role=curCls(),acc={V:[],L:[],S:[],R:[],W:[]},wrong=[],wrote=[];
   EX.qs.forEach(function(q,i){
     if(q.sec==='S'){acc.S.push(q.best);return;}
+    if(q.kind==='task'){var tsc=q.tex.getScore();acc[q.sec].push(tsc);if(tsc<0.85)wrong.push({q:{stem:q.stem,answer:q.tex.items.map(lsAnswerText).join(' | ')},mine:Math.round(tsc*100)+'%'});return;}
     if(q.kind==='wr'){wrote.push({q:q,text:EX.txt[i]||''});return;}
     var sc=0,mine='';
     if(q.kind==='dict'||q.kind==='gap'||q.kind==='type'){
