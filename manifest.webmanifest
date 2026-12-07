@@ -1,7 +1,7 @@
 {
-  "name": "English For Work",
-  "short_name": "English",
-  "description": "English for work at Woh Hup Vietnam",
+  "name": "English For BIMmer",
+  "short_name": "English BIMmer",
+  "description": "English for BIMmers at Woh Hup Vietnam",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

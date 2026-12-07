@@ -1,16 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="build" content="1796638191">
+<meta name="build" content="1796638928">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>English For Work</title>
+<title>English For BIMmer</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#3D5AFE">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="English">
+<meta name="apple-mobile-web-app-title" content="English BIMmer">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -702,9 +702,9 @@ html .lessons.five .lesson .stars,html .lessons.five .lesson .stars:empty{displa
 <body>
 <div id="app">
   <header class="top"><div class="wrap tb">
-    <button type="button" class="brand" id="brandHome" aria-label="English For Work, back to home">
+    <button type="button" class="brand" id="brandHome" aria-label="English For BIMmer, back to home">
       <img class="wlogo" src="woh-hup.svg" alt="Woh Hup" width="96" height="30">
-      <span class="bname"><b>English For Work</b><small>Woh Hup Vietnam</small></span>
+      <span class="bname"><b>English For BIMmer</b><small>Woh Hup Vietnam</small></span>
     </button>
     <div class="cells">
       <span class="chip" id="chipStreak" data-label="Streak" title="Learning streak">0 days</span>
@@ -763,7 +763,7 @@ function T(s){return (LANG==='vi'&&Object.prototype.hasOwnProperty.call(VI_DICT,
 // vocab item: [english, vietnamese, example sentence containing the english term]
 // phrase item: [english sentence, vietnamese]
 var UNITS=[
- {id:'u1',level:T('English For Work'),elev:'±0.000',title:T('English For Work'),sub:T('Woh Hup Vietnam'),lessons:[]},
+ {id:'u1',level:T('English For BIMmer'),elev:'±0.000',title:T('English For BIMmer'),sub:T('Woh Hup Vietnam'),lessons:[]},
 ];
 
 /* ---------- small helpers ---------- */
@@ -3919,7 +3919,7 @@ function renderEditor(){
         if(!sc.value.trim()||ts.length<2||!md.value.trim()){show('vs'+k,T('Enter the situation, at least two key terms and a model answer.'),H.ms);return;}
         save(k,H,{scene:sc.value.trim(),terms:ts,need:+nd.value||3,model:md.value.trim()},function(){H.nm.value='';sc.value='';tm.value='';md.value='';});});})();
   }
-  function unitSel(withNew){return h('select',{class:'inp',hidden:true},[h('option',{value:'u1'},'English For Work')]);}
+  function unitSel(withNew){return h('select',{class:'inp',hidden:true},[h('option',{value:'u1'},'English For BIMmer')]);}
   function part(n,title,hint){viewEl.append(h('h3',{class:'edpart'},n+' · '+title),h('p',{class:'note edhint'},hint));}
   part(1,T("Vocabulary"),T("Words with an example sentence. They are used for the Vocabulary part and also for Writing and Listening practice."));
   wordBank();
