@@ -797,19 +797,23 @@ function sgVoice(g){
   return vs[0];
 }
 function inVoices(){try{return speechSynthesis.getVoices().filter(function(v){return /^en[-_]IN/i.test(v.lang);});}catch(e){return [];}}
+function phVoices(){try{return speechSynthesis.getVoices().filter(function(v){return /^en[-_]PH/i.test(v.lang);});}catch(e){return [];}}
 /* four online voices: Singapore female/male, India female/male. Each dialogue gives its speakers different ones. */
 function slotVoice(slot){
-  var vs=slot.slice(0,2)==='sg'?sgVoices():inVoices();if(!vs.length)return null;
-  var re=slot.charAt(2)==='m'?/wayne|prabhat|male/i:/luna|neerja|female/i;
+  var rg=slot.slice(0,2),vs=rg==='sg'?sgVoices():rg==='ph'?phVoices():inVoices();if(!vs.length)return null;
+  var re=slot.charAt(2)==='m'?/wayne|prabhat|james|male/i:/luna|neerja|rosa|female/i;
   for(var i=0;i<vs.length;i++)if(re.test(vs[i].name))return vs[i];
   return vs[0];
 }
-var VOICE_PREF={'Mr Tan':'sgm','Ms Lim':'sgf','Priya':'inf','Wei Ming':'inm','Hung':'inm'};
+var VOICE_PREF={'Mr Tan':'sgm','Ms Lim':'sgf','Priya':'inf','Wei Ming':'inm','Hung':'inm','Mr Santos':'phm','Ms Reyes':'phf','Ms Cruz':'phf','Mr Reyes':'phm','Mr Garcia':'phm','Ms Santos':'phf'};
 var DLG_VOICE={},LEARNER_NAME='You';
 function isLearnerWho(w){return !!w&&(w===LEARNER_NAME||w==='You'||w==='Learner');}
 function genderOf(w){if(S.gender&&isLearnerWho(w))return S.gender;return (SPEAKERS[w]||{g:'f'}).g;}
 function assignVoices(lines){
-  var avail=['sgf','sgm','inf','inm'].filter(function(sl,i,a){var v=slotVoice(sl);return v&&a.slice(0,i).every(function(o){return slotVoice(o)!==v;});});
+  var rgs=['sg','in','ph'].filter(function(r){return slotVoice(r+'f')||slotVoice(r+'m');}),hs=0,k0=String((lines&&lines[0]&&lines[0].en)||'');for(var q=0;q<k0.length;q++)hs=(hs*31+k0.charCodeAt(q))>>>0;
+  var first=['sg','sg','ph','in'][hs%4],order=rgs.slice().sort(function(x,y){return (x===first?0:1)-(y===first?0:1);});
+  var seq=[];order.forEach(function(r){seq.push(r+'f',r+'m');});
+  var avail=seq.filter(function(sl,i,a){var v=slotVoice(sl);return v&&a.slice(0,i).every(function(o){return slotVoice(o)!==v;});});
   var map={},used={};
   (lines||[]).forEach(function(ln){
     var w=ln.who;if(!w||map[w]||(w==='Learner'&&!S.gender))return;
