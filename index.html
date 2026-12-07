@@ -613,6 +613,11 @@ html.ui-corp .done .stats .stat{border-radius:10px}
 html.ui-corp .done .stats .stat:nth-child(1){background:#B88C1D}
 @media (max-width:560px){html.ui-corp .tabs button[aria-selected="true"]{background:transparent;color:#B88C1D}}
 html.ui-corp header.top::after{background:#B88C1D;height:4px}
+html .lessons.five .lesson .bubble svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+html .lessons.five .lesson[data-sk] .bubble{width:72px!important;height:72px!important;font-size:0!important;background:none!important;border-radius:0!important;display:block!important}
+html.ui-corp .lessons.five .lesson[data-sk] .bubble{color:#E2B547;background:none!important}
+html.ui-corp .lessons.five .lesson.on[data-sk] .bubble{color:#fff;background:none!important}
+@media (max-width:560px){html .lessons.five .lesson[data-sk] .bubble{width:60px!important;height:60px!important}}
 </style>
 </head>
 <body>
@@ -1374,6 +1379,13 @@ function gapOf(text){
    Each time one is opened it draws 10 random questions from that area's bank for the chosen role (Junior, Senior or Coor). ---------- */
 var SKILL_N=10;
 var SKILL_ORDER=['V','W','R','L','S'];
+var SKILL_SVG={
+ V:'<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="9" width="32" height="30" rx="4"/><path d="M17 31l7-15 7 15M19.5 26h9"/></svg>',
+ W:'<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M31 9l8 8L18 38l-10 2 2-10zM27 13l8 8"/></svg>',
+ R:'<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 14C19 10 12 10 7 12v25c5-2 12-2 17 2 5-4 12-4 17-2V12c-5-2-12-2-17 2zM24 14v25"/></svg>',
+ L:'<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 30v-6a15 15 0 0 1 30 0v6M11 28h3a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-1a4 4 0 0 1-4-4v-6a2 2 0 0 1 2-2zM37 28h-3a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h1a4 4 0 0 0 4-4v-6a2 2 0 0 0-2-2z"/></svg>',
+ S:'<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="18" y="6" width="12" height="22" rx="6"/><path d="M12 22a12 12 0 0 0 24 0M24 34v8M17 42h14"/></svg>'
+};
 var SKILL_ICON={V:'🔤',L:'🎧',S:'🗣',R:'📖',W:'✍'};
 function unitLv(u){var m=/^u(\d)$/.exec(u.id||'');return m?+m[1]:null;}
 function itemTier(l,id,i){var t=TIER_OF[id];return t==='j'?'junior':t==='s'?'senior':t==='c'?'coor':lessonTier(l,i);}
@@ -1887,7 +1899,7 @@ function render(){
       var sid='s:'+role0+':'+u.id+':'+sk,st=S.done[sid]||0,n=skillPool(u,role0,sk).length+(sk==='L'?(LISTEN_BANK[role0]||[]).length:0)+(sk==='R'?(RTASK_BANK[role0]||[]).length:0)+(sk==='V'?(VTASK_BANK[role0]||[]).length:0),open=n>0,isNext=false;
       if(open&&!st&&!nextFound){nextFound=true;isNext=true;}
       row.append(h('button',{type:'button',class:'lesson','data-sk':sk,'data-done':st?1:0,'data-next':isNext?1:0,disabled:!open,'aria-label':SK[sk],on:{click:function(){startSkill(u,sk);}}},
-        h('span',{class:'bubble'},SKILL_ICON[sk]),
+        h('span',{class:'bubble',html:SKILL_SVG[sk]}),
         h('span',{class:'ltitle'},SK[sk]),
         h('span',{class:'stars'},st?'★'.repeat(st)+'☆'.repeat(3-st):'')));
     });
