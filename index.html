@@ -568,6 +568,26 @@ html.ui-fine .tabs button[aria-selected="true"]{background:transparent;color:#3D
 #pwaHelp .box{background:#fff;border-radius:18px;max-width:380px;width:100%;padding:18px;color:#0D1B2A}
 #pwaHelp ol{margin:10px 0 14px;padding-left:20px;line-height:1.6;font-size:16px}
 #pwaHelp button{width:100%;background:#3D5AFE;color:#fff;border:0;border-radius:12px;padding:10px;font:inherit;font-weight:700}
+
+/* ---- home: five equal square skill tiles, 3 + 2 ---- */
+html .lessons.five{display:grid!important;grid-template-columns:repeat(3,1fr)!important;gap:12px!important;max-width:520px!important;margin:14px auto!important;padding:0!important;justify-content:stretch}
+html .lessons.five::before{display:none!important}
+html .lessons.five .lesson,html.ui-tiles .lessons.five .lesson[data-sk],html.ui-fine .lessons.five .lesson[data-sk]{width:auto!important;min-width:0;aspect-ratio:1/1;grid-column:auto!important;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:8px 4px;color:#fff}
+html .lessons.five .lesson .bubble{width:auto;height:auto;background:none;border:0;box-shadow:none;font-size:40px;line-height:1}
+html .lessons.five .lesson .ltitle{font-size:16px;font-weight:700;color:inherit}
+html .lessons.five .lesson .stars{font-size:12px;min-height:0}
+html .lessons.five .lesson.on{outline:3px solid var(--ink,#0D1B2A);outline-offset:2px;transform:translateY(-2px)}
+html .lessons.five .lesson[data-sk="V"]{background:#3D5AFE}html .lessons.five .lesson[data-sk="W"]{background:#F0508A}html .lessons.five .lesson[data-sk="R"]{background:#1FA85A}html .lessons.five .lesson[data-sk="L"]{background:#FF7A1A}html .lessons.five .lesson[data-sk="S"]{background:#8A4DFF}
+html .lessons.five .lesson:disabled{background:#C5CDD9!important}
+.spcard .spd,.spcard .spgo,.spcard .spn{display:none!important}
+.spcard{padding-right:14px!important}
+@media (max-width:560px){html .lessons.five{gap:8px!important}html .lessons.five .lesson .bubble{font-size:34px}html .lessons.five .lesson .ltitle{font-size:14px}}
+html .lessons.five .lesson .ltitle::after{content:none!important;display:none!important}
+html .lessons.five .lesson[data-next="1"]{box-shadow:none!important}
+html .lessons.five .lesson[data-next="1"] .bubble{animation:none!important;box-shadow:none!important;border:0!important}
+html .lessons.five .lesson[data-next="1"] .ltitle{text-decoration:none!important}
+html .lessons.five .lesson .bubble{background:none!important;border:0!important;box-shadow:none!important}
+html .lessons.five .lesson .stars:empty{display:none}
 </style>
 </head>
 <body>
@@ -1471,17 +1491,16 @@ function startSpeakKind(unit,kind){
 }
 var SP_ICON={shadow:'🎙',role:'🎭',area:'🧩',story:'🖼',debate:'⚖'},SP_COL={shadow:'#8ecae6',role:'#ffb4a2',area:'#ffd166',story:'#b8e0a0',debate:'#cdb4f6'};
 function openSpeakMenu(unit){
-  var role=curCls(),old=document.getElementById('spmenu');if(old){old.remove();return;}['lsmenu','rsmenu'].forEach(function(x){var o3=document.getElementById(x);if(o3)o3.remove();});
+  var role=curCls(),old=document.getElementById('spmenu');if(old){old.remove();markSkill(null);return;}['lsmenu','rsmenu'].forEach(function(x){var o3=document.getElementById(x);if(o3)o3.remove();});
   var row=viewEl.querySelector('.lessons.five');if(!row)return;
   var bank=SPEAK_BANK[role]||[],grid=h('div',{class:'spgrid'}),menu=h('div',{id:'spmenu',style:'margin:14px 0;padding:16px;border:2px solid var(--ink);border-radius:14px;background:var(--paper,#f6f8fa)'},h('p',{style:'margin:0 0 12px;font-weight:700;font-size:18px'},T('Choose how to practise speaking')),grid);
   ['shadow','role','area','story','debate'].forEach(function(k){
     var n=bank.filter(function(x){return spKinds(x).indexOf(k)>=0;}).length;
     grid.append(h('button',{type:'button',class:'spcard',disabled:!n,style:'--spc:'+SP_COL[k],'aria-label':T(SP_KIND[k]),on:{click:function(){startSpeakKind(unit,k);}}},
-      h('span',{class:'spi','aria-hidden':'true'},SP_ICON[k]),h('span',{class:'spn'},String(n)),
-      h('span',{class:'spt'},T(SP_KIND[k])),h('span',{class:'spd'},T(SP_DESC[k])),
-      n?h('span',{class:'spgo'},T('Start')+' ▶'):null));
+      h('span',{class:'spi','aria-hidden':'true'},SP_ICON[k]),
+      h('span',{class:'spt'},T(SP_KIND[k]))));
   });
-  row.after(menu);
+  row.after(menu);markSkill('S');
 }
 /* ---------- Listening: seven kinds of listening tasks ---------- */
 var LISTEN_BANK={junior:[],senior:[],coor:[]};
@@ -1697,19 +1716,19 @@ function startListenKind(unit,kind){
   begin({unit:unit,lesson:lesson,queue:[ex],mode:'skill',again:function(){startListenKind(unit,kind);}});
 }
 function openListenMenu(unit,skill){
-  skill=skill||'L';var isR=skill==='R',isV=skill==='V',mid=isV?'vsmenu':isR?'rsmenu':'lsmenu',role=curCls(),old=document.getElementById(mid);if(old){old.remove();return;}
+  skill=skill||'L';var isR=skill==='R',isV=skill==='V',mid=isV?'vsmenu':isR?'rsmenu':'lsmenu',role=curCls(),old=document.getElementById(mid);if(old){old.remove();markSkill(null);return;}
   ['spmenu','lsmenu','rsmenu','vsmenu'].forEach(function(x){var o=document.getElementById(x);if(o)o.remove();});
   var row=viewEl.querySelector('.lessons.five');if(!row)return;
   var bank=(isV?VTASK_BANK:isR?RTASK_BANK:LISTEN_BANK)[role]||[],ord=isV?VS_ORDER:isR?RS_ORDER:LS_ORDER,mix=isV?'vmix':isR?'rmix':'lmix',grid=h('div',{class:'spgrid'}),menu=h('div',{id:mid,style:'margin:14px 0;padding:16px;border:2px solid var(--ink);border-radius:14px;background:var(--paper,#f6f8fa)'},h('p',{style:'margin:0 0 12px;font-weight:700;font-size:18px'},T(isV?'Choose how to practise vocabulary':isR?'Choose how to practise reading':'Choose how to practise listening')),grid);
   ord.concat([mix]).forEach(function(k){
     var n=k===mix?skillPool(unit,role,skill).length:bank.filter(function(x){return x.kind===k;}).length;
     grid.append(h('button',{type:'button',class:'spcard',disabled:!n,style:'--spc:'+SP_COL[k],'aria-label':T(SP_KIND[k]),on:{click:function(){if(k===mix)startSkill(unit,skill,true);else startListenKind(unit,k);}}},
-      h('span',{class:'spi','aria-hidden':'true'},SP_ICON[k]),h('span',{class:'spn'},String(n)),
-      h('span',{class:'spt'},T(SP_KIND[k])),h('span',{class:'spd'},T(SP_DESC[k])),
-      n?h('span',{class:'spgo'},T('Start')+' ▶'):null));
+      h('span',{class:'spi','aria-hidden':'true'},SP_ICON[k]),
+      h('span',{class:'spt'},T(SP_KIND[k]))));
   });
-  row.after(menu);
+  row.after(menu);markSkill(skill);
 }
+function markSkill(sk){var r=viewEl.querySelector('.lessons.five');if(!r)return;Array.prototype.forEach.call(r.querySelectorAll('.lesson'),function(b){var on=!!sk&&b.getAttribute('data-sk')===sk;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on?'true':'false');});}
 function startSkill(unit,skill,plain){
   var role=curCls();
   if(skill==='S'&&(SPEAK_BANK[role]||[]).length)return openSpeakMenu(unit);
@@ -1801,14 +1820,14 @@ var ROLES={junior:{n:'Junior',cap:1,d:T('Class A: basics')},senior:{n:'Senior',c
 function isUnlocked(unit,i){return lessonTier(unit.lessons[i],i)===(ROLES[S.role]?S.role:'coor');}
 function roleLessonIds(){var m={};UNITS.forEach(function(u){u.lessons.forEach(function(l,i){if(lessonTier(l,i)===S.role)m[l.id]=1;});});return m;}
 function roleBar(){
-  if(GAS.active&&GAS.me&&!GAS.me.admin){var rr=ROLES[S.role]||ROLES.junior;return h('p',{class:'note',style:'margin:14px 0 0'},T('Your class: ')+rr.n+' · '+rr.d);}
+  if(GAS.active&&GAS.me&&!GAS.me.admin){var rr=ROLES[S.role]||ROLES.junior;return document.createDocumentFragment();}
   return document.createDocumentFragment();
 }
 function genderBar(){
   function btn(g,label){return h('button',{type:'button','aria-pressed':String(S.gender===g),style:'padding:6px 14px;border:2px solid var(--ink);border-radius:999px;background:'+(S.gender===g?'var(--ink)':'var(--card,#fff)')+';color:'+(S.gender===g?'#fff':'var(--ink)')+';font:inherit;font-weight:600;cursor:pointer',on:{click:function(){S.gender=g;save();render();}}},label);}
   return h('div',{role:'group','aria-label':T('I am'),style:'display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:10px 0 0'},
     h('span',{style:'font-size:14px;color:var(--muted)'},T('I am: ')),btn('m','♂ '+T('Male')),btn('f','♀ '+T('Female')),
-    S.gender?null:h('span',{style:'font-size:13px;color:var(--muted)'},T('Choose, so your lines in dialogues are read with your voice.')));
+    null);
 }
 function render(){
   rollDay();renderChips();viewEl.textContent='';
@@ -1838,13 +1857,8 @@ function render(){
         h('span',{class:'ltitle'},SK[sk]),
         h('span',{class:'stars'},st?'★'.repeat(st)+'☆'.repeat(3-st):'')));
     });
-    if(document.documentElement.classList.contains('ui-tiles')){
-      var nx=SKILL_ORDER.filter(function(k){return row.querySelector('[data-sk="'+k+'"][data-next="1"]');})[0]||'V';
-      viewEl.append(h('div',{class:'hero','data-sk':nx},h('span',{class:'hk'},T('Today\'s lesson')),h('div',{class:'hr'},h('i',{'aria-hidden':'true'},SKILL_ICON[nx]),h('b',null,SK[nx])),h('button',{type:'button',class:'hgo',on:{click:function(){startSkill(u,nx);}}},T('Start'))));
-    }
     viewEl.append(h('section',{class:'unit'},row));
   }
-  viewEl.append(h('p',{class:'note'},T('There are five parts: Vocabulary, Writing, Reading, Listening and Speaking. Every time you open one you get 10 random questions from the question bank of your role (Junior, Senior or Coor). Each question you answer right on the first try earns 1 PT.')));
 }
 /* ---------- glossary and "my words" ---------- */
 var glossQ='',glossF='all',glossListEl=null;
