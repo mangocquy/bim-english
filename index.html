@@ -467,8 +467,6 @@ header.top .wrap>div{font-weight:800}
 
 /* ===== UI: Bright Tiles v1 (phone only, switch with ?ui=tiles, back with ?ui=bold) ===== */
 .hero{display:none}
-@media (max-width:560px){
-html.ui-tiles body{padding-bottom:84px}
 html.ui-tiles .hero{display:flex;flex-direction:column;gap:10px;background:#FF7A1A;color:#fff;border:3px solid #0D1B2A;border-radius:20px;box-shadow:0 5px 0 #0D1B2A;padding:14px;margin:14px 0 4px}
 html.ui-tiles .hero[data-sk="V"]{background:#3D5AFE}html.ui-tiles .hero[data-sk="W"]{background:#F0508A}html.ui-tiles .hero[data-sk="R"]{background:#1FA85A}html.ui-tiles .hero[data-sk="S"]{background:#8A4DFF}
 html.ui-tiles .hero .hk{font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;opacity:.9}
@@ -488,12 +486,6 @@ html.ui-tiles .lesson .stars{color:#FFE27A;font-size:14px;letter-spacing:1px;min
 html.ui-tiles .lessons.five .lesson[data-next="1"]{box-shadow:0 0 0 4px #FFC83D,0 4px 0 4px #0D1B2A}
 html.ui-tiles .lessons.five .lesson:disabled{background:#B8C2D0;opacity:.8}
 html.ui-tiles .unit{margin:0;padding:0}
-html.ui-tiles .tabs{position:fixed;left:0;right:0;bottom:0;top:auto;z-index:50;background:#fff;border-top:3px solid #0D1B2A;border-bottom:0;padding:0}
-html.ui-tiles .tabs .wrap{display:flex;justify-content:space-around;gap:2px;padding:5px 4px 8px;overflow-x:auto}
-html.ui-tiles .tabs button{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:0;border:0;border-radius:12px;background:transparent;box-shadow:none;color:#5B6B7C;font-size:12px;font-weight:600;padding:3px 6px;white-space:nowrap}
-html.ui-tiles .tabs button::before{font-size:22px;line-height:1.1;content:"•"}
-html.ui-tiles #tabLearn::before{content:"⌂"}html.ui-tiles #tabExam::before{content:"✎"}html.ui-tiles #tabHod::before{content:"♛"}html.ui-tiles #tabLib::before{content:"▤"}html.ui-tiles #tabEditor::before{content:"✐"}html.ui-tiles #tabAdmin::before{content:"⚙"}html.ui-tiles #tabGloss::before{content:"Aa"}html.ui-tiles #tabChat::before{content:"☺"}
-html.ui-tiles .tabs button[aria-selected="true"]{background:#E3E9FF;color:#3D5AFE}
 html.ui-tiles .goal .bar{height:16px;border:2.5px solid #0D1B2A;border-radius:9px;overflow:hidden;background:#fff}
 html.ui-tiles .goal .bar i{background:#FFC83D}
 html.ui-tiles .done .stats .stat:nth-child(1){background:#FFC83D}
@@ -501,10 +493,8 @@ html.ui-tiles .done .stats .stat:nth-child(2){background:#1FA85A;color:#fff}
 html.ui-tiles .done .stats .stat:nth-child(3){background:#FF7A1A;color:#fff}
 html.ui-tiles .done .stats .stat span{color:inherit}
 html.ui-tiles .done .big{color:#F5A300}
-}
 
 /* ===== UI: Fine Line v1 (default on phones; ?ui=fine, ?ui=tiles = Bright Tiles, ?ui=bold = Bold Site) ===== */
-@media (max-width:560px){
 html.ui-fine body{background:#F6F8FC}
 html.ui-fine header.top{background:#3D5AFE;border-bottom:0;backdrop-filter:none}
 html.ui-fine .brand .wlogo{background:#fff;border-radius:8px;padding:3px 8px;border-right:0;height:30px;box-sizing:content-box}
@@ -527,8 +517,6 @@ html.ui-fine .lessons.five .lesson[data-next="1"]{box-shadow:0 0 0 2px #FFC83D}
 html.ui-fine .lessons.five .lesson:disabled{background:#C5CDD9}
 html.ui-fine .goal .bar{height:8px;border:0.5px solid #B5C0D0;border-radius:5px}
 html.ui-fine .goal .bar i{background:#F5A300}
-html.ui-fine .tabs{border-top:0.5px solid #C9D2E0}
-html.ui-fine .tabs button[aria-selected="true"]{background:transparent;color:#3D5AFE}
 html.ui-fine .spcard{background:#fff;border:0.5px solid #C9D2E0;border-radius:14px;box-shadow:none;min-height:54px}
 html.ui-fine .spcard:hover:not(:disabled){box-shadow:none}
 html.ui-fine .spcard .spi{border-radius:11px;box-shadow:none;color:#fff}
@@ -538,6 +526,29 @@ html.ui-fine .done .stats .stat:nth-child(1){background:#F5A300;color:#fff}
 html.ui-fine .done .go{border:0;box-shadow:none;border-radius:14px}
 html.ui-fine .ghostbtn{border:0.5px solid #C9D2E0;border-radius:14px;box-shadow:none}
 html.ui-fine .note{border-width:0.5px}
+
+
+html.ui-tiles .hero,html.ui-tiles .lessons.five{max-width:100%}
+@media (min-width:561px){
+html.ui-tiles .lessons.five{grid-template-columns:repeat(6,1fr)}
+html.ui-tiles .lessons.five .lesson{grid-column:span 2}
+html.ui-tiles .lessons.five .lesson[data-sk="L"]{grid-column:span 3}
+html.ui-tiles .lessons.five .lesson[data-sk="S"]{grid-column:span 3}
+html.ui-tiles .lessons.five .lesson .bubble{width:60px;height:60px;font-size:32px}
+html.ui-fine .tabs button{background:#fff;border:0.5px solid #C9D2E0;border-radius:999px;box-shadow:none;color:#3B4A5C}
+html.ui-fine .tabs button[aria-selected="true"]{background:#3D5AFE;border-color:#3D5AFE;color:#fff}
+html.ui-fine .spcard .spd{color:#5B6B7C}
+}
+@media (max-width:560px){
+html.ui-tiles body{padding-bottom:84px}
+html.ui-tiles .tabs{position:fixed;left:0;right:0;bottom:0;top:auto;z-index:50;background:#fff;border-top:3px solid #0D1B2A;border-bottom:0;padding:0}
+html.ui-tiles .tabs .wrap{display:flex;justify-content:space-around;gap:2px;padding:5px 4px 8px;overflow-x:auto}
+html.ui-tiles .tabs button{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:0;border:0;border-radius:12px;background:transparent;box-shadow:none;color:#5B6B7C;font-size:12px;font-weight:600;padding:3px 6px;white-space:nowrap}
+html.ui-tiles .tabs button::before{font-size:22px;line-height:1.1;content:"•"}
+html.ui-tiles #tabLearn::before{content:"⌂"}html.ui-tiles #tabExam::before{content:"✎"}html.ui-tiles #tabHod::before{content:"♛"}html.ui-tiles #tabLib::before{content:"▤"}html.ui-tiles #tabEditor::before{content:"✐"}html.ui-tiles #tabAdmin::before{content:"⚙"}html.ui-tiles #tabGloss::before{content:"Aa"}html.ui-tiles #tabChat::before{content:"☺"}
+html.ui-tiles .tabs button[aria-selected="true"]{background:#E3E9FF;color:#3D5AFE}
+html.ui-fine .tabs{border-top:0.5px solid #C9D2E0}
+html.ui-fine .tabs button[aria-selected="true"]{background:transparent;color:#3D5AFE}
 }
 </style>
 </head>
