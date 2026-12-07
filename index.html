@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="build" content="1796634148">
+<meta name="build" content="1796634517">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>English For Work</title>
@@ -1081,9 +1081,24 @@ function slotVoice(slot){
   return vs[0];
 }
 var VOICE_PREF={'Mr Tan':'sgm','Ms Lim':'sgf','Priya':'inf','Wei Ming':'inm','Hung':'inm','Mr Santos':'phm','Ms Reyes':'phf','Ms Cruz':'phf','Mr Reyes':'phm','Mr Garcia':'phm','Ms Santos':'phf'};
+/* gender from the speaker's name: a title (Mr/Ms) first, then the first name. Unknown names return '' */
+var NAME_M=' mr mister sir mike michael john david james peter paul tom thomas mark daniel jason kevin eric chris christopher alexander andrew anthony brian richard robert william henry jack jim joe samuel steve steven ryan ben benjamin adam ahmad ahmed raj rahul ravi arjun amit anil sanjay vijay suresh ramesh kenneth ken wayne hung minh tuan tu nam long duc dung hai hieu hoang huy khanh khoa kien loc nghia phong phuc quang quan son thang thinh tien trung trong truong viet vinh vu dat cuong giang hanh hiep luong manh nhan quoc sang toan tri ';
+var NAME_F=' hoa ms mrs miss madam mdm mary anna ann anne jane jennifer jenny jessica linda lisa sarah susan karen helen emma emily olivia sophia grace alice julia laura rachel rebecca nancy amy angela catherine kate katie maria rosa rose priya neha pooja anita sunita sita lakshmi kavita divya meena neerja aisha fatima siti nurul mei xin ling hui ying jing fang lan linh mai huong thu ha ngoc trang thao thuy phuong nhung oanh yen hanh diep uyen vy quynh loan lien nga nguyet ';
+function nameGender(w){
+  if(!w)return '';
+  var parts=String(w).toLowerCase().replace(/[.,]/g,'').split(/\s+/).filter(Boolean);
+  if(!parts.length)return '';
+  var t=parts[0];
+  if(t==='mr'||t==='mister'||t==='sir')return 'm';
+  if(t==='ms'||t==='mrs'||t==='miss'||t==='madam'||t==='mdm')return 'f';
+  var first=parts[0];
+  var hitM=NAME_M.indexOf(' '+first+' ')>=0,hitF=NAME_F.indexOf(' '+first+' ')>=0;
+  if(hitM&&!hitF)return 'm';if(hitF&&!hitM)return 'f';
+  return '';
+}
 var DLG_VOICE={},LEARNER_NAME='You';
 function isLearnerWho(w){return !!w&&(w===LEARNER_NAME||w==='You'||w==='Learner');}
-function genderOf(w){if(S.gender&&isLearnerWho(w))return S.gender;return (SPEAKERS[w]||{g:'f'}).g;}
+function genderOf(w){if(S.gender&&isLearnerWho(w))return S.gender;if(SPEAKERS[w])return SPEAKERS[w].g;return nameGender(w)||'f';}
 var VOICE_MAP=(typeof WeakMap!=='undefined')?new WeakMap():null;
 /* Every speaker of a dialogue gets a different voice of the right gender, picked at random from all the regions
    (Singapore, India, Philippines). A full play rolls new voices; single lines of the same dialogue keep them. */
@@ -1104,7 +1119,7 @@ function assignVoices(lines,reroll){
 function speakerVoice(who){
   if(!who)return null;var sl=DLG_VOICE[who]||VOICE_PREF[who];
   var v=sl&&slotVoice(sl);if(v)return v;
-  var g=SPEAKERS[who]?SPEAKERS[who].g:'f';return sgVoice(g);
+  return sgVoice(genderOf(who));
 }
 function sysVoice(){
   if(S.voice==='sg'||S.voice==='auto'||!S.voice){var sv=sgVoice('f');if(sv)return sv;}
@@ -1292,7 +1307,7 @@ function sayWait(text,rate,isPre,who,accent){
   if((S.voice==='auto'||!S.voice)&&sgVoices().length)return saySystemWait(t,r,who);
   if(S.voice==='auto'||!S.voice){
     if(PIPER.st===0)piperInit();
-    var pg=(S.gender&&isLearnerWho(who))?S.gender:(who&&SPEAKERS[who]?(SPEAKERS[who].v||SPEAKERS[who].g):'f');
+    var pg=(S.gender&&isLearnerWho(who))?S.gender:(who&&SPEAKERS[who]?(SPEAKERS[who].v||SPEAKERS[who].g):(nameGender(who)||'f'));
     if(piperOn(text))return piperPlay(t,r,pg).catch(function(){PIPER.st=-1;return saySystemWait(t,r,who);});
     if(PIPER.st===1&&!(HAS_PACK&&AUDIO_PACK[text])){var my1=gapId;return piperWait().then(function(ok){if(my1!==gapId)return;if(ok&&piperOn(text))return piperPlay(t,r,pg).catch(function(){PIPER.st=-1;return saySystemWait(t,r,who);});return saySystemWait(t,r,who);});}
   }
