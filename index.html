@@ -1418,12 +1418,24 @@ function buildLQuiz(body,ex){
   if(d.lines.length){
     if(hasVoice()){
       if(ex.exam&&ex.playsLeft==null)ex.playsLeft=2;
-      var lb=h('button',{type:'button',class:'go',style:'width:auto;padding:0 18px',on:{click:function(){if(ex.exam){if(ex.playsLeft<=0)return;ex.playsLeft--;lbPaint();}stopAll();playDialogue(d,1,null);}}}),
+      var playing=false,ptok=0;
+      var lb=h('button',{type:'button',class:'go',style:'width:auto;padding:0 18px;min-width:150px',on:{click:function(){
+          if(playing){stopAll();return;}
+          if(ex.exam){if(ex.playsLeft<=0)return;ex.playsLeft--;}
+          var my=++ptok;playing=true;lbPaint();
+          var pr=playDialogue(d,1,null);
+          onStopHook=function(){if(my===ptok){playing=false;lbPaint();}};
+          pr.then(function(){if(my===ptok){playing=false;onStopHook=null;lbPaint();}});
+        }}}),
         ln0=h('span',{class:'note',style:'margin:0;padding:0;border:0'});
-      function lbPaint(){if(ex.exam){lb.textContent='▶ '+T('Listen')+' ('+ex.playsLeft+T(' left')+')';lb.disabled=ex.playsLeft<=0;ln0.textContent=T('In the exam you can listen only 2 times.');}else{lb.textContent='▶ '+T('Listen');ln0.textContent=T('You can listen as many times as you like.');}}
+      function lbPaint(){
+        if(playing){lb.textContent='■ '+T('Stop');lb.disabled=false;}
+        else if(ex.exam){lb.textContent='▶ '+T('Listen')+' ('+ex.playsLeft+T(' left')+')';lb.disabled=ex.playsLeft<=0;}
+        else lb.textContent='▶ '+T('Listen');
+        ln0.textContent=ex.exam?T('In the exam you can listen only 2 times.'):T('You can listen as many times as you like.');
+      }
       lbPaint();
-      body.append(h('div',{style:'display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 14px'},lb,
-        h('button',{type:'button',class:'ghostbtn',style:'width:auto;padding:0 18px',on:{click:function(){stopAll();}}},'■ '+T('Stop')),ln0));
+      body.append(h('div',{style:'display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 14px'},lb,ln0));
     }else body.append(h('p',{class:'note'},T('No voice on this device. Read the script instead.')));
   }
   if((sp.kind==='lplan'||sp.kind==='vlabel')&&sp.img){var im=h('img',{alt:T('Plan'),style:'width:100%;max-width:560px;border:1px solid #ccd;border-radius:8px;background:#fff;margin:0 0 14px;display:block'});if(String(sp.img).indexOf('data:')===0)im.src=sp.img;else getImg(sp.img).then(function(u){if(u)im.src=u;});body.append(im);}
