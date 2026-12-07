@@ -432,6 +432,17 @@ header.top .wrap>div{font-weight:800}
 @media (max-width:560px){.rolebar{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.rolebar button,.rolebar button:first-child,.rolebar button:last-child{padding:8px 9px;min-width:0}.rolebar button b{font-size:17px;gap:5px}.rolebar button b::before{width:11px;height:11px}.rolebar button span{font-size:11px;line-height:1.25}.brand{font-size:21px}nav.tabs button{padding:5px 12px;font-size:15px}}
 @media (max-width:560px){.brand .bname b{font-size:17px}.brand .wlogo{height:24px;padding-right:8px}.brand{gap:8px}}
 @media (prefers-reduced-motion:reduce){.lesson[data-next="1"] .bubble{animation:none}}
+
+.podium{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:12px;align-items:end;margin:22px 0 12px}
+.pod{border:2.5px solid var(--ink);border-radius:16px;padding:12px 8px 14px;text-align:center;box-shadow:0 5px 0 0 var(--ink);background:var(--card);min-width:0}
+.pod .crown{display:flex;justify-content:center;margin:-34px 0 4px}
+.pod .pn{font-family:var(--display);font-weight:800;font-size:17px;line-height:1.15;word-break:break-word}
+.pod .pv{margin-top:6px}.pod .pv b{font-family:var(--display);font-size:30px;margin-right:4px}.pod .pv span{color:var(--muted);font-size:14px}
+.pod1{background:#FFF1B8;padding-top:20px;order:2}.pod2{background:#E9EDF2;order:1}.pod3{background:#F8DCC5;order:3}
+.pod.me{outline:3px solid var(--c-v,#3D5AFE);outline-offset:2px}
+.podium{padding-top:30px}
+@media (max-width:560px){.podium{gap:8px}.pod .pn{font-size:14px}.pod .pv b{font-size:24px}.pod .crown svg{width:34px;height:26px}}
+.board.rk li .rank{color:var(--muted)!important;font-weight:500!important}
 </style>
 </head>
 <body>
@@ -457,7 +468,7 @@ header.top .wrap>div{font-weight:800}
     <button type="button" id="tabBoard" aria-selected="false">Leaderboard</button>
     <button type="button" id="tabLib" aria-selected="false" hidden>Library</button>
     <button type="button" id="tabEditor" aria-selected="false" hidden>Edit lessons</button>
-    <button type="button" id="tabHod" aria-selected="false" hidden>Progress</button>
+    <button type="button" id="tabHod" aria-selected="false">Ranking</button>
     <button type="button" id="tabAdmin" aria-selected="false" hidden>Admin</button>
   </div></nav>
   <main><div class="wrap" id="view"></div></main>
@@ -529,6 +540,9 @@ var MIC_SVG='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke=
 var KEY='bim-english-v1';
 var S={gender:'',xp:0,streak:0,lastDay:'',day:'',dayXp:0,done:{},voice:'auto',rate:1,prefV:0,review:{},known:{},custom:[],exams:[],role:'coor',roleSet:false,seen:{}};
 try{var raw=localStorage.getItem(KEY);if(raw){var p=JSON.parse(raw);if(p&&typeof p==='object')S=Object.assign(S,p);}}catch(e){}
+function monthKey(){return new Date(Date.now()+7*3600000).toISOString().slice(0,7);}
+function monN(){return (S.mon&&S.mon.m===monthKey())?(S.mon.n||0):0;}
+function monBump(id){var m=monthKey(),d=dayKey();if(!S.mon||S.mon.m!==m)S.mon={m:m,n:0,last:{}};if(!S.mon.last)S.mon.last={};if(S.mon.last[id]===d)return;S.mon.last[id]=d;S.mon.n=(S.mon.n||0)+1;}
 if(!S.seen||typeof S.seen!=='object')S.seen={};
 if(!S.prefV){S.rate=1;if(!S.voice||S.voice==='auto'||String(S.voice).indexOf('claude:')===0)S.voice='auto';S.prefV=1;} /* one-time: default Singapore voice, speed 1.00 */
 S.voice='auto';
@@ -648,6 +662,7 @@ function ROLES_OK(r){return r==='junior'||r==='senior'||r==='coor';}
 function mergeCloud(c){
   if(!c)return;
   var d=c.done||{};for(var k in d){if(!S.done[k]||S.done[k]<d[k])S.done[k]=d[k];}
+  if(c.mon&&c.mon.m===monthKey()&&(!S.mon||S.mon.m!==c.mon.m||(c.mon.n||0)>(S.mon.n||0)))S.mon=c.mon;
   if((c.xp||0)>S.xp)S.xp=c.xp;
   if(!S.gender&&(c.gender==='m'||c.gender==='f'))S.gender=c.gender;
   if((c.lastDay||'')>S.lastDay){S.lastDay=c.lastDay;S.streak=c.streak||0;}
@@ -665,8 +680,8 @@ function pushNow(){
   clearTimeout(pushT);pushT=null;
   if(!cap.db||!cap.uid)return Promise.resolve();
   try{
-    var a=Promise.resolve(cap.db.doc('data/users/'+cap.uid+'/progress/main').set({xp:S.xp,gender:S.gender||'',streak:S.streak,lastDay:S.lastDay,done:S.done,review:S.review,known:S.known,custom:S.custom,exams:S.exams||[],seen:S.seen||{},role:S.role,roleSet:S.roleSet,at:Date.now()})).then(function(){syncState.ok++;syncState.at=Date.now();}).catch(function(){syncState.err++;});
-    var b=Promise.resolve(cap.db.doc('scores/'+cap.uid).set({xp:S.xp,streak:liveStreak(),lessons:Object.keys(S.done).length,role:S.role,exam:(S.exams&&S.exams.length)?S.exams[S.exams.length-1]:null,at:Date.now()})).catch(function(){});
+    var a=Promise.resolve(cap.db.doc('data/users/'+cap.uid+'/progress/main').set({xp:S.xp,gender:S.gender||'',streak:S.streak,lastDay:S.lastDay,done:S.done,review:S.review,known:S.known,custom:S.custom,exams:S.exams||[],seen:S.seen||{},mon:S.mon||null,role:S.role,roleSet:S.roleSet,at:Date.now()})).then(function(){syncState.ok++;syncState.at=Date.now();}).catch(function(){syncState.err++;});
+    var b=Promise.resolve(cap.db.doc('scores/'+cap.uid).set({xp:S.xp,streak:liveStreak(),lessons:Object.keys(S.done).length,mon:monthKey(),monN:monN(),role:S.role,exam:(S.exams&&S.exams.length)?S.exams[S.exams.length-1]:null,at:Date.now()})).catch(function(){});
     return Promise.all([a,b]);
   }catch(e){return Promise.resolve();}
 }
@@ -683,7 +698,7 @@ function initCloud(){
   useCap('sample').then(function(sm){cap.sample=sm;if(view==='chat')render();});
   Promise.all([useCap('user'),useCap('db')]).then(function(r){
     cap.user=r[0];cap.db=r[1];
-    try{Promise.resolve(cap.user&&cap.user.isOwner?cap.user.isOwner():false).then(function(o){cap.owner=!!o;document.getElementById('tabHod').hidden=!o;document.getElementById('tabAdmin').hidden=!o;updateTabs();ensureAdmin();if(view==='gloss')render();});}catch(e){}
+    try{Promise.resolve(cap.user&&cap.user.isOwner?cap.user.isOwner():false).then(function(o){cap.owner=!!o;document.getElementById('tabAdmin').hidden=!o;updateTabs();ensureAdmin();if(view==='gloss')render();});}catch(e){}
     if(!cap.db||!cap.user){board.failed=true;cap.authFail=true;updateTabs();return;}
     return Promise.resolve(cap.user.id()).then(function(id){
       cap.uid=id;
@@ -697,7 +712,7 @@ function subscribeBoard(){
     var q=cap.db.collection('scores').orderBy('xp','desc').limit(100);
     q.onSnapshot(function(snap){
       var docs=snap.docs||(Array.isArray(snap)?snap:[]);
-      board.rows=docs.map(function(d){var o=typeof d.data==='function'?d.data():d;return {id:d.id||o.id,xp:o.xp||0,streak:o.streak||0,lessons:o.lessons||0,exam:o.exam||null,role:o.role||''};});
+      board.rows=docs.map(function(d){var o=typeof d.data==='function'?d.data():d;return {id:d.id||o.id,xp:o.xp||0,streak:o.streak||0,lessons:o.lessons||0,mon:o.mon||'',monN:o.monN||0,exam:o.exam||null,role:o.role||''};});
       board.ready=true;board.failed=false;
       var ids=board.rows.map(function(r){return r.id;});
       Promise.resolve(cap.user.profiles(ids)).then(function(ps){
@@ -1679,7 +1694,7 @@ function render(){
   if(view==='gloss')return renderGloss();
   if(view==='exam')return renderExamHome();
   if(view==='chat')return renderChat();
-  if(view==='hod')return renderHod();
+  if(view==='hod')return renderRanking();
   if(view==='admin')return renderAdmin();
   if(view==='editor')return renderEditor();
   if(view==='lib')return renderLibrary();
@@ -2620,7 +2635,7 @@ function finish(){
   rollDay();
   S.xp+=gain;S.dayXp+=gain;
   if(S.lastDay!==dayKey()){S.streak=(S.lastDay===yesterdayKey())?S.streak+1:1;S.lastDay=dayKey();}
-  if(L.mode==='lesson'||L.mode==='skill'){var id=L.lesson.id;if(!S.done[id]||S.done[id]<stars)S.done[id]=stars;}
+  if(L.mode==='lesson'||L.mode==='skill'){var id=L.lesson.id;if(!S.done[id]||S.done[id]<stars)S.done[id]=stars;monBump(id);}
   save();
   var lesson=L.lesson,again=L.again;
   lessonEl.textContent='';
@@ -3051,6 +3066,43 @@ function renderHod(){
       h('span',{class:'xp'},e?e.total+'/100':'—'),h('span',{class:'hb','data-band':e?e.band:'none'},bandLabel(e))));
   });
   viewEl.append(h('div',{class:'board'},shown.length?ol:h('p',{class:'note',style:'padding:12px 16px'},T('Nobody is in this group.'))));
+}
+/* ---------- Ranking: lessons finished this month, reset on the 1st (Vietnam time) ---------- */
+function crownSvg(rank){
+  var c=rank===1?['#FFC83D','#B8860B']:rank===2?['#D5DBE3','#7C8794']:['#E0955A','#8F4E1C'];
+  return '<svg viewBox="0 0 64 48" width="44" height="33" aria-hidden="true"><path d="M6 38 L2 12 L18 24 L32 6 L46 24 L62 12 L58 38 Z" fill="'+c[0]+'" stroke="#0D1B2A" stroke-width="3" stroke-linejoin="round"/><rect x="6" y="38" width="52" height="7" rx="2" fill="'+c[1]+'" stroke="#0D1B2A" stroke-width="3"/><circle cx="2" cy="12" r="3.5" fill="'+c[0]+'" stroke="#0D1B2A" stroke-width="2.5"/><circle cx="32" cy="6" r="3.5" fill="'+c[0]+'" stroke="#0D1B2A" stroke-width="2.5"/><circle cx="62" cy="12" r="3.5" fill="'+c[0]+'" stroke="#0D1B2A" stroke-width="2.5"/></svg>';
+}
+function renderRanking(){
+  var mk=monthKey(),parts=mk.split('-'),mname=new Date(Date.UTC(+parts[0],+parts[1]-1,1)).toLocaleString('en-GB',{month:'long',year:'numeric',timeZone:'UTC'});
+  var next=Date.UTC(+parts[0],+parts[1],1)-7*3600000,days=Math.max(1,Math.ceil((next-Date.now())/86400000));
+  viewEl.append(h('h2',{class:'vh'},T('Ranking')+' · '+mname));
+  viewEl.append(h('p',{class:'note'},T('Ranked by the number of lessons finished this month. Each lesson counts once a day. The ranking starts again from zero on the 1st of every month, in ')+days+T(days===1?' day.':' days.')));
+  if(board.failed&&!board.rows.length){viewEl.append(h('p',{class:'note'},T('Could not connect to the ranking. Lessons still work normally and are saved on this device.')));return;}
+  if(!board.ready){viewEl.append(h('p',{class:'note'},T('Loading the ranking...')));return;}
+  var rows=board.rows.filter(function(r){return r.mon===mk&&r.monN>0;});
+  if(!rows.some(function(r){return r.id===cap.uid})&&monN()>0)rows.push({id:cap.uid,monN:monN(),xp:S.xp,streak:liveStreak(),mon:mk});
+  rows.sort(function(a,b){return b.monN-a.monN||b.xp-a.xp;});
+  if(!rows.length){viewEl.append(h('p',{class:'note'},T('Nobody has finished a lesson this month yet. Be the first.')));return;}
+  var top=h('div',{class:'podium'});
+  rows.slice(0,3).forEach(function(r,i){
+    var nm=board.names[r.id]||(r.id===cap.uid?T('You'):T('Colleague'));
+    var card=h('div',{class:'pod pod'+(i+1)+(r.id===cap.uid?' me':'')});
+    var cr=h('div',{class:'crown','aria-label':T(['1st place','2nd place','3rd place'][i])});cr.innerHTML=crownSvg(i+1);
+    card.append(cr,h('div',{class:'pn'},nm+(r.id===cap.uid&&board.names[r.id]?T(' (you)'):'')),h('div',{class:'pv'},h('b',null,String(r.monN)),h('span',null,T(r.monN===1?' lesson':' lessons'))));
+    top.append(card);
+  });
+  viewEl.append(top);
+  var rest=rows.slice(3),mei=rows.findIndex(function(r){return r.id===cap.uid;});
+  if(rest.length){
+    var ol=h('ol',{start:'4'});
+    rest.slice(0,17).forEach(function(r,i){
+      var nm=board.names[r.id]||(r.id===cap.uid?T('You'):T('Colleague'));
+      ol.append(h('li',{class:r.id===cap.uid?'me':''},h('span',{class:'rank'},String(i+4)),h('span',null,nm+(r.id===cap.uid&&board.names[r.id]?T(' (you)'):'')),h('span',{class:'xp'},r.monN+T(' lessons')),h('span',{class:'chip'},r.streak+T(' days'))));
+    });
+    viewEl.append(h('div',{class:'board rk'},ol));
+  }
+  if(mei>=20)viewEl.append(h('p',{class:'note'},T('Your rank: ')+(mei+1)+' / '+rows.length));
+  else if(mei<0&&monN()===0)viewEl.append(h('p',{class:'note'},T('Finish a lesson to enter the ranking.')));
 }
 function hodManual(csv){
   var ta=h('textarea',{rows:8,style:'width:100%',readonly:true},csv),sh=h('div',{class:'sheet'},h('div',{role:'dialog','aria-label':T('CSV table')},h('h3',null,T('CSV table')),h('p',{style:'margin:0 0 8px;color:var(--muted)'},T('Select all, then copy.')),ta,h('div',{class:'row'},h('button',{type:'button',class:'go',on:{click:function(){sh.remove();}}},T('Close')))));
@@ -4260,7 +4312,7 @@ function gasMenu(){
   document.body.append(sh);
 }
 
-if(location.hash==='#bimdebug'){window.__bim={VBASE:function(){return VTASK_BASE},vlDiagram:vlDiagram,sayWait:sayWait,playDialogue:playDialogue,VB:function(){return VTASK_BANK},vietlish:vietlish,LB:function(){return LISTEN_BANK},RB:function(){return RTASK_BANK},lsValid:lsValid,finishExam:function(){finishExam()},assignVoices:assignVoices,gender:function(g){S.gender=g;},genderOf:genderOf,EX:function(){return EX},contrib:function(){return contrib},buildTyped:buildTyped,exMover:function(q){return exMover(q)},buildChoice:buildChoice,startSkill:function(u,k){startSkill(u,k)},orig:function(){return SK_ORIGIN},skillPool:function(u,r,k){return skillPool(u,r,k)},units:function(){return UNITS},unitsRaw:function(){return UNITS_RAW;},img:{IMGS:function(){return IMGS},attach:attachImgHover,tools:imgTools,resize:resizeJpeg,pop:function(){return imgPop},get:getImg,call:function(f){gasCall=f}},skillPoolRef:function(){return skillPool;},makeWebSpeech:makeWebSpeech,unitsApplied:function(){return UNITS;},preloadVoices:preloadVoices,assignVoices:assignVoices,slotVoice:slotVoice,voicesReset:function(){VOICES_READY=false;},libDelete:libDelete,libRows:libRows,libSave:libSave,renderLibrary:renderLibrary,libUI:libUI,libMapRef:function(){return libMap;},rebuildUnits:rebuildUnits,READ:function(){return READ_BANK;},WRITE:function(){return WRITE_BANK;},migrateDepts:migrateDepts,canEditDept:canEditDept,isTeacher:isTeacher,myDepts:myDepts,roleName:roleName,renderEditor:renderEditor,contribRef:function(){return contrib;},recompute:recompute,canEditContent:canEditContent,applyMyRole:applyMyRole,setRoles:function(m){rolesMap=m;},getRoles:function(){return rolesMap;},cap:cap,cfgRef:function(){return cfg;},renderAdmin:renderAdmin,viewEl:viewEl,saveCfgStub:function(f){saveCfg=f;},setGas:function(f){gasCall=f;},GAS:GAS,loadAudio:gasLoadAudio,pack:function(){return AUDIO_PACK;},h:h,startExam:(typeof startExam==='function'?startExam:null),sfx:sfx,SFX:SFX,startLesson:startLesson,buildLesson:buildLesson,buildExam:buildExam,UNITS:function(){return UNITS;},S:function(){return S;},allItems:allItems,L:function(){return L;},EX:function(){return EX;},skillPool:skillPool,itemTier:itemTier,TIER_OF:TIER_OF,EX_TIER:EX_TIER,startSkill:startSkill,say:say,sayWait:sayWait,stopAll:stopAll,PIPER:PIPER,cap:cap,REPORTS:REPORTS,renderReports:renderReports,renderExamQ:(typeof renderExamQ==='function'?renderExamQ:null)};}
+if(location.hash==='#bimdebug'){window.__bim={board:function(){return board},VBASE:function(){return VTASK_BASE},vlDiagram:vlDiagram,sayWait:sayWait,playDialogue:playDialogue,VB:function(){return VTASK_BANK},vietlish:vietlish,LB:function(){return LISTEN_BANK},RB:function(){return RTASK_BANK},lsValid:lsValid,finishExam:function(){finishExam()},assignVoices:assignVoices,gender:function(g){S.gender=g;},genderOf:genderOf,EX:function(){return EX},contrib:function(){return contrib},buildTyped:buildTyped,exMover:function(q){return exMover(q)},buildChoice:buildChoice,startSkill:function(u,k){startSkill(u,k)},orig:function(){return SK_ORIGIN},skillPool:function(u,r,k){return skillPool(u,r,k)},units:function(){return UNITS},unitsRaw:function(){return UNITS_RAW;},img:{IMGS:function(){return IMGS},attach:attachImgHover,tools:imgTools,resize:resizeJpeg,pop:function(){return imgPop},get:getImg,call:function(f){gasCall=f}},skillPoolRef:function(){return skillPool;},makeWebSpeech:makeWebSpeech,unitsApplied:function(){return UNITS;},preloadVoices:preloadVoices,assignVoices:assignVoices,slotVoice:slotVoice,voicesReset:function(){VOICES_READY=false;},libDelete:libDelete,libRows:libRows,libSave:libSave,renderLibrary:renderLibrary,libUI:libUI,libMapRef:function(){return libMap;},rebuildUnits:rebuildUnits,READ:function(){return READ_BANK;},WRITE:function(){return WRITE_BANK;},migrateDepts:migrateDepts,canEditDept:canEditDept,isTeacher:isTeacher,myDepts:myDepts,roleName:roleName,renderEditor:renderEditor,contribRef:function(){return contrib;},recompute:recompute,canEditContent:canEditContent,applyMyRole:applyMyRole,setRoles:function(m){rolesMap=m;},getRoles:function(){return rolesMap;},cap:cap,cfgRef:function(){return cfg;},renderAdmin:renderAdmin,viewEl:viewEl,saveCfgStub:function(f){saveCfg=f;},setGas:function(f){gasCall=f;},GAS:GAS,loadAudio:gasLoadAudio,pack:function(){return AUDIO_PACK;},h:h,startExam:(typeof startExam==='function'?startExam:null),sfx:sfx,SFX:SFX,startLesson:startLesson,buildLesson:buildLesson,buildExam:buildExam,UNITS:function(){return UNITS;},S:function(){return S;},allItems:allItems,L:function(){return L;},EX:function(){return EX;},skillPool:skillPool,itemTier:itemTier,TIER_OF:TIER_OF,EX_TIER:EX_TIER,startSkill:startSkill,say:say,sayWait:sayWait,stopAll:stopAll,PIPER:PIPER,cap:cap,REPORTS:REPORTS,renderReports:renderReports,renderExamQ:(typeof renderExamQ==='function'?renderExamQ:null)};}
 render();
 (function(){var c=document.getElementById('chipWho');if(c)c.addEventListener('click',function(){if(GAS.active)gasMenu();else if(!inCloud())gasOpenLogin();});})();
 gasBoot().then(function(){initCloud();if(!inCloud()&&location.hash!=='#bimdebug')gasOpenLogin(true);if(GAS.active)gasLoadAudio(curCls()).then(function(ok){if(ok&&typeof render==='function'){try{render();}catch(e){}}});});
