@@ -971,9 +971,7 @@ function saySystemWait(text,rate,who){
       if(!('speechSynthesis' in window)){res();return;}
       var u=new SpeechSynthesisUtterance(text),v=sysVoice(),sp=who?SPEAKERS[who]:null;
       var auto=(S.voice==='auto'||!S.voice),sgv=null;
-      var lrn=!!(who&&isLearnerWho(who));
-      if(lrn){var uv=usVoice(S.gender||'f');if(uv){v=uv;sgv=null;}}
-      else if(S.voice==='sg'||auto)sgv=who?speakerVoice(who):sgVoice('f');
+      if(S.voice==='sg'||auto)sgv=who?speakerVoice(who):sgVoice('f');
       if(sgv)v=sgv;
       else if(sp&&!(S.voice&&String(S.voice).indexOf('sys:')===0)){var vs=enVoices();if(vs.length)v=vs[sp.idx%Math.min(vs.length,4)];}
       if(v){u.voice=v;u.lang=v.lang;}else u.lang='en-US';
@@ -1004,7 +1002,6 @@ function vietlish(t,lv){
     return cap?x.charAt(0).toUpperCase()+x.slice(1):x;});
 }
 function sayWait(text,rate,isPre,who,accent){
-  if(who&&isLearnerWho(who))text=vietlish(text,vlLevel());
   var t=pronounce(text)+(isPre?',':''),r=(rate||1)*RATE();
   if(HAS_PACK&&(S.voice==='auto'||!S.voice)&&AUDIO_PACK[text]){
     return new Promise(function(res){
@@ -1013,7 +1010,7 @@ function sayWait(text,rate,isPre,who,accent){
     });
   }
   var lrn=!!(who&&isLearnerWho(who));
-  if((S.voice==='auto'||!S.voice)&&sgVoices().length&&!lrn)return saySystemWait(t,r,who);
+  if((S.voice==='auto'||!S.voice)&&sgVoices().length)return saySystemWait(t,r,who);
   if(S.voice==='auto'||!S.voice){
     if(PIPER.st===0)piperInit();
     var pg=(S.gender&&isLearnerWho(who))?S.gender:(who&&SPEAKERS[who]?(SPEAKERS[who].v||SPEAKERS[who].g):'f');
@@ -4195,7 +4192,7 @@ function gasMenu(){
   document.body.append(sh);
 }
 
-if(location.hash==='#bimdebug'){window.__bim={VB:function(){return VTASK_BANK},vietlish:vietlish,LB:function(){return LISTEN_BANK},RB:function(){return RTASK_BANK},lsValid:lsValid,finishExam:function(){finishExam()},assignVoices:assignVoices,gender:function(g){S.gender=g;},genderOf:genderOf,EX:function(){return EX},contrib:function(){return contrib},buildTyped:buildTyped,exMover:function(q){return exMover(q)},buildChoice:buildChoice,startSkill:function(u,k){startSkill(u,k)},orig:function(){return SK_ORIGIN},skillPool:function(u,r,k){return skillPool(u,r,k)},units:function(){return UNITS},unitsRaw:function(){return UNITS_RAW;},img:{IMGS:function(){return IMGS},attach:attachImgHover,tools:imgTools,resize:resizeJpeg,pop:function(){return imgPop},get:getImg,call:function(f){gasCall=f}},skillPoolRef:function(){return skillPool;},makeWebSpeech:makeWebSpeech,unitsApplied:function(){return UNITS;},preloadVoices:preloadVoices,assignVoices:assignVoices,slotVoice:slotVoice,voicesReset:function(){VOICES_READY=false;},libDelete:libDelete,libRows:libRows,libSave:libSave,renderLibrary:renderLibrary,libUI:libUI,libMapRef:function(){return libMap;},rebuildUnits:rebuildUnits,READ:function(){return READ_BANK;},WRITE:function(){return WRITE_BANK;},migrateDepts:migrateDepts,canEditDept:canEditDept,isTeacher:isTeacher,myDepts:myDepts,roleName:roleName,renderEditor:renderEditor,contribRef:function(){return contrib;},recompute:recompute,canEditContent:canEditContent,applyMyRole:applyMyRole,setRoles:function(m){rolesMap=m;},getRoles:function(){return rolesMap;},cap:cap,cfgRef:function(){return cfg;},renderAdmin:renderAdmin,viewEl:viewEl,saveCfgStub:function(f){saveCfg=f;},setGas:function(f){gasCall=f;},GAS:GAS,loadAudio:gasLoadAudio,pack:function(){return AUDIO_PACK;},h:h,startExam:(typeof startExam==='function'?startExam:null),sfx:sfx,SFX:SFX,startLesson:startLesson,buildLesson:buildLesson,buildExam:buildExam,UNITS:function(){return UNITS;},S:function(){return S;},allItems:allItems,L:function(){return L;},EX:function(){return EX;},skillPool:skillPool,itemTier:itemTier,TIER_OF:TIER_OF,EX_TIER:EX_TIER,startSkill:startSkill,say:say,sayWait:sayWait,stopAll:stopAll,PIPER:PIPER,cap:cap,REPORTS:REPORTS,renderReports:renderReports,renderExamQ:(typeof renderExamQ==='function'?renderExamQ:null)};}
+if(location.hash==='#bimdebug'){window.__bim={sayWait:sayWait,playDialogue:playDialogue,VB:function(){return VTASK_BANK},vietlish:vietlish,LB:function(){return LISTEN_BANK},RB:function(){return RTASK_BANK},lsValid:lsValid,finishExam:function(){finishExam()},assignVoices:assignVoices,gender:function(g){S.gender=g;},genderOf:genderOf,EX:function(){return EX},contrib:function(){return contrib},buildTyped:buildTyped,exMover:function(q){return exMover(q)},buildChoice:buildChoice,startSkill:function(u,k){startSkill(u,k)},orig:function(){return SK_ORIGIN},skillPool:function(u,r,k){return skillPool(u,r,k)},units:function(){return UNITS},unitsRaw:function(){return UNITS_RAW;},img:{IMGS:function(){return IMGS},attach:attachImgHover,tools:imgTools,resize:resizeJpeg,pop:function(){return imgPop},get:getImg,call:function(f){gasCall=f}},skillPoolRef:function(){return skillPool;},makeWebSpeech:makeWebSpeech,unitsApplied:function(){return UNITS;},preloadVoices:preloadVoices,assignVoices:assignVoices,slotVoice:slotVoice,voicesReset:function(){VOICES_READY=false;},libDelete:libDelete,libRows:libRows,libSave:libSave,renderLibrary:renderLibrary,libUI:libUI,libMapRef:function(){return libMap;},rebuildUnits:rebuildUnits,READ:function(){return READ_BANK;},WRITE:function(){return WRITE_BANK;},migrateDepts:migrateDepts,canEditDept:canEditDept,isTeacher:isTeacher,myDepts:myDepts,roleName:roleName,renderEditor:renderEditor,contribRef:function(){return contrib;},recompute:recompute,canEditContent:canEditContent,applyMyRole:applyMyRole,setRoles:function(m){rolesMap=m;},getRoles:function(){return rolesMap;},cap:cap,cfgRef:function(){return cfg;},renderAdmin:renderAdmin,viewEl:viewEl,saveCfgStub:function(f){saveCfg=f;},setGas:function(f){gasCall=f;},GAS:GAS,loadAudio:gasLoadAudio,pack:function(){return AUDIO_PACK;},h:h,startExam:(typeof startExam==='function'?startExam:null),sfx:sfx,SFX:SFX,startLesson:startLesson,buildLesson:buildLesson,buildExam:buildExam,UNITS:function(){return UNITS;},S:function(){return S;},allItems:allItems,L:function(){return L;},EX:function(){return EX;},skillPool:skillPool,itemTier:itemTier,TIER_OF:TIER_OF,EX_TIER:EX_TIER,startSkill:startSkill,say:say,sayWait:sayWait,stopAll:stopAll,PIPER:PIPER,cap:cap,REPORTS:REPORTS,renderReports:renderReports,renderExamQ:(typeof renderExamQ==='function'?renderExamQ:null)};}
 render();
 (function(){var c=document.getElementById('chipWho');if(c)c.addEventListener('click',function(){if(GAS.active)gasMenu();else if(!inCloud())gasOpenLogin();});})();
 gasBoot().then(function(){initCloud();if(!inCloud()&&location.hash!=='#bimdebug')gasOpenLogin(true);if(GAS.active)gasLoadAudio(curCls()).then(function(ok){if(ok&&typeof render==='function'){try{render();}catch(e){}}});});
