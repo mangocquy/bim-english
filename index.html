@@ -4057,7 +4057,7 @@ function renderAdmin(){
 /* ---------- own backend: sign-up and login without Claude (Google Apps Script + Google Sheet) ---------- */
 var GAS_URL_EMBED='https://script.google.com/macros/s/AKfycbzL9OU62krVRpujZxcBGY_oy3A-dEdk9_3pa8W-RyhRuG32TsCtQzv3qNtyaEmBrZG3GA/exec'/*GAS_URL*/;
 var GAS={url:'',tok:'',me:null,active:false,caps:{}};
-try{GAS.url=localStorage.getItem('bim-gas-url')||GAS_URL_EMBED;GAS.tok=localStorage.getItem('bim-gas-token')||'';}catch(e){GAS.url=GAS_URL_EMBED;}
+try{GAS.url=GAS_URL_EMBED||localStorage.getItem('bim-gas-url')||'';if(GAS_URL_EMBED&&localStorage.getItem('bim-gas-url')&&localStorage.getItem('bim-gas-url')!==GAS_URL_EMBED)localStorage.removeItem('bim-gas-url');GAS.tok=localStorage.getItem('bim-gas-token')||'';}catch(e){GAS.url=GAS_URL_EMBED;}
 if(!GAS.url)GAS.url=GAS_URL_EMBED;
 if(!GAS.tok&&String(window.name).indexOf('bimtok:')===0)GAS.tok=String(window.name).slice(7);
 function inCloud(){return GAS.active||!!(window.claude&&window.claude.use);}
@@ -4188,7 +4188,7 @@ function gasOpenLogin(force){
     if(busy)return;busy=true;msg=T('Processing...');paint(true);
     if(!GAS.url){busy=false;msg=T('Enter the server address.');paint();return;}
     gasCall(action,payload).then(function(j){busy=false;if(j&&j.ok){done(j);}else{msg=(j&&j.error)||T('Error');if(j&&j.code==='unverified'){mode='verify';email=payload.email;}paint();}})
-      .catch(function(){busy=false;msg=T('Could not connect to the server. Check the address and your network.');paint();});
+      .catch(function(e){busy=false;msg=T('Could not connect to the server. Check the address and your network.')+' ('+((e&&e.name==='AbortError')?'timeout':String((e&&e.message)||'network'))+' · '+String(GAS.url||'').slice(-14)+')';paint();});
   }
   function finish(j){gasSession(j.token,j.user);appReload();}
   function paint(keep){
