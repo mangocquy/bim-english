@@ -4335,15 +4335,20 @@ function gasCall(action,payload){
 }
 function gasErr(j){return {code:(j&&j.code)||'error',message:(j&&j.error)?T(j.error):T('Connection error')};}
 var gasSubs=[],gasRT=null;
-function gasPoll(sub){
+function gasPoll(sub,force){
+  if(sub.busy)return;
+  if(!force&&sub.skip>0){sub.skip--;return;}
+  sub.busy=true;
   gasCall('list',{col:sub.name,orderBy:sub.q.orderBy,dir:sub.q.dir,limit:sub.q.lim}).then(function(j){
-    if(!j||!j.ok){if(sub.err)sub.err(gasErr(j));return;}
+    sub.busy=false;
+    if(!j||!j.ok){sub.fails=(sub.fails||0)+1;sub.skip=Math.min(8,sub.fails);if(sub.err)sub.err(gasErr(j));return;}
+    sub.fails=0;sub.skip=0;
     var sig=JSON.stringify(j.docs);if(sig===sub.last)return;sub.last=sig;
     sub.cb({docs:j.docs.map(function(d){return {id:d.id,data:function(){return d.data;}};})});
-  }).catch(function(e){if(sub.err)sub.err(e);});
+  }).catch(function(e){sub.busy=false;sub.fails=(sub.fails||0)+1;sub.skip=Math.min(8,sub.fails);if(sub.err)sub.err(e);});
 }
-function gasRefresh(){clearTimeout(gasRT);gasRT=setTimeout(function(){gasSubs.forEach(gasPoll);},400);}
-setInterval(function(){if(GAS.active&&!document.hidden)gasSubs.forEach(gasPoll);},25000);
+function gasRefresh(){clearTimeout(gasRT);gasRT=setTimeout(function(){gasSubs.forEach(function(s){gasPoll(s,true);});},1200);}
+setInterval(function(){if(GAS.active&&!document.hidden)gasSubs.forEach(function(s){gasPoll(s);});},60000);
 function gasDb(){
   function chk(j){if(!j||!j.ok)throw gasErr(j);return j;}
   return {
