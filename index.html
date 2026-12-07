@@ -3196,7 +3196,7 @@ function renderHod(){
 /* ---------- PWA: service worker + install bar ---------- */
 (function(){
   var inFrame=false;try{inFrame=window.self!==window.top;}catch(e){inFrame=true;}
-  if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost')&&!inFrame){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}
+  if('serviceWorker' in navigator){try{navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){r.unregister();});}).catch(function(){});if(window.caches)caches.keys().then(function(ks){ks.forEach(function(k){caches.delete(k);});}).catch(function(){});}catch(e){}}
   var bar=document.getElementById('pwaBar');if(!bar||inFrame)return;
   var standalone=(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true;
   if(standalone)return;
