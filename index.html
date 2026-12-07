@@ -1002,6 +1002,7 @@ function sysVoice(){
   if(S.voice&&S.voice.indexOf('sys:')===0){var u=S.voice.slice(4);for(var i=0;i<vs.length;i++)if(vs[i].voiceURI===u)return vs[i];}
   return vs[0]||null;
 }
+var DIAG={build:'ios-2',err:'',started:0,calls:0};
 function saySystem(text,rate){
   try{
     if(!('speechSynthesis' in window))return;
@@ -1009,6 +1010,7 @@ function saySystem(text,rate){
     var u=new SpeechSynthesisUtterance(text),v=sysVoice();
     if(v){u.voice=v;u.lang=v.lang;}else u.lang='en-US';
     u.rate=Math.max(0.5,Math.min(1.5,rate));u.pitch=1;
+    DIAG.calls++;u.onstart=function(){DIAG.started++;};u.onerror=function(e){DIAG.err=(e&&e.error)||'error';};
     speechSynthesis.speak(u);
   }catch(e){}
 }
@@ -1068,7 +1070,7 @@ function piperPlay(text,rate,g){
     return new Promise(function(res){
       var a=new Audio(u);a.playbackRate=Math.max(0.5,Math.min(1.5,rate));curAudio=a;
       a.onended=function(){res();};a.onerror=function(){res();};
-      var p=a.play();if(p&&p.catch)p.catch(function(){res();});
+      var p=a.play();if(p&&p.catch)p.catch(function(e){DIAG.err='audio:'+((e&&e.name)||'blocked');res();});
     });
   });
 }
@@ -1240,16 +1242,16 @@ function openVoiceSheet(){
     rate.addEventListener('input',function(){rateOut.textContent=parseFloat(rate.value).toFixed(2)+'x';});
     rate.addEventListener('change',function(){var v=parseFloat(rate.value);saveCfg({depts:cfg.depts,mods:cfg.mods,rate:v}).catch(function(){});});
   }
-  var sh;
+  var sh,diag=h('div',{style:'font:12px/1.4 var(--mono,monospace);color:var(--muted);margin:10px 0 0;word-break:break-word'},'');
   var who=h('div',{style:'padding:10px;border:1.5px solid var(--ink);border-radius:8px;background:var(--card);color:var(--ink)'},
     h('div',{style:'font-weight:600'},T('Singapore voices')),
     h('div',{style:'font-size:14px;color:var(--muted);margin-top:2px'},T('Luna (female) and Wayne (male)')));
   sh=h('div',{class:'sheet'},h('div',{role:'dialog','aria-label':T('Voice')},
     h('h3',null,T('Voice')),
-    who,
+    who,diag,
     h('div',{style:'display:flex;justify-content:space-between;margin:14px 0 4px;font-size:14px;color:var(--muted)'},h('label',{for:'rateRange'},T('Speed')),rateOut),rate||h('div',{class:'note',style:'margin:4px 0 0'},T('The reading speed is set by the admin for everyone.')),
     h('div',{class:'row'},
-      h('button',{type:'button',class:'ghostbtn',on:{click:function(){S.voice='auto';say('Could you send me the section by Thursday noon, Singapore time?');}}},T('Try listening')),
+      h('button',{type:'button',class:'ghostbtn',on:{click:function(){S.voice='auto';say('Could you send me the section by Thursday noon, Singapore time?');setTimeout(function(){var n=0,en=0;try{var vs=speechSynthesis.getVoices();n=vs.length;en=vs.filter(function(v){return /^en/i.test(v.lang);}).length;}catch(e){}diag.textContent='build '+DIAG.build+' · iOS '+(IS_IOS?'yes':'no')+' · voices '+n+' (en '+en+') · piper '+PIPER.st+' · speak '+DIAG.calls+' · started '+DIAG.started+' · error '+(DIAG.err||'none');},2500);}}},T('Try listening')),
       h('button',{type:'button',class:'go',on:{click:function(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}sh.remove();}}},T('Done')))));
   document.body.append(sh);
 }
