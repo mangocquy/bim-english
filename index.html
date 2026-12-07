@@ -502,6 +502,43 @@ html.ui-tiles .done .stats .stat:nth-child(3){background:#FF7A1A;color:#fff}
 html.ui-tiles .done .stats .stat span{color:inherit}
 html.ui-tiles .done .big{color:#F5A300}
 }
+
+/* ===== UI: Fine Line v1 (default on phones; ?ui=fine, ?ui=tiles = Bright Tiles, ?ui=bold = Bold Site) ===== */
+@media (max-width:560px){
+html.ui-fine body{background:#F6F8FC}
+html.ui-fine header.top{background:#3D5AFE;border-bottom:0;backdrop-filter:none}
+html.ui-fine .brand .wlogo{background:#fff;border-radius:8px;padding:3px 8px;border-right:0;height:30px;box-sizing:content-box}
+html.ui-fine .brand .bname b{color:#fff;font-weight:500;letter-spacing:.06em}
+html.ui-fine .brand .bname small{color:rgba(255,255,255,.8)}
+html.ui-fine .cells{border:0}
+html.ui-fine .chip{background:transparent;color:#fff;border:0;border-left:0.5px solid rgba(255,255,255,.45)}
+html.ui-fine .chip::before,html.ui-fine .chip[data-label]::before{color:rgba(255,255,255,.8)}
+html.ui-fine .chip.btn:hover{background:rgba(255,255,255,.15)}
+html.ui-fine #btnLang .on{color:#FFC83D}
+html.ui-fine .rolebar{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:#E6EBF4;border:0;border-radius:11px;padding:3px;margin-top:12px}
+html.ui-fine .rolebar button{border:0;border-radius:8px;background:transparent;color:#5B6B7C;box-shadow:none}
+html.ui-fine .rolebar button[aria-pressed="true"]{background:#fff;color:#0D1B2A;border:0.5px solid #C9D2E0;box-shadow:none}
+html.ui-fine .rolebar button b{text-transform:none;font-weight:500}
+html.ui-fine .hero{border:0.5px solid rgba(13,27,42,.35);box-shadow:none;border-radius:20px}
+html.ui-fine .hero .hgo{border:0;box-shadow:none;border-radius:12px;color:#C2530A}
+html.ui-fine .hero[data-sk="V"] .hgo{color:#2A44D6}html.ui-fine .hero[data-sk="W"] .hgo{color:#C22B66}html.ui-fine .hero[data-sk="R"] .hgo{color:#127A3F}html.ui-fine .hero[data-sk="S"] .hgo{color:#5A2BC2}
+html.ui-fine .lessons.five .lesson{border:0.5px solid rgba(13,27,42,.35);box-shadow:none;border-radius:16px}
+html.ui-fine .lessons.five .lesson[data-next="1"]{box-shadow:0 0 0 2px #FFC83D}
+html.ui-fine .lessons.five .lesson:disabled{background:#C5CDD9}
+html.ui-fine .goal .bar{height:8px;border:0.5px solid #B5C0D0;border-radius:5px}
+html.ui-fine .goal .bar i{background:#F5A300}
+html.ui-fine .tabs{border-top:0.5px solid #C9D2E0}
+html.ui-fine .tabs button[aria-selected="true"]{background:transparent;color:#3D5AFE}
+html.ui-fine .spcard{background:#fff;border:0.5px solid #C9D2E0;border-radius:14px;box-shadow:none;min-height:54px}
+html.ui-fine .spcard:hover:not(:disabled){box-shadow:none}
+html.ui-fine .spcard .spi{border-radius:11px;box-shadow:none;color:#fff}
+html.ui-fine .spcard .spn{background:#EDF1F8;color:#3B4A5C;border:0.5px solid #C9D2E0}
+html.ui-fine .done .stats .stat{border:0.5px solid rgba(13,27,42,.35);border-radius:14px;box-shadow:none}
+html.ui-fine .done .stats .stat:nth-child(1){background:#F5A300;color:#fff}
+html.ui-fine .done .go{border:0;box-shadow:none;border-radius:14px}
+html.ui-fine .ghostbtn{border:0.5px solid #C9D2E0;border-radius:14px;box-shadow:none}
+html.ui-fine .note{border-width:0.5px}
+}
 </style>
 </head>
 <body>
@@ -599,7 +636,7 @@ var MIC_SVG='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke=
 var KEY='bim-english-v1';
 var S={gender:'',xp:0,streak:0,lastDay:'',day:'',dayXp:0,done:{},voice:'auto',rate:1,prefV:0,review:{},known:{},custom:[],exams:[],role:'coor',roleSet:false,seen:{}};
 try{var raw=localStorage.getItem(KEY);if(raw){var p=JSON.parse(raw);if(p&&typeof p==='object')S=Object.assign(S,p);}}catch(e){}
-(function(){try{var q=(location.search.match(/[?&]ui=([a-z]+)/)||[])[1];if(q==='tiles')localStorage.setItem('bim-ui','tiles');else if(q==='bold')localStorage.removeItem('bim-ui');if(localStorage.getItem('bim-ui')==='tiles')document.documentElement.classList.add('ui-tiles');}catch(e){}})();
+(function(){try{var q=(location.search.match(/[?&]ui=([a-z]+)/)||[])[1];if(q==='tiles'||q==='bold'||q==='fine')localStorage.setItem('bim-ui',q);var u=localStorage.getItem('bim-ui')||'fine';if(u==='tiles'||u==='fine')document.documentElement.classList.add('ui-tiles');if(u==='fine')document.documentElement.classList.add('ui-fine');}catch(e){}})();
 function monthKey(){return new Date(Date.now()+7*3600000).toISOString().slice(0,7);}
 function monN(){return (S.mon&&S.mon.m===monthKey())?(S.mon.n||0):0;}
 function monBump(id){var m=monthKey(),d=dayKey();if(!S.mon||S.mon.m!==m)S.mon={m:m,n:0,last:{}};if(!S.mon.last)S.mon.last={};if(S.mon.last[id]===d)return;S.mon.last[id]=d;S.mon.n=(S.mon.n||0)+1;}
