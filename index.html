@@ -1802,11 +1802,7 @@ function isUnlocked(unit,i){return lessonTier(unit.lessons[i],i)===(ROLES[S.role
 function roleLessonIds(){var m={};UNITS.forEach(function(u){u.lessons.forEach(function(l,i){if(lessonTier(l,i)===S.role)m[l.id]=1;});});return m;}
 function roleBar(){
   if(GAS.active&&GAS.me&&!GAS.me.admin){var rr=ROLES[S.role]||ROLES.junior;return h('p',{class:'note',style:'margin:14px 0 0'},T('Your class: ')+rr.n+' · '+rr.d);}
-  var wrap=h('div',{class:'rolebar',role:'group','aria-label':T('Choose a role')});
-  Object.keys(ROLES).forEach(function(k){
-    wrap.append(h('button',{type:'button','data-role':k,'aria-pressed':String(S.role===k),on:{click:function(){S.role=k;S.roleSet=true;save();render();gasLoadAudio(k).then(function(ok){if(ok)try{render();}catch(e){}});}}},h('b',null,ROLES[k].n),h('span',null,ROLES[k].d)));
-  });
-  return wrap;
+  return document.createDocumentFragment();
 }
 function genderBar(){
   function btn(g,label){return h('button',{type:'button','aria-pressed':String(S.gender===g),style:'padding:6px 14px;border:2px solid var(--ink);border-radius:999px;background:'+(S.gender===g?'var(--ink)':'var(--card,#fff)')+';color:'+(S.gender===g?'#fff':'var(--ink)')+';font:inherit;font-weight:600;cursor:pointer',on:{click:function(){S.gender=g;save();render();}}},label);}
