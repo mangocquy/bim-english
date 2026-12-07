@@ -1961,7 +1961,7 @@ function startCustom(){
   while(pool.length<want)pool=pool.concat(shuffle(cs));
   begin({lesson:{id:'custom',title:T('My words')},queue:buildMixed(pool.slice(0,want)),mode:'custom',again:startCustom});
 }
-function closeLesson(){sink=null;L=null;lessonEl.classList.remove('on');lessonEl.textContent='';render();}
+function closeLesson(){try{stopAll();}catch(e){}sink=null;L=null;lessonEl.classList.remove('on');lessonEl.textContent='';render();}
 function confirmExit(){
   var sh=h('div',{class:'sheet'},h('div',{role:'dialog','aria-label':T('Exit lesson')},h('h3',null,T('Exit the lesson?')),h('p',{style:'margin:0;color:var(--muted)'},T('Your progress in this lesson will not be saved.')),
     h('div',{class:'row'},h('button',{type:'button',class:'ghostbtn',on:{click:function(){sh.remove();}}},T('Stay')),h('button',{type:'button',class:'go',on:{click:function(){sh.remove();closeLesson();}}},T('Exit')))));
@@ -2646,7 +2646,7 @@ function exitExam(){
     h('div',{class:'row'},h('button',{type:'button',class:'ghostbtn',on:{click:function(){sh.remove();}}},T('Stay')),h('button',{type:'button',class:'go',on:{click:function(){sh.remove();closeExam();}}},T('Exit')))));
   lessonEl.append(sh);
 }
-function closeExam(){stopAll();clearInterval(exTick);if(EX)EX.done=true;sink=null;EX=null;lessonEl.classList.remove('on');lessonEl.textContent='';render();}
+function closeExam(){try{stopAll();}catch(e){}stopAll();clearInterval(exTick);if(EX)EX.done=true;sink=null;EX=null;lessonEl.classList.remove('on');lessonEl.textContent='';render();}
 function secName(s){return s==='V'?T('Part 1 · Vocabulary'):s==='W'?T('Part 2 · Writing'):s==='R'?T('Part 3 · Reading'):s==='L'?T('Part 4 · Listening'):T('Part 5 · Speaking');}
 function examInput(body,q){
   var inp=h('input',{class:'inp',type:'text',autocomplete:'off',autocapitalize:'off',spellcheck:'false','aria-label':T('Your answer'),placeholder:T('Type your answer'),style:'width:100%;box-sizing:border-box;margin-top:12px;font-size:18px'});
