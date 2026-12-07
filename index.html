@@ -3799,7 +3799,20 @@ function libEditor(row,opt){
   else if(row.type==='tk'){
     f.title=inp(row.title);box.append(field(T('Title'),f.title));
     f.tk=tkSpec(b).map(function(sp){var el=inp(tkSer(sp[2],b[sp[0]]),'',sp[3]>1?sp[3]:0);box.append(field(T(sp[1]),el));return {sp:sp,el:el};});
-    if(b.img)box.append(h('p',{class:'note'},T('The picture of this lesson cannot be changed here. To use a different picture, create the lesson again in Edit lessons.')));
+    if(b.kind==='vlabel'){
+      var curImg=(e.c&&e.c.img!==undefined)?e.c.img:b.img;
+      var prev=h('img',{alt:T('Plan'),style:'width:100%;max-width:420px;border:1px solid #ccd;border-radius:8px;background:#fff;display:block;margin:6px 0'});
+      function showPrev(){var lyr=(f.tk.filter(function(x){return x.sp[0]==='layers';})[0]||{}).el;var ls=lyr?lyr.value.split('\n').map(function(x){return x.trim();}).filter(Boolean):(b.layers||[]);
+        if(f.imgRemove&&f.imgRemove.checked||!curImg){prev.src=vlDiagram(ls.length?ls:b.layers,(f.tk.filter(function(x){return x.sp[0]==='dir';})[0]||{el:{value:b.dir}}).el.value);}
+        else if(String(curImg).indexOf('data:')===0)prev.src=curImg;else getImg(curImg).then(function(u){prev.src=u||vlDiagram(b.layers,b.dir);});}
+      f.imgFile=h('input',{type:'file',accept:'image/*','aria-label':T('Section picture (optional)')});
+      f.imgRemove=h('input',{type:'checkbox'});
+      f.imgRemove.addEventListener('change',showPrev);
+      f.imgFile.addEventListener('change',function(){var fl=f.imgFile.files&&f.imgFile.files[0];if(fl){try{prev.src=URL.createObjectURL(fl);}catch(x){}}else showPrev();});
+      box.append(h('p',{class:'note',style:'margin:8px 0 2px'},T('Picture of this lesson. Without an uploaded picture, the app draws the section from the layers.')),prev,field(T('Upload a new picture (optional, with the names removed)'),f.imgFile),
+        curImg?h('label',{style:'display:flex;gap:8px;align-items:center;margin:6px 0'},f.imgRemove,T('Use the automatic drawing instead of the uploaded picture')):null);
+      showPrev();
+    }
   }
   else{f.prompt=inp(e.prompt!==undefined?e.prompt:b.prompt,'',3);f.vi=inp(e.vi!==undefined?e.vi:(b.vi||''),'',2);f.model=inp(e.model!==undefined?e.model:(b.model||''),'',4);f.keys=inp((e.keys||b.keys||[]).join(', '));f.min=inp(String(e.min||b.min||10));
     box.append(field(T('Writing task'),f.prompt),field(T('Vietnamese'),f.vi),field(T('Model answer'),f.model),field(T('Words to look for (comma separated)'),f.keys),field(T('Minimum words'),f.min));}
@@ -3830,13 +3843,21 @@ function libEditor(row,opt){
       var test=Object.assign({},b,c,{title:f.title.value.trim()});
       if(!row.src.valid(test)){msg.textContent=T('This lesson is not complete. Check the fields.');return;}
       out.title=f.title.value.trim();out.c=c;
+      if(b.kind==='vlabel'&&f.imgRemove&&f.imgRemove.checked)c.img='';
     }else{
       if(!f.prompt.value.trim()){msg.textContent=T('Enter the writing task.');return;}
       out.prompt=f.prompt.value.trim();out.vi=f.vi.value.trim();out.model=f.model.value.trim();
       out.keys=f.keys.value.split(',').map(function(x){return x.trim();}).filter(Boolean);out.min=Math.max(1,parseInt(f.min.value,10)||10);
     }
-    msg.textContent=T('Saving...');
-    libSave(row,out).then(function(){if(opt&&opt.done){opt.done();return;}libUI.open=null;libUI.msg=T('Saved.');render();}).catch(function(){msg.textContent=T('Could not save. Try again.');});
+    function doSave(){msg.textContent=T('Saving...');
+      libSave(row,out).then(function(){if(opt&&opt.done){opt.done();return;}libUI.open=null;libUI.msg=T('Saved.');render();}).catch(function(){msg.textContent=T('Could not save. Try again.');});}
+    if(row.type==='tk'&&f.imgFile&&f.imgFile.files&&f.imgFile.files[0]){
+      if(!GAS.active||!canEditContent()){msg.textContent=T('Pictures can only be uploaded by admins, moderators and HODs, when the app is connected to the Google Sheet.');return;}
+      msg.textContent=T('Uploading...');var ikey='sec-k'+Date.now().toString(36);
+      uploadImg(ikey,f.imgFile.files[0]).then(function(){out.c.img=ikey;doSave();}).catch(function(){msg.textContent=T('Could not upload the picture.');});
+      return;
+    }
+    doSave();
   }}},T('Save'));
   box.append(h('div',{class:'row'},save,h('button',{type:'button',class:'ghostbtn',on:{click:function(){if(opt&&opt.cancel){opt.cancel();return;}libUI.open=null;render();}}},T('Cancel'))),msg);
   return box;
