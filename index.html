@@ -458,6 +458,12 @@ header.top .wrap>div{font-weight:800}
 .spcard .spn{top:50%;right:10px;transform:translateY(-50%)}
 .spcard:hover:not(:disabled){transform:none;box-shadow:0 3px 0 var(--ink)}
 }
+@media (max-width:560px){
+.rolebar[role=group]{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.rolebar[role=group] button{padding:7px 4px;min-height:0;text-align:center}
+.rolebar[role=group] button span{display:none}
+.rolebar[role=group] button b{font-size:15px}
+}
 </style>
 </head>
 <body>
@@ -713,7 +719,7 @@ function initCloud(){
   useCap('sample').then(function(sm){cap.sample=sm;if(view==='chat')render();});
   Promise.all([useCap('user'),useCap('db')]).then(function(r){
     cap.user=r[0];cap.db=r[1];
-    try{Promise.resolve(cap.user&&cap.user.isOwner?cap.user.isOwner():false).then(function(o){cap.owner=!!o;document.getElementById('tabAdmin').hidden=!o;updateTabs();ensureAdmin();if(view==='gloss')render();});}catch(e){}
+    try{Promise.resolve(cap.user&&cap.user.isOwner?cap.user.isOwner():false).then(function(o){cap.owner=!!o;document.getElementById('tabAdmin').hidden=!o;var mb=document.getElementById('btnMob');if(mb)mb.hidden=!(o&&window.__mobDesk);updateTabs();ensureAdmin();if(view==='gloss')render();});}catch(e){}
     if(!cap.db||!cap.user){board.failed=true;cap.authFail=true;updateTabs();return;}
     return Promise.resolve(cap.user.id()).then(function(id){
       cap.uid=id;
@@ -3087,7 +3093,7 @@ function renderHod(){
   var inFrame=false;try{inFrame=window.self!==window.top;}catch(e){inFrame=true;}
   var desktop=window.matchMedia&&window.matchMedia('(hover:hover) and (pointer:fine)').matches&&Math.min(screen.width,screen.height)>=700&&!/Android|iPhone|iPad|Mobile/i.test(navigator.userAgent);
   if(inFrame||!desktop)return;
-  b.hidden=false;
+  window.__mobDesk=true;b.hidden=!(typeof cap!=='undefined'&&cap.owner);
   b.addEventListener('click',function(){
     if(document.getElementById('mobOv'))return;
     try{if(typeof S!=='undefined'&&typeof KEY!=='undefined')localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}
