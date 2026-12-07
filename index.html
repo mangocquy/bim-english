@@ -589,7 +589,7 @@ html .lessons.five .lesson[data-next="1"] .ltitle{text-decoration:none!important
 html .lessons.five .lesson .bubble{background:none!important;border:0!important;box-shadow:none!important}
 html .lessons.five .lesson .stars:empty{display:none}
 
-/* ---- Woh Hup Corporate: gold #B88C1D, charcoal #4D5156 / #252628, Roboto, slightly rounded ---- */
+/* ---- Theme "Woh Hup Corporate v1" (default; ?ui=corp): gold #B88C1D, charcoal #4D5156 / #252628, Roboto, slightly rounded ---- */
 html.ui-corp{--accent:#B88C1D;--accent-ink:#fff;--soft:#F3EBD3;--grid:transparent;--ink:#252628;--mark:#B88C1D;font-family:Roboto,system-ui,sans-serif}
 html.ui-corp body{background:#F6F6F6;font-family:Roboto,system-ui,sans-serif}
 html.ui-corp header.top{background:#252628}
@@ -711,7 +711,7 @@ var MIC_SVG='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke=
 var KEY='bim-english-v1';
 var S={gender:'',xp:0,streak:0,lastDay:'',day:'',dayXp:0,done:{},voice:'auto',rate:1,prefV:0,review:{},known:{},custom:[],exams:[],role:'coor',roleSet:false,seen:{}};
 try{var raw=localStorage.getItem(KEY);if(raw){var p=JSON.parse(raw);if(p&&typeof p==='object')S=Object.assign(S,p);}}catch(e){}
-(function(){try{var q=(location.search.match(/[?&]ui=([a-z]+)/)||[])[1];if(q==='tiles'||q==='bold'||q==='fine'||q==='corp')localStorage.setItem('bim-ui',q);var u=localStorage.getItem('bim-ui')||'fine';if(u==='tiles'||u==='fine'||u==='corp')document.documentElement.classList.add('ui-tiles');if(u==='fine'||u==='corp')document.documentElement.classList.add('ui-fine');if(u==='corp')document.documentElement.classList.add('ui-corp');}catch(e){}})();
+(function(){try{var q=(location.search.match(/[?&]ui=([a-z]+)/)||[])[1];if(q==='tiles'||q==='bold'||q==='fine'||q==='corp')localStorage.setItem('bim-ui',q);var u=localStorage.getItem('bim-ui')||'corp';if(u==='tiles'||u==='fine'||u==='corp')document.documentElement.classList.add('ui-tiles');if(u==='fine'||u==='corp')document.documentElement.classList.add('ui-fine');if(u==='corp')document.documentElement.classList.add('ui-corp');}catch(e){}})();
 function monthKey(){return new Date(Date.now()+7*3600000).toISOString().slice(0,7);}
 function monN(){return (S.mon&&S.mon.m===monthKey())?(S.mon.n||0):0;}
 function monBump(id){var m=monthKey(),d=dayKey();if(!S.mon||S.mon.m!==m)S.mon={m:m,n:0,last:{}};if(!S.mon.last)S.mon.last={};if(S.mon.last[id]===d)return;S.mon.last[id]=d;S.mon.n=(S.mon.n||0)+1;}
