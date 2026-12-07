@@ -951,6 +951,8 @@ function enVoices(){
   return vs.map(function(v){return {v:v,s:score(v)};}).sort(function(a,b){return b.s-a.s;}).map(function(x){return x.v;});
 }
 function RATE(){return (cfg&&typeof cfg.rate==='number'&&cfg.rate>=0.5&&cfg.rate<=1.6)?cfg.rate:1.1;}
+(function(){var done=false;function unlock(){if(done)return;done=true;try{var u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u);}catch(e){}try{var AC=window.AudioContext||window.webkitAudioContext;if(AC){var c=new AC();if(c.resume)c.resume();}}catch(e){}}
+  ['touchend','click'].forEach(function(ev){document.addEventListener(ev,unlock,{once:true,passive:true});});})();
 function sgVoices(){try{return speechSynthesis.getVoices().filter(function(v){return /^en[-_]SG/i.test(v.lang);});}catch(e){return [];}}
 function usVoice(g){try{var vs=speechSynthesis.getVoices().filter(function(v){return /^en[-_]US/i.test(v.lang);});if(!vs.length)return null;var re=g==='m'?/guy|david|mark|christopher|eric|male/i:/aria|jenny|zira|michelle|female/i;for(var i=0;i<vs.length;i++)if(re.test(vs[i].name))return vs[i];return vs[0];}catch(e){return null;}}
 function sgVoice(g){
@@ -1012,8 +1014,11 @@ function saySystem(text,rate){
 }
 // Piper (free neural TTS) runs inside the browser via WebAssembly. Used only for text that has no pre-recorded clip.
 var PIPER={mod:null,st:0,urls:{},voices:{f:'en_US-hfc_female-medium',m:'en_US-hfc_male-medium',f2:'en_US-amy-medium',m2:'en_US-ryan-medium',m3:'en_GB-alan-medium'}};
+var IS_IOS=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 function piperInit(){
-  if(PIPER.st!==0)return;PIPER.st=1;
+  if(PIPER.st!==0)return;
+  if(IS_IOS){PIPER.st=-1;return;}
+  PIPER.st=1;
   try{
     import('https://esm.sh/@mintplex-labs/piper-tts-web@1.0.3?deps=onnxruntime-web@1.18.0').then(function(m){
       PIPER.mod=m;
@@ -1496,6 +1501,7 @@ function openSpeakMenu(unit){
   var bank=SPEAK_BANK[role]||[],grid=h('div',{class:'spgrid'}),menu=h('div',{id:'spmenu',style:'margin:14px 0;padding:16px;border:2px solid var(--ink);border-radius:14px;background:var(--paper,#f6f8fa)'},h('p',{style:'margin:0 0 12px;font-weight:700;font-size:18px'},T('Choose how to practise speaking')),grid);
   ['shadow','role','area','story','debate'].forEach(function(k){
     var n=bank.filter(function(x){return spKinds(x).indexOf(k)>=0;}).length;
+    if(!n)return;
     grid.append(h('button',{type:'button',class:'spcard',disabled:!n,style:'--spc:'+SP_COL[k],'aria-label':T(SP_KIND[k]),on:{click:function(){startSpeakKind(unit,k);}}},
       h('span',{class:'spi','aria-hidden':'true'},SP_ICON[k]),
       h('span',{class:'spt'},T(SP_KIND[k]))));
@@ -1722,6 +1728,7 @@ function openListenMenu(unit,skill){
   var bank=(isV?VTASK_BANK:isR?RTASK_BANK:LISTEN_BANK)[role]||[],ord=isV?VS_ORDER:isR?RS_ORDER:LS_ORDER,mix=isV?'vmix':isR?'rmix':'lmix',grid=h('div',{class:'spgrid'}),menu=h('div',{id:mid,style:'margin:14px 0;padding:16px;border:2px solid var(--ink);border-radius:14px;background:var(--paper,#f6f8fa)'},h('p',{style:'margin:0 0 12px;font-weight:700;font-size:18px'},T(isV?'Choose how to practise vocabulary':isR?'Choose how to practise reading':'Choose how to practise listening')),grid);
   ord.concat([mix]).forEach(function(k){
     var n=k===mix?skillPool(unit,role,skill).length:bank.filter(function(x){return x.kind===k;}).length;
+    if(!n)return;
     grid.append(h('button',{type:'button',class:'spcard',disabled:!n,style:'--spc:'+SP_COL[k],'aria-label':T(SP_KIND[k]),on:{click:function(){if(k===mix)startSkill(unit,skill,true);else startListenKind(unit,k);}}},
       h('span',{class:'spi','aria-hidden':'true'},SP_ICON[k]),
       h('span',{class:'spt'},T(SP_KIND[k]))));
