@@ -618,6 +618,9 @@ html .lessons.five .lesson[data-sk] .bubble{width:72px!important;height:72px!imp
 html.ui-corp .lessons.five .lesson[data-sk] .bubble{color:#E2B547;background:none!important}
 html.ui-corp .lessons.five .lesson.on[data-sk] .bubble{color:#fff;background:none!important}
 @media (max-width:560px){html .lessons.five .lesson[data-sk] .bubble{width:60px!important;height:60px!important}}
+html .spcard .spi{width:44px!important;height:44px!important;background:none!important;box-shadow:none!important;border:0!important;border-radius:0!important;color:var(--ink,#252628);font-size:0}
+html .spcard .spi svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+html.ui-corp .spcard .spi{color:#B88C1D;background:none!important}
 </style>
 </head>
 <body>
@@ -1386,6 +1389,32 @@ var SKILL_SVG={
  L:'<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 30v-6a15 15 0 0 1 30 0v6M11 28h3a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-1a4 4 0 0 1-4-4v-6a2 2 0 0 1 2-2zM37 28h-3a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h1a4 4 0 0 0 4-4v-6a2 2 0 0 0-2-2z"/></svg>',
  S:'<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="18" y="6" width="12" height="22" rx="6"/><path d="M12 22a12 12 0 0 0 24 0M24 34v8M17 42h14"/></svg>'
 };
+var SP_PATH={
+ shadow:'<path d="M10 20v8M18 14v20M26 18v12M34 9v30M42 21v6"/>',
+ role:'<circle cx="17" cy="16" r="5"/><path d="M7 39c0-6 4-10 10-10s10 4 10 10"/><circle cx="34" cy="18" r="4"/><path d="M32 30c5 0 9 3 9 9"/>',
+ area:'<path d="M8 8h14v14H8zM26 8h14v14H26zM8 26h14v14H8zM33 27v12M27 33h12"/>',
+ story:'<path d="M8 10h32v28H8zM8 32l10-10 8 8 6-6 8 8"/><circle cx="32" cy="19" r="2.5"/>',
+ debate:'<path d="M24 8v32M12 40h24M10 14h28M10 14l-5 12h10zM38 14l-5 12h10z"/>',
+ lform:'<path d="M12 6h24v36H12zM18 16h12M18 24h12M18 32h7"/>',
+ lmcq:'<circle cx="11" cy="14" r="3.5"/><circle cx="11" cy="26" r="3.5"/><circle cx="11" cy="38" r="3.5"/><path d="M20 14h20M20 26h20M20 38h20"/>',
+ lmatch:'<circle cx="10" cy="14" r="4"/><circle cx="10" cy="34" r="4"/><circle cx="38" cy="14" r="4"/><circle cx="38" cy="34" r="4"/><path d="M14 14l20 20M14 34l20-20"/>',
+ lplan:'<path d="M6 12l12-4 12 4 12-4v28l-12 4-12-4-12 4zM18 8v28M30 12v28"/>',
+ lshort:'<path d="M8 8h32v24H22l-8 8v-8H8z"/><path d="M20 18a4 4 0 1 1 5 4c-1 1-1 2-1 3M24 28v.5"/>',
+ ltf:'<path d="M8 16l6 6 10-12M28 28l12 12M40 28L28 40"/>',
+ ldict:'<path d="M31 6l8 8L18 35l-10 2 2-10zM8 43h32"/>',
+ rhead:'<path d="M8 10h32M8 20h20M8 30h32M8 40h20"/>',
+ rsum:'<path d="M8 10h32v28H8zM8 20h32M8 29h32M22 20v18"/>',
+ rtf:'<circle cx="21" cy="21" r="12"/><path d="M30 30l11 11"/>',
+ vcolloc:'<path d="M20 28l8-8M18 22l-6 6a6 6 0 0 0 8 8l6-6M30 26l6-6a6 6 0 0 0-8-8l-6 6"/>',
+ vlabel:'<path d="M8 8h18l14 14-14 14L8 22z"/><circle cx="17" cy="17" r="2"/>',
+ vgap:'<path d="M16 10h-6v28h6M32 10h6v28h-6M20 24h8"/>',
+ vrfi:'<path d="M6 12h36v24H6zM6 12l18 14 18-14"/>'
+};
+function spIcon(k){
+  var base={lmix:'L',rmix:'R',vmix:'V'}[k];
+  var inner=base?SKILL_SVG[base].replace(/^<svg[^>]*>|<\/svg>$/g,''):(SP_PATH[k]||'');
+  return inner?'<svg viewBox="0 0 48 48" aria-hidden="true">'+inner+'</svg>':(SP_ICON[k]||'');
+}
 var SKILL_ICON={V:'🔤',L:'🎧',S:'🗣',R:'📖',W:'✍'};
 function unitLv(u){var m=/^u(\d)$/.exec(u.id||'');return m?+m[1]:null;}
 function itemTier(l,id,i){var t=TIER_OF[id];return t==='j'?'junior':t==='s'?'senior':t==='c'?'coor':lessonTier(l,i);}
@@ -1542,7 +1571,7 @@ function openSpeakMenu(unit){
     var n=bank.filter(function(x){return spKinds(x).indexOf(k)>=0;}).length;
     if(!n)return;
     grid.append(h('button',{type:'button',class:'spcard',disabled:!n,style:'--spc:'+SP_COL[k],'aria-label':T(SP_KIND[k]),on:{click:function(){startSpeakKind(unit,k);}}},
-      h('span',{class:'spi','aria-hidden':'true'},SP_ICON[k]),
+      h('span',{class:'spi','aria-hidden':'true',html:spIcon(k)}),
       h('span',{class:'spt'},T(SP_KIND[k]))));
   });
   row.after(menu);markSkill('S');
@@ -1769,7 +1798,7 @@ function openListenMenu(unit,skill){
     var n=k===mix?skillPool(unit,role,skill).length:bank.filter(function(x){return x.kind===k;}).length;
     if(!n)return;
     grid.append(h('button',{type:'button',class:'spcard',disabled:!n,style:'--spc:'+SP_COL[k],'aria-label':T(SP_KIND[k]),on:{click:function(){if(k===mix)startSkill(unit,skill,true);else startListenKind(unit,k);}}},
-      h('span',{class:'spi','aria-hidden':'true'},SP_ICON[k]),
+      h('span',{class:'spi','aria-hidden':'true',html:spIcon(k)}),
       h('span',{class:'spt'},T(SP_KIND[k]))));
   });
   row.after(menu);markSkill(skill);
