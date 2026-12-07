@@ -6,7 +6,7 @@
 <title>English For Work</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700;800&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
 /* Layout idea: drafting sheet. Units are building levels with elevation marks; lessons are gridline bubbles on a dash-dot line. */
 :root{
@@ -315,6 +315,123 @@ nav.tabs button[aria-selected="true"]{border-bottom-width:3px}
 .spbk{display:flex;align-items:center;gap:8px;font-size:16px}.spbi{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-size:20px;background:var(--spc,#2f6fb3)}
 .spsteps{display:flex;gap:6px;flex-wrap:wrap}.spstep{font-size:13px;padding:3px 10px;border-radius:999px;border:1.5px solid var(--line,#ccd);color:var(--muted)}
 .spstep.on{background:var(--ink);color:#fff;border-color:var(--ink);font-weight:700}.spstep.done{color:var(--ink);border-color:var(--ink)}
+
+/* ===== Playful theme: one colour per skill, chunky sticker buttons, rounded friendly type ===== */
+:root{
+  --c-v:#3D5AFE; --c-w:#FF5FA2; --c-r:#1FB864; --c-l:#FF8A1F; --c-s:#8B5CF6; --sun:#FFD23F;
+  --accent:#3D5AFE; --soft:#E6EBFF; --grid:rgba(61,90,254,.06);
+  --display:'Baloo 2','Nunito',system-ui,sans-serif;
+  --body:'Nunito',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --pop:0 4px 0 var(--ink);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--accent:#7C93FF;--soft:#202B55;--grid:rgba(124,147,255,.08);--pop:0 4px 0 #000}}
+:root[data-theme="dark"]{--accent:#7C93FF;--soft:#202B55;--grid:rgba(124,147,255,.08);--pop:0 4px 0 #000}
+body{
+  background-image:radial-gradient(520px 360px at 8% 0%,rgba(255,95,162,.16),transparent 70%),radial-gradient(560px 380px at 96% 8%,rgba(255,210,63,.20),transparent 70%),radial-gradient(620px 420px at 50% 100%,rgba(61,90,254,.14),transparent 70%),linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:auto,auto,auto,32px 32px,32px 32px;background-attachment:fixed;
+  font-weight:600;
+}
+header.top{border-bottom:0;box-shadow:0 3px 0 var(--ink)}
+header.top::after{content:"";display:block;height:6px;background:linear-gradient(90deg,var(--c-v) 0 20%,var(--c-w) 20% 40%,var(--c-r) 40% 60%,var(--c-l) 60% 80%,var(--c-s) 80%)}
+.brand{font-weight:800;letter-spacing:0;text-transform:none;font-size:28px}
+nav.tabs{border-bottom:0;padding:10px 0 4px}
+nav.tabs .wrap{gap:6px;flex-wrap:wrap}
+nav.tabs button{--tc:var(--ink);border:2.5px solid transparent;border-radius:999px;padding:6px 16px;font-family:var(--display);font-weight:700;font-size:16px;color:var(--ink);transition:transform .12s}
+nav.tabs button:hover{transform:translateY(-2px)}
+#tabLearn{--tc:var(--c-v)}#tabExam{--tc:var(--c-w)}#tabBoard{--tc:var(--sun);--tk:#0D1B2A}#tabLib{--tc:var(--c-r)}#tabEditor{--tc:var(--c-l);--tk:#0D1B2A}#tabHod{--tc:var(--c-s)}#tabGloss{--tc:var(--c-r)}#tabChat{--tc:var(--c-s)}#tabAdmin{--tc:#0D1B2A}
+nav.tabs button[aria-selected="true"]{background:var(--tc);color:var(--tk,#fff);border-color:var(--ink);box-shadow:0 3px 0 var(--ink);transform:translateY(-1px)}
+nav.tabs button:not([aria-selected="true"]){border-color:color-mix(in srgb,var(--tc) 55%,transparent);background:color-mix(in srgb,var(--tc) 12%,var(--card))}
+/* role cards */
+.rolebar{gap:10px;border:0;background:none;border-radius:0;margin-top:18px}
+.rolebar button,.rolebar button:first-child,.rolebar button:last-child{border:2.5px solid var(--ink);border-radius:18px;background:color-mix(in srgb,var(--lv) 16%,var(--card));box-shadow:var(--pop);padding:10px 14px;transition:transform .12s,box-shadow .12s}
+.rolebar button b{font-size:22px;text-transform:none;font-weight:800}
+.rolebar button b::before{width:14px;height:14px;border:2px solid var(--ink)}
+.rolebar button:hover{transform:translateY(-2px);box-shadow:0 6px 0 var(--ink)}
+.rolebar button[aria-pressed="true"]{background:var(--lv);color:#0D1B2A;border-radius:18px;transform:translateY(3px);box-shadow:0 1px 0 var(--ink)}
+.rolebar button[aria-pressed="true"] span{color:#0D1B2A;opacity:.85}
+/* goal bar */
+.goal{font-weight:700}
+.bar{height:20px;border:2.5px solid var(--ink);box-shadow:0 3px 0 var(--ink)}
+.bar>i{background:repeating-linear-gradient(135deg,var(--sun) 0 12px,#FFB300 12px 24px);border-right:2.5px solid var(--ink)}
+/* the five skill buttons */
+.lessons{padding:30px 0 8px}
+.lessons::before{top:70px;border-top:4px dotted color-mix(in srgb,var(--ink) 28%,transparent)}
+.lesson{--sk:var(--c-v)}
+.lesson[data-sk="V"]{--sk:var(--c-v)}.lesson[data-sk="W"]{--sk:var(--c-w)}.lesson[data-sk="R"]{--sk:var(--c-r)}.lesson[data-sk="L"]{--sk:var(--c-l)}.lesson[data-sk="S"]{--sk:var(--c-s)}
+.lesson .bubble{width:80px;height:80px;font-size:40px;border:3px solid var(--ink);background:radial-gradient(circle at 30% 25%,color-mix(in srgb,var(--sk) 40%,#fff) 0 18%,var(--sk) 62%);box-shadow:0 6px 0 var(--ink);transition:transform .14s,box-shadow .14s}
+.lesson:hover:not(:disabled) .bubble{transform:translateY(-4px) rotate(-4deg);box-shadow:0 10px 0 var(--ink)}
+.lesson:active:not(:disabled) .bubble{transform:translateY(4px);box-shadow:0 2px 0 var(--ink)}
+.lesson[data-done="1"] .bubble{background:radial-gradient(circle at 30% 25%,color-mix(in srgb,var(--sk) 40%,#fff) 0 18%,var(--sk) 62%);color:inherit;border-color:var(--ink)}
+.lesson[data-done="1"] .bubble::after{content:"★";position:absolute;top:-6px;right:-8px;width:30px;height:30px;border-radius:50%;background:var(--sun);border:2.5px solid var(--ink);color:#0D1B2A;font-size:16px;line-height:25px;text-align:center}
+.lesson[data-next="1"] .bubble{animation:bimPulse 1.8s ease-in-out infinite}
+@keyframes bimPulse{0%,100%{box-shadow:0 6px 0 var(--ink),0 0 0 0 color-mix(in srgb,var(--sk) 55%,transparent)}50%{box-shadow:0 6px 0 var(--ink),0 0 0 12px transparent}}
+.lesson:disabled .bubble{background:var(--paper);box-shadow:none;border:3px dashed var(--muted);filter:grayscale(1);opacity:.7}
+.lesson .ltitle{font-family:var(--display);font-weight:800;font-size:17px;color:var(--ink)}
+.lesson[data-next="1"] .ltitle{color:var(--ink);text-decoration:underline 4px var(--sk);text-underline-offset:4px}
+.stars{color:#F5A800;font-size:15px;text-shadow:0 1px 0 rgba(0,0,0,.25)}
+.lessons.five .lesson{width:19%}
+/* buttons */
+.go,.skipbtn{border:2.5px solid var(--ink);border-radius:16px;box-shadow:0 5px 0 var(--ink);font-family:var(--display);font-weight:800;font-size:18px;letter-spacing:.02em;transition:transform .1s,box-shadow .1s,filter .1s}
+.go:hover:not(:disabled),.skipbtn:hover{transform:translateY(-2px);box-shadow:0 7px 0 var(--ink);filter:none}
+.go:active:not(:disabled),.skipbtn:active{transform:translateY(4px);box-shadow:0 1px 0 var(--ink)}
+.go:disabled{background:var(--line);color:var(--muted);border-color:var(--line);box-shadow:none}
+.foot.good .go{background:var(--c-r);color:#06210f}.foot.bad .go{background:var(--bad);color:#fff}
+.ghostbtn{border:2.5px solid var(--ink);border-radius:16px;box-shadow:0 4px 0 var(--ink);font-family:var(--display);font-weight:700;font-size:17px;transition:transform .1s,box-shadow .1s}
+.ghostbtn:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 6px 0 var(--ink)}.ghostbtn:active:not(:disabled){transform:translateY(3px);box-shadow:0 1px 0 var(--ink)}
+.x{border:2.5px solid var(--ink);box-shadow:0 3px 0 var(--ink);background:var(--card)}
+.x:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+.spk{border:2.5px solid var(--ink);background:var(--sun);color:#0D1B2A;box-shadow:0 4px 0 var(--ink);transition:transform .1s,box-shadow .1s}
+.spk:active{transform:translateY(3px);box-shadow:0 1px 0 var(--ink)}
+.spk.big{background:radial-gradient(circle at 30% 25%,#fff3b0,var(--sun) 60%);color:#0D1B2A}
+.mic{border:2.5px solid var(--ink);background:var(--c-s);color:#fff;box-shadow:0 4px 0 var(--ink);font-family:var(--display);font-size:17px;font-weight:800}
+.mic[data-on="1"]{background:var(--bad);border-color:var(--ink)}
+/* answers */
+.opt{border:2.5px solid color-mix(in srgb,var(--ink) 30%,transparent);border-bottom-width:5px;border-radius:16px;font-weight:700;transition:transform .1s,border-color .1s}
+.opt:hover:not(:disabled){transform:translateY(-2px);border-color:var(--accent)}
+.opt kbd{display:inline-grid;place-items:center;width:30px;height:30px;border:2.5px solid var(--ink);border-radius:10px;padding:0;color:#fff;font-weight:700;font-size:14px;background:var(--c-v)}
+.opt:nth-child(4n+2) kbd{background:var(--c-w)}.opt:nth-child(4n+3) kbd{background:var(--c-r);color:#06210f}.opt:nth-child(4n+4) kbd{background:var(--c-l);color:#0D1B2A}
+.opt[aria-pressed="true"]{border-color:var(--ink);background:var(--soft);box-shadow:0 3px 0 var(--ink)}
+.opt.right{border-color:var(--good);background:var(--good-bg)}.opt.wrong{border-color:var(--bad);background:var(--bad-bg)}
+.w{border:2.5px solid color-mix(in srgb,var(--ink) 35%,transparent);border-bottom-width:5px;border-radius:14px;font-weight:700;transition:transform .1s}
+.w:hover:not(.ghost){transform:translateY(-2px);border-color:var(--accent)}
+.stem{font-weight:800}
+.prompt{font-family:var(--display);font-weight:700;font-size:15px;letter-spacing:.04em;color:var(--accent)}
+/* cards */
+.note,.review,.stat,details.cust,.passage,.say,.board,.sheet>div{border-radius:18px}
+.note{border:2px solid var(--line);border-left:8px solid var(--accent);font-weight:600}
+.review,.stat,details.cust,.passage,.board{border-width:2.5px;box-shadow:0 4px 0 color-mix(in srgb,var(--ink) 80%,transparent)}
+details.cust summary{font-family:var(--display);font-weight:700;font-size:17px}
+.sheet>div{border-width:2.5px;box-shadow:0 6px 0 var(--ink)}
+.inp{border:2.5px solid color-mix(in srgb,var(--ink) 40%,transparent);border-radius:14px;font-weight:600}
+.inp:focus{border-color:var(--accent);outline:0;box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 30%,transparent)}
+.vh{font-weight:800;text-transform:none;font-size:36px}
+.vh::after{content:"";display:block;width:84px;height:8px;margin-top:6px;border-radius:99px;background:linear-gradient(90deg,var(--c-v),var(--c-w),var(--c-l))}
+.done h2{font-weight:800;text-transform:none}
+.done .big{background:linear-gradient(90deg,var(--c-v),var(--c-w),var(--c-l),var(--c-r));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat{background:var(--card)}.stat:nth-child(3n+1){background:color-mix(in srgb,var(--c-v) 14%,var(--card))}.stat:nth-child(3n+2){background:color-mix(in srgb,var(--sun) 25%,var(--card))}.stat:nth-child(3n){background:color-mix(in srgb,var(--c-r) 16%,var(--card))}
+/* task menus */
+.spcard{border-width:2.5px;border-radius:20px;box-shadow:0 5px 0 var(--ink)}
+.spcard:hover:not(:disabled){transform:translateY(-3px);box-shadow:0 8px 0 var(--ink)}
+.spcard .spi{border:2.5px solid var(--ink);border-radius:18px}
+.spcard .spt{font-family:var(--display);font-weight:800;font-size:19px}
+.spbanner{border-width:2.5px;border-radius:16px}
+.board li:nth-child(1) .rank{color:#E5A100;font-weight:800}.board li:nth-child(2) .rank{color:#8A97A5;font-weight:800}.board li:nth-child(3) .rank{color:#C26A2A;font-weight:800}
+
+#lesson{background-image:radial-gradient(520px 360px at 0% 0%,rgba(255,95,162,.14),transparent 70%),radial-gradient(520px 360px at 100% 100%,rgba(255,210,63,.18),transparent 70%),linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:auto,auto,32px 32px,32px 32px}
+.ln{border:2.5px solid color-mix(in srgb,var(--ink) 22%,transparent);border-radius:18px;background:var(--card);box-shadow:0 4px 0 color-mix(in srgb,var(--ink) 22%,transparent);margin:0 0 12px}
+.ln[style*="padding:10px 12px"]{padding:12px 16px!important}
+.spcard{background:color-mix(in srgb,var(--spc,#3D5AFE) 13%,var(--card))}
+.spcard .spgo{border-bottom-width:4px;border-radius:2px}
+.foot.good .fb b::before{content:"🎉 "}.foot.bad .fb b::before{content:"💪 "}
+.foot{border-top:3px solid var(--ink)}
+.fb b{font-weight:800;text-transform:none;font-size:26px}
+#lesson .bar>i{background:repeating-linear-gradient(135deg,var(--c-r) 0 12px,#13A055 12px 24px)}
+.chip{border-width:2.5px;box-shadow:0 2px 0 var(--ink);font-weight:700}
+header.top .wrap>div{font-weight:800}
+@media (max-width:560px){.lesson .bubble{width:62px;height:62px;font-size:30px}.lessons::before{top:61px}.lesson .ltitle{font-size:14px}.lesson[data-done="1"] .bubble::after{width:24px;height:24px;line-height:19px;font-size:13px;right:-6px}}
+@media (max-width:560px){.rolebar{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.rolebar button,.rolebar button:first-child,.rolebar button:last-child{padding:8px 9px;min-width:0}.rolebar button b{font-size:17px;gap:5px}.rolebar button b::before{width:11px;height:11px}.rolebar button span{font-size:11px;line-height:1.25}.brand{font-size:21px}nav.tabs button{padding:5px 12px;font-size:15px}}
+@media (max-width:560px){.brand .bname b{font-size:17px}.brand .wlogo{height:24px;padding-right:8px}.brand{gap:8px}}
+@media (prefers-reduced-motion:reduce){.lesson[data-next="1"] .bubble{animation:none}}
 </style>
 </head>
 <body>
@@ -1509,7 +1626,7 @@ function render(){
     SKILL_ORDER.forEach(function(sk){
       var sid='s:'+role0+':'+u.id+':'+sk,st=S.done[sid]||0,n=skillPool(u,role0,sk).length+(sk==='L'?(LISTEN_BANK[role0]||[]).length:0)+(sk==='R'?(RTASK_BANK[role0]||[]).length:0)+(sk==='V'?(VTASK_BANK[role0]||[]).length:0),open=n>0,isNext=false;
       if(open&&!st&&!nextFound){nextFound=true;isNext=true;}
-      row.append(h('button',{type:'button',class:'lesson','data-done':st?1:0,'data-next':isNext?1:0,disabled:!open,'aria-label':SK[sk],on:{click:function(){startSkill(u,sk);}}},
+      row.append(h('button',{type:'button',class:'lesson','data-sk':sk,'data-done':st?1:0,'data-next':isNext?1:0,disabled:!open,'aria-label':SK[sk],on:{click:function(){startSkill(u,sk);}}},
         h('span',{class:'bubble'},SKILL_ICON[sk]),
         h('span',{class:'ltitle'},SK[sk]),
         h('span',{class:'stars'},st?'★'.repeat(st)+'☆'.repeat(3-st):'')));
