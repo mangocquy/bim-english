@@ -465,7 +465,6 @@ header.top .wrap>div{font-weight:800}
     <button type="button" id="tabGloss" aria-selected="false" hidden>Vocabulary</button>
     <button type="button" id="tabExam" aria-selected="false">Mock exam</button>
     <button type="button" id="tabChat" aria-selected="false" hidden>Talk to AI</button>
-    <button type="button" id="tabBoard" aria-selected="false">Leaderboard</button>
     <button type="button" id="tabLib" aria-selected="false" hidden>Library</button>
     <button type="button" id="tabEditor" aria-selected="false" hidden>Edit lessons</button>
     <button type="button" id="tabHod" aria-selected="false">Ranking</button>
@@ -1655,11 +1654,10 @@ function dueItems(){
 /* ---------- views ---------- */
 var view='home';
 var viewEl=document.getElementById('view');
-function setTab(v){view=v;[['Learn','home'],['Gloss','gloss'],['Exam','exam'],['Chat','chat'],['Board','board'],['Lib','lib'],['Editor','editor'],['Hod','hod'],['Admin','admin']].forEach(function(p){document.getElementById('tab'+p[0]).setAttribute('aria-selected',v===p[1]);});render();}
+function setTab(v){view=v;[['Learn','home'],['Gloss','gloss'],['Exam','exam'],['Chat','chat'],['Lib','lib'],['Editor','editor'],['Hod','hod'],['Admin','admin']].forEach(function(p){document.getElementById('tab'+p[0]).setAttribute('aria-selected',v===p[1]);});render();}
 document.getElementById('tabLearn').addEventListener('click',function(){setTab('home');});
 document.getElementById('brandHome').addEventListener('click',function(){setTab('home');try{window.scrollTo({top:0,behavior:'smooth'});}catch(e){window.scrollTo(0,0);}});
 document.getElementById('tabGloss').addEventListener('click',function(){setTab('gloss');});
-document.getElementById('tabBoard').addEventListener('click',function(){setTab('board');});
 document.getElementById('tabExam').addEventListener('click',function(){setTab('exam');});
 document.getElementById('tabChat').addEventListener('click',function(){setTab('chat');});
 document.getElementById('tabHod').addEventListener('click',function(){setTab('hod');});
