@@ -464,6 +464,44 @@ header.top .wrap>div{font-weight:800}
 .rolebar[role=group] button span{display:none}
 .rolebar[role=group] button b{font-size:15px}
 }
+
+/* ===== UI: Bright Tiles v1 (phone only, switch with ?ui=tiles, back with ?ui=bold) ===== */
+.hero{display:none}
+@media (max-width:560px){
+html.ui-tiles body{padding-bottom:84px}
+html.ui-tiles .hero{display:flex;flex-direction:column;gap:10px;background:#FF7A1A;color:#fff;border:3px solid #0D1B2A;border-radius:20px;box-shadow:0 5px 0 #0D1B2A;padding:14px;margin:14px 0 4px}
+html.ui-tiles .hero[data-sk="V"]{background:#3D5AFE}html.ui-tiles .hero[data-sk="W"]{background:#F0508A}html.ui-tiles .hero[data-sk="R"]{background:#1FA85A}html.ui-tiles .hero[data-sk="S"]{background:#8A4DFF}
+html.ui-tiles .hero .hk{font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;opacity:.9}
+html.ui-tiles .hero .hr{display:flex;align-items:center;gap:12px}
+html.ui-tiles .hero .hr i{font-style:normal;font-size:38px;width:62px;height:62px;border-radius:50%;background:rgba(255,255,255,.28);display:grid;place-items:center}
+html.ui-tiles .hero .hr b{font-size:24px;line-height:1.05}
+html.ui-tiles .hero .hgo{background:#fff;color:#0D1B2A;border:3px solid #0D1B2A;border-radius:14px;box-shadow:0 3px 0 #0D1B2A;padding:10px;font:inherit;font-size:18px;font-weight:700;cursor:pointer}
+html.ui-tiles .lessons.five{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0;padding:0}
+html.ui-tiles .lessons::before{display:none}
+html.ui-tiles .lessons.five .lesson{width:auto!important;min-width:0;border:3px solid #0D1B2A;border-radius:18px;box-shadow:0 4px 0 #0D1B2A;padding:10px 6px;color:#fff;background:#3D5AFE;gap:4px}
+html.ui-tiles .lessons.five .lesson[data-sk="W"]{background:#F0508A}html.ui-tiles .lessons.five .lesson[data-sk="R"]{background:#1FA85A}html.ui-tiles .lessons.five .lesson[data-sk="L"]{background:#FF7A1A}html.ui-tiles .lessons.five .lesson[data-sk="S"]{background:#8A4DFF;grid-column:1/-1}
+html.ui-tiles .lesson .bubble{width:52px;height:52px;font-size:28px;background:rgba(255,255,255,.28)!important;border:0!important;box-shadow:none!important;color:#fff}
+html.ui-tiles .lesson .bubble::after{display:none!important}
+html.ui-tiles .lesson .ltitle{font-size:16px;color:#fff;max-width:none}
+html.ui-tiles .lesson .ltitle::after{color:#fff}
+html.ui-tiles .lesson .stars{color:#FFE27A;font-size:14px;letter-spacing:1px;min-height:18px}
+html.ui-tiles .lessons.five .lesson[data-next="1"]{box-shadow:0 0 0 4px #FFC83D,0 4px 0 4px #0D1B2A}
+html.ui-tiles .lessons.five .lesson:disabled{background:#B8C2D0;opacity:.8}
+html.ui-tiles .unit{margin:0;padding:0}
+html.ui-tiles .tabs{position:fixed;left:0;right:0;bottom:0;top:auto;z-index:50;background:#fff;border-top:3px solid #0D1B2A;border-bottom:0;padding:0}
+html.ui-tiles .tabs .wrap{display:flex;justify-content:space-around;gap:2px;padding:5px 4px 8px;overflow-x:auto}
+html.ui-tiles .tabs button{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:0;border:0;border-radius:12px;background:transparent;box-shadow:none;color:#5B6B7C;font-size:12px;font-weight:600;padding:3px 6px;white-space:nowrap}
+html.ui-tiles .tabs button::before{font-size:22px;line-height:1.1;content:"•"}
+html.ui-tiles #tabLearn::before{content:"⌂"}html.ui-tiles #tabExam::before{content:"✎"}html.ui-tiles #tabHod::before{content:"♛"}html.ui-tiles #tabLib::before{content:"▤"}html.ui-tiles #tabEditor::before{content:"✐"}html.ui-tiles #tabAdmin::before{content:"⚙"}html.ui-tiles #tabGloss::before{content:"Aa"}html.ui-tiles #tabChat::before{content:"☺"}
+html.ui-tiles .tabs button[aria-selected="true"]{background:#E3E9FF;color:#3D5AFE}
+html.ui-tiles .goal .bar{height:16px;border:2.5px solid #0D1B2A;border-radius:9px;overflow:hidden;background:#fff}
+html.ui-tiles .goal .bar i{background:#FFC83D}
+html.ui-tiles .done .stats .stat:nth-child(1){background:#FFC83D}
+html.ui-tiles .done .stats .stat:nth-child(2){background:#1FA85A;color:#fff}
+html.ui-tiles .done .stats .stat:nth-child(3){background:#FF7A1A;color:#fff}
+html.ui-tiles .done .stats .stat span{color:inherit}
+html.ui-tiles .done .big{color:#F5A300}
+}
 </style>
 </head>
 <body>
@@ -561,6 +599,7 @@ var MIC_SVG='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke=
 var KEY='bim-english-v1';
 var S={gender:'',xp:0,streak:0,lastDay:'',day:'',dayXp:0,done:{},voice:'auto',rate:1,prefV:0,review:{},known:{},custom:[],exams:[],role:'coor',roleSet:false,seen:{}};
 try{var raw=localStorage.getItem(KEY);if(raw){var p=JSON.parse(raw);if(p&&typeof p==='object')S=Object.assign(S,p);}}catch(e){}
+(function(){try{var q=(location.search.match(/[?&]ui=([a-z]+)/)||[])[1];if(q==='tiles')localStorage.setItem('bim-ui','tiles');else if(q==='bold')localStorage.removeItem('bim-ui');if(localStorage.getItem('bim-ui')==='tiles')document.documentElement.classList.add('ui-tiles');}catch(e){}})();
 function monthKey(){return new Date(Date.now()+7*3600000).toISOString().slice(0,7);}
 function monN(){return (S.mon&&S.mon.m===monthKey())?(S.mon.n||0):0;}
 function monBump(id){var m=monthKey(),d=dayKey();if(!S.mon||S.mon.m!==m)S.mon={m:m,n:0,last:{}};if(!S.mon.last)S.mon.last={};if(S.mon.last[id]===d)return;S.mon.last[id]=d;S.mon.n=(S.mon.n||0)+1;}
@@ -1736,6 +1775,10 @@ function render(){
         h('span',{class:'ltitle'},SK[sk]),
         h('span',{class:'stars'},st?'★'.repeat(st)+'☆'.repeat(3-st):'')));
     });
+    if(document.documentElement.classList.contains('ui-tiles')){
+      var nx=SKILL_ORDER.filter(function(k){return row.querySelector('[data-sk="'+k+'"][data-next="1"]');})[0]||'V';
+      viewEl.append(h('div',{class:'hero','data-sk':nx},h('span',{class:'hk'},T('Today\'s lesson')),h('div',{class:'hr'},h('i',{'aria-hidden':'true'},SKILL_ICON[nx]),h('b',null,SK[nx])),h('button',{type:'button',class:'hgo',on:{click:function(){startSkill(u,nx);}}},T('Start'))));
+    }
     viewEl.append(h('section',{class:'unit'},row));
   }
   viewEl.append(h('p',{class:'note'},T('There are five parts: Vocabulary, Writing, Reading, Listening and Speaking. Every time you open one you get 10 random questions from the question bank of your role (Junior, Senior or Coor). Each question you answer right on the first try earns 1 PT.')));
