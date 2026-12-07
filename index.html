@@ -449,6 +449,15 @@ header.top .wrap>div{font-weight:800}
 #mobOv iframe{display:block;border:0;border-radius:28px;background:#fff;width:390px;height:780px}
 #mobOv .mbar{display:flex;gap:12px;align-items:center;color:#fff;font-family:var(--mono);font-size:14px}
 #mobOv button{font:inherit;color:#0D1B2A;background:#FFC83D;border:2px solid #fff;border-radius:999px;padding:6px 16px;cursor:pointer;font-weight:600}
+@media (max-width:560px){
+.spgrid{grid-template-columns:1fr;gap:8px}
+.spcard{flex-direction:row;align-items:center;gap:12px;padding:8px 52px 8px 10px;border-radius:14px;box-shadow:0 3px 0 var(--ink);min-height:58px}
+.spcard .spd,.spcard .spgo{display:none}
+.spcard .spi{width:42px;height:42px;flex:none;border-radius:12px;font-size:23px}
+.spcard .spt{font-size:16px}
+.spcard .spn{top:50%;right:10px;transform:translateY(-50%)}
+.spcard:hover:not(:disabled){transform:none;box-shadow:0 3px 0 var(--ink)}
+}
 </style>
 </head>
 <body>
