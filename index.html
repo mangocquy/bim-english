@@ -588,6 +588,31 @@ html .lessons.five .lesson[data-next="1"] .bubble{animation:none!important;box-s
 html .lessons.five .lesson[data-next="1"] .ltitle{text-decoration:none!important}
 html .lessons.five .lesson .bubble{background:none!important;border:0!important;box-shadow:none!important}
 html .lessons.five .lesson .stars:empty{display:none}
+
+/* ---- Woh Hup Corporate: gold #B88C1D, charcoal #4D5156 / #252628, Roboto, slightly rounded ---- */
+html.ui-corp{--accent:#B88C1D;--accent-ink:#fff;--soft:#F3EBD3;--grid:transparent;--ink:#252628;--mark:#B88C1D;font-family:Roboto,system-ui,sans-serif}
+html.ui-corp body{background:#F6F6F6;font-family:Roboto,system-ui,sans-serif}
+html.ui-corp header.top{background:#252628}
+html.ui-corp .brand .bname small{color:#B88C1D}
+html.ui-corp .brand .wlogo{border-radius:6px}
+html.ui-corp #btnLang .on{color:#E2B547}
+html.ui-corp .lessons.five .lesson[data-sk]{background:#4D5156!important;border:0;border-radius:12px;color:#fff}
+html.ui-corp .lessons.five .lesson[data-sk] .bubble{background:rgba(184,140,29,.28)!important;width:56px;height:56px;border-radius:14px;display:grid;place-items:center;font-size:30px}
+html.ui-corp .lessons.five .lesson.on[data-sk]{background:#B88C1D!important;outline:0;transform:none}
+html.ui-corp .lessons.five .lesson.on[data-sk] .bubble{background:rgba(255,255,255,.25)!important}
+html.ui-corp .lessons.five .lesson:disabled{background:#C9CBCE!important}
+html.ui-corp .goal .bar i{background:#B88C1D}
+html.ui-corp .goal .bar{border-radius:6px}
+html.ui-corp .spcard{border:0.5px solid #D8D8D8;border-radius:10px;background:#fff}
+html.ui-corp .spcard .spi{background:rgba(184,140,29,.22)!important;border-radius:10px}
+html.ui-corp #spmenu,html.ui-corp #lsmenu,html.ui-corp #rsmenu,html.ui-corp #vsmenu{border:0!important;border-top:3px solid #B88C1D!important;border-radius:10px!important;background:#fff!important}
+html.ui-corp .tabs button[aria-selected="true"]{background:#B88C1D;border-color:#B88C1D;color:#fff}
+html.ui-corp .go{border-radius:10px;background:#B88C1D;color:#fff;border:0;box-shadow:none}
+html.ui-corp .ghostbtn{border-radius:10px}
+html.ui-corp .done .stats .stat{border-radius:10px}
+html.ui-corp .done .stats .stat:nth-child(1){background:#B88C1D}
+@media (max-width:560px){html.ui-corp .tabs button[aria-selected="true"]{background:transparent;color:#B88C1D}}
+html.ui-corp header.top::after{background:#B88C1D;height:4px}
 </style>
 </head>
 <body>
@@ -686,7 +711,7 @@ var MIC_SVG='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke=
 var KEY='bim-english-v1';
 var S={gender:'',xp:0,streak:0,lastDay:'',day:'',dayXp:0,done:{},voice:'auto',rate:1,prefV:0,review:{},known:{},custom:[],exams:[],role:'coor',roleSet:false,seen:{}};
 try{var raw=localStorage.getItem(KEY);if(raw){var p=JSON.parse(raw);if(p&&typeof p==='object')S=Object.assign(S,p);}}catch(e){}
-(function(){try{var q=(location.search.match(/[?&]ui=([a-z]+)/)||[])[1];if(q==='tiles'||q==='bold'||q==='fine')localStorage.setItem('bim-ui',q);var u=localStorage.getItem('bim-ui')||'fine';if(u==='tiles'||u==='fine')document.documentElement.classList.add('ui-tiles');if(u==='fine')document.documentElement.classList.add('ui-fine');}catch(e){}})();
+(function(){try{var q=(location.search.match(/[?&]ui=([a-z]+)/)||[])[1];if(q==='tiles'||q==='bold'||q==='fine'||q==='corp')localStorage.setItem('bim-ui',q);var u=localStorage.getItem('bim-ui')||'fine';if(u==='tiles'||u==='fine'||u==='corp')document.documentElement.classList.add('ui-tiles');if(u==='fine'||u==='corp')document.documentElement.classList.add('ui-fine');if(u==='corp')document.documentElement.classList.add('ui-corp');}catch(e){}})();
 function monthKey(){return new Date(Date.now()+7*3600000).toISOString().slice(0,7);}
 function monN(){return (S.mon&&S.mon.m===monthKey())?(S.mon.n||0):0;}
 function monBump(id){var m=monthKey(),d=dayKey();if(!S.mon||S.mon.m!==m)S.mon={m:m,n:0,last:{}};if(!S.mon.last)S.mon.last={};if(S.mon.last[id]===d)return;S.mon.last[id]=d;S.mon.n=(S.mon.n||0)+1;}
