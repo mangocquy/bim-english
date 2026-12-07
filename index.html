@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<meta name="build" content="1796634148">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>English For Work</title>
@@ -794,7 +795,8 @@ var MIC_SVG='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke=
 var KEY='bim-english-v1';
 var S={gender:'',xp:0,streak:0,lastDay:'',day:'',dayXp:0,done:{},voice:'auto',rate:1,prefV:0,review:{},known:{},custom:[],exams:[],role:'coor',roleSet:false,seen:{}};
 try{var raw=localStorage.getItem(KEY);if(raw){var p=JSON.parse(raw);if(p&&typeof p==='object')S=Object.assign(S,p);}}catch(e){}
-(function(){try{var q=(location.search.match(/[?&]ui=([a-z]+)/)||[])[1];if(q==='tiles'||q==='bold'||q==='fine'||q==='corp')localStorage.setItem('bim-ui',q);var u=localStorage.getItem('bim-ui')||'corp';if(u==='tiles'||u==='fine'||u==='corp')document.documentElement.classList.add('ui-tiles');if(u==='fine'||u==='corp')document.documentElement.classList.add('ui-fine');if(u==='corp')document.documentElement.classList.add('ui-corp');}catch(e){}})();
+(function(){try{var m=document.querySelector('meta[name=build]');if(!m||!window.fetch)return;var cur=m.content;fetch(location.pathname+'?chk='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var x=t.match(/name="build" content="(\d+)"/);if(x&&x[1]!==cur){var k='bim-reload-'+x[1];if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');location.replace(location.pathname+'?v='+x[1]+location.hash);}}).catch(function(){});}catch(e){}})();
+(function(){try{var q=(location.search.match(/[?&]ui=([a-z]+)/)||[])[1];if(q==='tiles'||q==='bold'||q==='fine'||q==='corp')localStorage.setItem('bim-ui2',q);var u=localStorage.getItem('bim-ui2')||'corp';if(u==='tiles'||u==='fine'||u==='corp')document.documentElement.classList.add('ui-tiles');if(u==='fine'||u==='corp')document.documentElement.classList.add('ui-fine');if(u==='corp')document.documentElement.classList.add('ui-corp');}catch(e){}})();
 function monthKey(){return new Date(Date.now()+7*3600000).toISOString().slice(0,7);}
 function monN(){return (S.mon&&S.mon.m===monthKey())?(S.mon.n||0):0;}
 function monBump(id){var m=monthKey(),d=dayKey();if(!S.mon||S.mon.m!==m)S.mon={m:m,n:0,last:{}};if(!S.mon.last)S.mon.last={};if(S.mon.last[id]===d)return;S.mon.last[id]=d;S.mon.n=(S.mon.n||0)+1;}
